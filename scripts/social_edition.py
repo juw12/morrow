@@ -8,7 +8,7 @@ The page is normally built and published by a PC every 30 minutes. When that PC 
 reach GitHub, the page stops changing and the day's digest never goes out. The workflow then builds the
 page itself from the private generator repository and commits it here.
 
-`due` decides whether to do that: only between 08:20 and 22:30 Jakarta time, and only when the page's own
+`due` decides whether to do that: only between 07:00 and 22:30 Jakarta time, and only when the page's own
 "Updated" time is more than 80 minutes old, so a PC that is publishing always wins. `accept` is the gate:
 the built page replaces the published one only if it is today's, holds no private section, and is not
 much thinner than the page it replaces. `buildlog` prints a short summary of the generator's log, because
@@ -31,7 +31,11 @@ import social_feed as feed
 
 WIB = feed.WIB
 MODES = ("auto", "build", "publish", "off")
-WINDOW_OPENS = dt.time(8, 20)  # the PC's own 08:00 edition gets the first chance
+# From 07:00: a run that starts in the hour before 08:00 builds the day's page and then waits for 08:00, so the
+# digest goes out at 08:00 also when no PC publishes. (It was 08:20, to give the PC's own 08:00 edition the
+# first chance; the PC stopped on 27 Nov 2026 and the digest then went out in the afternoon.) A PC that is
+# publishing still wins: its page is fresh, and a push of its own is never overwritten.
+WINDOW_OPENS = dt.time(7, 0)
 WINDOW_CLOSES = dt.time(22, 30)
 STALE_AFTER = dt.timedelta(minutes=80)  # the PC publishes every 30 minutes, so this is two missed editions
 MIN_STORIES = 10
