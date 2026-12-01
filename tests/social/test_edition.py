@@ -67,18 +67,18 @@ class DecideTest(unittest.TestCase):
         self.assertEqual((build, publish), (True, True))
         self.assertIn("85 minutes ago", reason)
 
-    def test_yesterdays_page_is_rebuilt_once_the_pc_had_its_chance(self):
+    def test_yesterdays_page_is_rebuilt_in_the_hour_before_the_digest(self):
         old = edition("22:00", "November 16, 2026")
-        self.assertEqual(cloud.decide("auto", old, at("08:05"), True)[:2], (False, False))
-        build, publish, reason = cloud.decide("auto", old, at("08:25"), True)
+        self.assertEqual(cloud.decide("auto", old, at("06:55"), True)[:2], (False, False))
+        build, publish, reason = cloud.decide("auto", old, at("07:05"), True)
         self.assertEqual((build, publish), (True, True))
         self.assertIn("16 Nov", reason)
 
     def test_nothing_is_built_at_night(self):
         old = edition("14:00", "November 16, 2026")
-        for clock in ("00:10", "07:59", "08:19", "22:31", "23:59"):
+        for clock in ("00:10", "06:59", "22:31", "23:59"):
             self.assertEqual(cloud.decide("auto", old, at(clock), True)[:2], (False, False), clock)
-        for clock in ("08:20", "15:40", "22:30"):
+        for clock in ("07:00", "07:25", "08:20", "15:40", "22:30"):
             self.assertEqual(cloud.decide("auto", old, at(clock), True)[:2], (True, True), clock)
 
     def test_the_time_is_read_in_jakarta_whatever_zone_it_arrives_in(self):

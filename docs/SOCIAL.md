@@ -225,9 +225,11 @@ stops changing, and with a page still dated yesterday no digest is sent. Two thi
 generator code, and commits it to `main` as "edition YYYY-MM-DD HH:MM (built in the cloud)". It runs on the
 clock and the schedule, never on an edition push.
 
-- It builds only between 08:20 and 22:30 WIB, and only when the page's own "Updated" time is more than
-  80 minutes old (two missed refreshes), so a PC that is publishing always wins. At 08:20 a page still dated
-  yesterday is rebuilt, and the digest goes out from that run a few minutes later.
+- It builds only between 07:00 and 22:30 WIB, and only when the page's own "Updated" time is more than
+  80 minutes old (two missed refreshes), so a PC that is publishing always wins. A run that starts between
+  07:00 and 08:00 rebuilds a page still dated yesterday and then waits: the digest goes out at 08:00 from
+  that run. (Until 2 Dec 2026 it built from 08:20 only; with the PC off the digest then went out whenever
+  GitHub's late schedule started a run, about 15:00.)
 - The generator lives in a private repository. The job reads it with a read-only deploy key
   (`GENERATOR_DEPLOY_KEY`). Run logs here are public, so the generator's output goes to a file and only a short
   summary is printed: no feed address, no ticker, no path and no line of its code.
