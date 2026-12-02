@@ -474,8 +474,12 @@ For the Worker's clock (it starts "Morrow Brief" once an hour, so the timing doe
 2. In the Cloudflare dashboard: Workers & Pages, `morrow-brief-bot`, Settings, Variables and Secrets, add a
    secret named `GITHUB_DISPATCH_TOKEN` with that token as its value.
 
-The trigger itself (`25 1-15 * * *`, which is 08:25 to 22:25 WIB) is already set. Without the secret the clock
-does nothing. A token with wider rights is not needed and should not be used there.
+The trigger itself (`25 0-15 * * *`, which is 07:25 to 22:25 WIB; from 08:25 until 2 Dec 2026) is already set:
+the 07:25 run builds the day's page and waits for 08:00. Without the secret the clock does nothing.
+
+Until the secret is there, and beside it afterwards, the MacBook Pro starts the workflow once a morning with
+its own GitHub login (launch agent `dev.juw12.morrow-clock`, at 07:05 and a few times after it; a time it
+slept through is run when it wakes). It starts nothing when the day's digest is out or a run is going. A token with wider rights is not needed and should not be used there.
 
 For the cloud edition: a read-only deploy key on the private generator repository, with its private half
 stored here as the secret `GENERATOR_DEPLOY_KEY`. That is done (the key is named "morrow cloud edition (read
