@@ -1,6 +1,6 @@
 # Morrow Brief: where things are, and how to pick the work up again
 
-Last updated 18 November 2026. This page is the entry point; details are in [SOCIAL.md](SOCIAL.md).
+Last updated 2 December 2026. This page is the entry point; details are in [SOCIAL.md](SOCIAL.md).
 No secret values are written here or anywhere in this repository.
 
 ## What it is
@@ -49,7 +49,8 @@ with action `setup` (bot profile and menu) or `channel-setup` (channel descripti
 
 | Item | Who | Note |
 | --- | --- | --- |
-| Secret `GITHUB_DISPATCH_TOKEN` on the Cloudflare Worker | Juwen | without it the Worker's hourly clock starts nothing; steps in SOCIAL.md, Setup |
+| Secret `GITHUB_DISPATCH_TOKEN` on the Cloudflare Worker | Juwen | without it the Worker's hourly clock (07:25 to 22:25 WIB) starts nothing; steps in SOCIAL.md, Setup. On the MacBook Pro: double-click `Give Morrow its clock token.command` |
+| The 08:00 digest without the PC | done 2 Dec 2026 | the PC's last edition is 27 Nov 2026 17:30; the digest then went out about 15:00 (28 to 30 Nov) and not at all on 1 Dec. Now the cloud builds the page from 07:00 (`WINDOW_OPENS`), and a run is started each morning by the MacBook Pro (launch agent `dev.juw12.morrow-clock`) until the Worker has its token |
 | Rotate the bot token in BotFather, save it as `TELEGRAM_BOT_TOKEN` | Juwen | it was pasted in a chat |
 | X | running from 19 Nov 2026, check the first thread | the 08:00 digest also goes as a thread of 6 to @chococakwe through ReachPilot's Buffer account (secret `BUFFER_API_KEY`, variable `MORROW_BUFFER_CHANNELS` = its X channel only). The first post carries the channel link and the cover. Alerts do not go to X. The first real thread has not been seen yet |
 | Instagram and Threads | Juwen | Instagram has no account in Buffer; Threads is connected but left off. Add its id to `MORROW_BUFFER_CHANNELS` to switch it on |
