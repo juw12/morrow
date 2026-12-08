@@ -10,6 +10,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: daily database touch (free plan pauses after 7 idle days)
+        # The request is the one it always was. Without -f, so an answer the database gave is read instead
+        # of thrown away: 200, or 401 with Postgres code 42501 (anon may not read user_data) both mean the
+        # database answered, so it is awake. Anything else fails and prints what came back.
         run: |
-          curl -fsS "https://onlzfnamxrtdarzstefw.supabase.co/rest/v1/user_data?select=user_id&limit=1" \
-            -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9ubHpmbmFteHJ0ZGFyenN0ZWZ3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM3NzIyNDAsImV4cCI6MjEwOTM0ODI0MH0.VyK33bcrkIWTh9eOCKGvrUh02NNXAyn4ui31VjrJnP0" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9ubHpmbmFteHJ0ZGFyenN0ZWZ3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM3NzIyNDAsImV4cCI6MjEwOTM0ODI0MH0.VyK33bcrkIWTh9eOCKGvrUh02NNXAyn4ui31VjrJnP0"
+          status=$(curl -sS -o body.txt -w "%{http_code}" "https://onlzfnamxrtdarzstefw.supabase.co/rest/v1/user_data?select=user_id&limit=1" \
+            -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9ubHpmbmFteHJ0ZGFyenN0ZWZ3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM3NzIyNDAsImV4cCI6MjEwOTM0ODI0MH0.VyK33bcrkIWTh9eOCKGvrUh02NNXAyn4ui31VjrJnP0" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9ubHpmbmFteHJ0ZGFyenN0ZWZ3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM3NzIyNDAsImV4cCI6MjEwOTM0ODI0MH0.VyK33bcrkIWTh9eOCKGvrUh02NNXAyn4ui31VjrJnP0")
+          echo "HTTP $status"
+          if [ "$status" = "200" ] || grep -q '"42501"' body.txt; then
+            echo "The database answered: it is awake."
+          else
+            echo "Not the answer of a database that is awake:"
+            cat body.txt
+            exit 1
+          fi
