@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{C516161D-9650-5B8D-9FE3-FCF890A428C6}
 AppName=Morrow
 AppVersion={#AppVersion}
 AppVerName=Morrow {#AppVersion}
