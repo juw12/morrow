@@ -1,0 +1,773 @@
+{
+  "version": 1,
+  "days": {
+    "2026-12-05": {
+      "digest": "digest-2026-12-05",
+      "alerts": [
+        "story-f4254dbbde"
+      ],
+      "used": [
+        "fe8f1a0d29",
+        "3fb5e027e8",
+        "ef122db100",
+        "868471174b",
+        "f68767a29d",
+        "f4254dbbde"
+      ],
+      "last_post_at": "2026-12-05T08:01:07+00:00"
+    },
+    "2026-12-06": {
+      "digest": "digest-2026-12-06",
+      "alerts": [],
+      "used": [
+        "f131b82556",
+        "1011bb35b0",
+        "a3a2f9c1c8",
+        "f4254dbbde",
+        "3b896badb1"
+      ],
+      "last_post_at": "2026-12-06T06:12:44+00:00"
+    },
+    "2026-12-07": {
+      "digest": "digest-2026-12-07",
+      "alerts": [
+        "story-05d303054b"
+      ],
+      "used": [
+        "48638c74da",
+        "f659490afb",
+        "62d8528d7e",
+        "57611e96eb",
+        "1f1d106ca9",
+        "05d303054b"
+      ],
+      "last_post_at": "2026-12-07T08:33:02+00:00"
+    },
+    "2026-12-08": {
+      "digest": "digest-2026-12-08",
+      "alerts": [
+        "story-c6efc0618c"
+      ],
+      "used": [
+        "a7509e10e7",
+        "53b7d5944b",
+        "db9b358c51",
+        "cfb36465f7",
+        "83d27832c8",
+        "c6efc0618c"
+      ],
+      "last_post_at": "2026-12-08T11:01:50+00:00"
+    },
+    "2026-12-09": {
+      "digest": "digest-2026-12-09",
+      "alerts": [],
+      "used": [
+        "754c6dfe62",
+        "7e84b90d08",
+        "623145ed06",
+        "f5057674b7",
+        "8f283be08d"
+      ],
+      "last_post_at": "2026-12-09T01:00:05+00:00"
+    },
+    "2026-12-10": {
+      "digest": "digest-2026-12-10",
+      "alerts": [],
+      "used": [
+        "64b7957f50",
+        "e35a23af22",
+        "92b5534ef0",
+        "ecbea20673",
+        "c8daf44ca4"
+      ],
+      "last_post_at": "2026-12-10T01:00:05+00:00"
+    },
+    "2026-12-11": {
+      "digest": "digest-2026-12-11",
+      "alerts": [],
+      "used": [
+        "2428f01339",
+        "e5918aab13",
+        "9af6679c85",
+        "d42bd93a5a",
+        "862afd1dbf"
+      ],
+      "last_post_at": "2026-12-11T01:00:04+00:00"
+    },
+    "2026-12-12": {
+      "digest": "digest-2026-12-12",
+      "alerts": [],
+      "used": [
+        "4e1d9ef95b",
+        "7329659626",
+        "704abe9d6f",
+        "3c6b8be360",
+        "f2ba9acac7"
+      ],
+      "last_post_at": "2026-12-12T01:00:04+00:00"
+    }
+  },
+  "posts": {
+    "digest-2026-12-05": {
+      "id": "digest-2026-12-05",
+      "kind": "digest",
+      "date": "2026-12-05",
+      "story_ids": [
+        "fe8f1a0d29",
+        "3fb5e027e8",
+        "ef122db100",
+        "868471174b",
+        "f68767a29d"
+      ],
+      "cards": [
+        "cards/2026-12-05/digest.png",
+        "cards/2026-12-05/fe8f1a0d29.png",
+        "cards/2026-12-05/3fb5e027e8.png",
+        "cards/2026-12-05/ef122db100.png",
+        "cards/2026-12-05/868471174b.png",
+        "cards/2026-12-05/f68767a29d.png"
+      ],
+      "alts": [
+        "Morrow Brief for Saturday 5 December 2026: Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says; TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech; NASA, Italy to Provide Update on Moon Base Plans; OpenAI slapped with a human rights complaint over its climate pollution; SpaceX launches Canadian radar-imaging satellites from Cape…",
+        "Morrow Brief card. Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says. Reported by 4 outlets: CNBC, Ars Technica, TechCrunch, Engadget.",
+        "Morrow Brief card. TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech. Reported by 3 outlets, first: CNBC.",
+        "Morrow Brief card. NASA, Italy to Provide Update on Moon Base Plans. Reported by 2 outlets, first: NASA.",
+        "Morrow Brief card. OpenAI slapped with a human rights complaint over its climate pollution. Reported by 2 outlets, first: The Verge.",
+        "Morrow Brief card. SpaceX launches Canadian radar-imaging satellites from Cape Canaveral. Reported by Spaceflight Now."
+      ],
+      "telegram": "<b>Morrow Brief</b> · Sat 5 Dec\n\n<b>1.</b> <a href=\"https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html\">Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says</a>\nNvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.\nBig US Tech · 4 outlets: <a href=\"https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html\">CNBC</a> · <a href=\"https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/\">Ars Technica</a> · <a href=\"https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/\">TechCrunch</a> · <a href=\"https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/\">Engadget</a>\n\n<b>2.</b> <a href=\"https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html\">TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech</a>\nBig US Tech · 3 outlets, first: CNBC\n\n<b>3.</b> <a href=\"https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\">NASA, Italy to Provide Update on Moon Base Plans</a>\nSpace &amp; Aircraft · 2 outlets, first: NASA\n\n<b>4.</b> <a href=\"https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate\">OpenAI slapped with a human rights complaint over its climate pollution</a>\nAI &amp; Chips · 2 outlets, first: The Verge\n\n<b>5.</b> <a href=\"https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/\">SpaceX launches Canadian radar-imaging satellites from Cape Canaveral</a>\nSpace &amp; Aircraft · via Spaceflight Now\n\nMarkets: S&amp;P 500 ▼1.47% · Nasdaq ▼2.37% · Dow Jones ▼0.77% · IHSG (Jakarta) ▼0.05%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Morrow Brief · Sat 5 Dec\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe whole edition, with index levels and stock prices, is one Telegram message every day at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says\n\n4 outlets: CNBC, Ars Technica +2\nhttps://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+        "2/5 TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech\n\nPresident Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion\n\n3 outlets, first: CNBC\nhttps://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+        "3/5 NASA, Italy to Provide Update on Moon Base Plans\n\n2 outlets, first: NASA\nhttps://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+        "4/5 OpenAI slapped with a human rights complaint over its climate pollution\n\n2 outlets, first: The Verge\nhttps://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "5/5 SpaceX launches Canadian radar-imaging satellites from Cape Canaveral\n\nvia Spaceflight Now\nhttps://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/"
+      ],
+      "threads": "Morrow Brief · Sat 5 Dec\n\n1. Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says (CNBC +3)\n2. TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech (CNBC +2)\n3. NASA, Italy to Provide Update on Moon Base Plans (NASA +1)\n4. OpenAI slapped with a human rights complaint over its climate pollution (The Verge +1)\n\n+1 more from Spaceflight Now. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Morrow Brief · Saturday 5 December 2026\n\n1. Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says\n   Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.\n   Reported by 4 outlets: CNBC, Ars Technica, TechCrunch, Engadget\n\n2. TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech\n   President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion\n   Reported by 3 outlets, first: CNBC\n\n3. NASA, Italy to Provide Update on Moon Base Plans\n   Reported by 2 outlets, first: NASA\n\n4. OpenAI slapped with a human rights complaint over its climate pollution\n   Reported by 2 outlets, first: The Verge\n\n5. SpaceX launches Canadian radar-imaging satellites from Cape Canaveral\n   Reported by Spaceflight Now\n\nMarkets: S&P 500 ▼1.47% · Nasdaq ▼2.37% · Dow Jones ▼0.77% · IHSG (Jakarta) ▼0.05%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#BigTech #Nvidia #TSMC #Space #NASA",
+      "telegram_edition": "<b>MORROW BRIEF</b> · Sat 5 Dec\n32 stories · 14 outlets\nTap the outlet's name to read a story.\n\n<b><u>BIG US TECH</u></b>\n\n<b>1</b>  Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says · <a href=\"https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html\">CNBC</a> +3\n<i>Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.</i>\n\n<b>2</b>  TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech · <a href=\"https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html\">CNBC</a> +2\n<i>President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion</i>\n\n<b>3</b>  Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity · <a href=\"https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/\">Ars Technica</a>\n\n<b>4</b>  AI Kids Toys Are Close to Extinction This Christmas · <a href=\"https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/\">Wired</a> +2\n\n<b>5</b>  Chrome will stop trusting popular HTTPS certificates in March · <a href=\"https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/\">Ars Technica</a>\n\n<b>6</b>  Trump is flip-flopping on Jensen Huang — or is he? · <a href=\"https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth\">The Verge</a>\n\n<b><u>SPACE &amp; AIRCRAFT</u></b>\n\n<b>7</b>  NASA, Italy to Provide Update on Moon Base Plans · <a href=\"https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\">NASA</a> +1\n\n<b>8</b>  SpaceX launches Canadian radar-imaging satellites from Cape Canaveral · <a href=\"https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/\">Spaceflight Now</a>\n\n<b>9</b>  Ship 43 set for static fire as Booster 24 preps for KSC · <a href=\"https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/\">NASASpaceflight</a>\n\n<b>10</b>  Artemis III Crew Inspects Orion · <a href=\"https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/\">NASA</a>\n\n<b>11</b>  SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida · <a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video\">Space.com</a>\n\n<b>12</b>  On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous · <a href=\"https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026\">Space.com</a>\n\n<b><u>AI &amp; CHIPS</u></b>\n\n<b>13</b>  OpenAI slapped with a human rights complaint over its climate pollution · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate\">The Verge</a> +1\n\n<b>14</b>  Anthropic’s Claude Still Falls for Old Jailbreak Exploits · <a href=\"https://spectrum.ieee.org/anthropic-ipo-security\">IEEE Spectrum</a>\n\n<b>15</b>  OpenAI’s annualized revenue reportedly hovers at $50B · <a href=\"https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/\">TechCrunch</a>\n\n<b>16</b>  Silicon Valley, is this your king? · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress\">The Verge</a>\n\n<b>17</b>  Jensen Huang’s testimony has made Nvidia’s mess a lot bigger · <a href=\"https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/\">TechCrunch</a>\n\n<b>18</b>  AI Safety Has a Lot to Learn From Aviation · <a href=\"https://spectrum.ieee.org/ai-safety-aviation-lessons\">IEEE Spectrum</a>\n\n<b><u>ROBOTICS</u></b>\n\n<b>19</b>  Video Friday: The Robot You’ll Want to Hug · <a href=\"https://spectrum.ieee.org/video-friday-general-purpose-robot\">IEEE Spectrum</a>\n\n<b>20</b>  Put the right intelligence in the right place · <a href=\"https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/\">The Robot Report</a>\n\n<b>21</b>  Inbolt 3D vision runs on Universal Robots’ Gen 7 controller · <a href=\"https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/\">The Robot Report</a>\n\n<b><u>TECHNOLOGY</u></b>\n\n<b>22</b>  YouTube is cutting off AI music from subscription revenue · <a href=\"https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/\">Engadget</a>\n\n<b>23</b>  Yo is back to remind us of a time when the internet was fun · <a href=\"https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/\">TechCrunch</a>\n\n<b>24</b>  No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them) · <a href=\"https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/\">TechCrunch</a>\n\n<b>25</b>  US teens, and only teens, can have a 'Following' feed as a default on Instagram · <a href=\"https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/\">Engadget</a>\n\n<b>26</b>  ‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption · <a href=\"https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/\">Wired</a>\n\n<b>27</b>  Lenovo Coupon Codes: 15% Off in December 2026 · <a href=\"https://www.wired.com/story/lenovo-coupon-code/\">Wired</a>\n\n<b><u>MARKETS</u></b>\n\n<b>28</b>  Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols · <a href=\"https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b>29</b>  Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed · <a href=\"https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html\">CNBC</a>\n\n<b>30</b>  Trump says he received phone call from Warsh ahead of Fed meeting · <a href=\"https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html\">CNBC</a>\n\n<b>31</b>  ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with… · <a href=\"https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b>32</b>  Video: Akhir Pekan IHSG Melemah dan Rupiah Tertahan di Rp 18.400 per USD · <a href=\"https://www.cnbcindonesia.com/market/20261204181313-19-791272/video-akhir-pekan-ihsg-melemah-rupiah-tertahan-di-rp-18400-per-usd\">CNBC Indonesia</a>\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,297.07 ▼1.47%\nNasdaq         24,186.78 ▼2.37%\nDow Jones      50,760.79 ▼0.77%\nIHSG (Jakarta)  5,410.69 ▼0.05%\nGold (XAU)      3,820.10 ▲1.30%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  345.87 ▼0.3%\nAMD   451.14 ▼8.0%\nAMZN  254.52 ▼1.6%\nBRK-B 581.95 ▲1.3%\nGOOGL 285.39 ▼2.2%\nIBM   270.61 ▼1.5%\nINTC   58.51 ▼7.2%\nKO     95.72 ▲0.9%\nMAR   423.03 ▼0.2%\nMETA  625.70 ▼0.3%\nMSFT  450.00 ▼3.7%\nMU    727.08 ▼4.5%\nNVDA  138.81 ▼7.8%\nSTX   543.12 ▼6.6%\nTSLA  410.65 ▼3.3%\nTSM   358.41 ▼4.7%\n\nIDR\nANTM 2,770 ▼1.1%\nBBCA 6,100 ▲2.5%\nBBRI 3,100 ▲1.0%\nBMRI 4,000 =0.0%\nPGEO   875 ▼1.7%\nTLKM 2,120 ▲1.9%</pre>\nNot financial advice.\n\nEvery summary, the charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "telegram_cover": "cards/2026-12-05/digest-photos.jpg",
+      "created_at": "2026-12-05T01:00:04+00:00",
+      "targets": {
+        "telegram": {
+          "status": "expired",
+          "attempts": 1,
+          "detail": "older than 3 hours when delivery was tried"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b136222a9e9f3efc0ead376",
+          "at": "2026-12-05T01:00:09+00:00"
+        }
+      }
+    },
+    "story-f4254dbbde": {
+      "id": "story-f4254dbbde",
+      "kind": "alert",
+      "date": "2026-12-05",
+      "story_ids": [
+        "f4254dbbde"
+      ],
+      "cards": [
+        "cards/2026-12-05/f4254dbbde.png"
+      ],
+      "alts": [
+        "Morrow Brief card. Blue Origin fires up first New Glenn GS2 on historic B-2 stand. Reported by 3 outlets, first: NASASpaceflight."
+      ],
+      "telegram": "<b>Blue Origin fires up first New Glenn GS2 on historic B-2 stand</b>\n\nBlue Origin has completed the first hotfire of a New Glenn second stage (GS2) at…\n\nReported by 3 outlets. First: <a href=\"https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/\">NASASpaceflight</a>",
+      "x": [
+        "Blue Origin fires up first New Glenn GS2 on historic B-2 stand\n\n3 outlets, first: NASASpaceflight\nhttps://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/"
+      ],
+      "threads": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand\n\nBlue Origin has completed the first hotfire of a New Glenn second stage (GS2) at…\n\n3 outlets, first: NASASpaceflight\nhttps://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+      "instagram": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand\n\nBlue Origin has completed the first hotfire of a New Glenn second stage (GS2) at…\n\nReported by 3 outlets, first: NASASpaceflight\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#Space",
+      "created_at": "2026-12-05T08:01:07+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:63",
+          "at": "2026-12-05T08:01:09+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "X gets the daily digest thread only"
+        }
+      }
+    },
+    "digest-2026-12-06": {
+      "id": "digest-2026-12-06",
+      "kind": "digest",
+      "date": "2026-12-06",
+      "story_ids": [
+        "f131b82556",
+        "1011bb35b0",
+        "a3a2f9c1c8",
+        "f4254dbbde",
+        "3b896badb1"
+      ],
+      "cards": [
+        "cards/2026-12-06/digest.png",
+        "cards/2026-12-06/f131b82556.png",
+        "cards/2026-12-06/1011bb35b0.png",
+        "cards/2026-12-06/a3a2f9c1c8.png",
+        "cards/2026-12-06/f4254dbbde.png",
+        "cards/2026-12-06/3b896badb1.png"
+      ],
+      "alts": [
+        "Morrow Brief for Sunday 6 December 2026: Jensen Huang’s Senate performance was revealing — but not because of his answers; Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show; Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is; Blue Origin fires up first New Glenn GS2 on historic B-2 stand…",
+        "Morrow Brief card. Jensen Huang’s Senate performance was revealing — but not because of his answers. Reported by 4 outlets: MarketWatch, CNBC, Ars Technica, TechCrunch.",
+        "Morrow Brief card. Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show. Reported by 2 outlets, first: CNBC.",
+        "Morrow Brief card. Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is. Reported by 2 outlets, first: Wired.",
+        "Morrow Brief card. Blue Origin fires up first New Glenn GS2 on historic B-2 stand. Reported by 2 outlets, first: NASASpaceflight.",
+        "Morrow Brief card. Common problems with Fitbit devices and how to fix them. Reported by 2 outlets, first: Engadget."
+      ],
+      "telegram": "<b>Morrow Brief</b> · Sun 6 Dec\n\n<b>1.</b> <a href=\"https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories\">Jensen Huang’s Senate performance was revealing — but not because of his answers</a>\nThe man once regarded as an AI kingpin seemed gray, ordinary and humbled.\nMarkets · 4 outlets: <a href=\"https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories\">MarketWatch</a> · <a href=\"https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html\">CNBC</a> · <a href=\"https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/\">Ars Technica</a> · <a href=\"https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/\">TechCrunch</a>\n\n<b>2.</b> <a href=\"https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html\">Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show</a>\nBig US Tech · 2 outlets, first: CNBC\n\n<b>3.</b> <a href=\"https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/\">Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is</a>\nBig US Tech · 2 outlets, first: Wired\n\n<b>4.</b> <a href=\"https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/\">Blue Origin fires up first New Glenn GS2 on historic B-2 stand</a>\nSpace &amp; Aircraft · 2 outlets, first: NASASpaceflight\n\n<b>5.</b> <a href=\"https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/\">Common problems with Fitbit devices and how to fix them</a>\nTechnology · 2 outlets, first: Engadget\n\nMarkets: S&amp;P 500 ▼1.47% · Nasdaq ▼2.37% · Dow Jones ▼0.77% · IHSG (Jakarta) ▼0.05%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Morrow Brief · Sun 6 Dec\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe whole edition, with index levels and stock prices, is one Telegram message every day at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 Jensen Huang’s Senate performance was revealing — but not because of his answers\n\nThe man once regarded as an AI kingpin seemed gray, ordinary and humbled.\n\n4 outlets: MarketWatch, CNBC +2\nhttps://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+        "2/5 Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show\n\n2 outlets, first: CNBC\nhttps://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+        "3/5 Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is\n\n2 outlets, first: Wired\nhttps://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
+        "4/5 Blue Origin fires up first New Glenn GS2 on historic B-2 stand\n\n2 outlets, first: NASASpaceflight\nhttps://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+        "5/5 Common problems with Fitbit devices and how to fix them\n\nYour Fitbit can hit snags at the worst possible moment.\n\n2 outlets, first: Engadget\nhttps://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/"
+      ],
+      "threads": "Morrow Brief · Sun 6 Dec\n\n1. Jensen Huang’s Senate performance was revealing — but not because of his answers (MarketWatch +3)\n2. Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show (CNBC +1)\n3. Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is (Wired +1)\n\n+2 more from NASASpaceflight, Engadget. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Morrow Brief · Sunday 6 December 2026\n\n1. Jensen Huang’s Senate performance was revealing — but not because of his answers\n   The man once regarded as an AI kingpin seemed gray, ordinary and humbled.\n   Reported by 4 outlets: MarketWatch, CNBC, Ars Technica, TechCrunch\n\n2. Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show\n   Reported by 2 outlets, first: CNBC\n\n3. Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is\n   The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.\n   Reported by 2 outlets, first: Wired\n\n4. Blue Origin fires up first New Glenn GS2 on historic B-2 stand\n   Reported by 2 outlets, first: NASASpaceflight\n\n5. Common problems with Fitbit devices and how to fix them\n   Your Fitbit can hit snags at the worst possible moment.\n   Reported by 2 outlets, first: Engadget\n\nMarkets: S&P 500 ▼1.47% · Nasdaq ▼2.37% · Dow Jones ▼0.77% · IHSG (Jakarta) ▼0.05%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#Markets #BigTech #Nvidia #Space #Tech",
+      "telegram_edition": "<b>MORROW BRIEF</b> · Sun 6 Dec\n33 stories · 13 outlets\nTap the outlet's name to read a story.\n\n<b><u>MARKETS</u></b>\n\n<b>1</b>  Jensen Huang’s Senate performance was revealing — but not because of his answers · <a href=\"https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories\">MarketWatch</a> +3\n<i>The man once regarded as an AI kingpin seemed gray, ordinary and humbled.</i>\n\n<b>2</b>  Perusahaan AI Buka Suara Usai Masalah Kriptografi Ancam Dunia · <a href=\"https://www.cnbcindonesia.com/tech/20261206094158-37-791435/perusahaan-ai-buka-suara-usai-masalah-kriptografi-ancam-dunia\">CNBC Indonesia</a>\n\n<b>3</b>  Bukan Cuma Lawan Dolar, Rupiah Keok Hadapi Mata Uang Negara Tetangga · <a href=\"https://www.cnbcindonesia.com/market/20261206080604-17-791417/bukan-cuma-lawan-dolar-rupiah-keok-hadapi-mata-uang-negara-tetangga\">CNBC Indonesia</a>\n\n<b>4</b>  Trump just signed a law to speed up energy projects. What it means for consumers and businesses · <a href=\"https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html\">CNBC</a>\n\n<b>5</b>  ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with… · <a href=\"https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b>6</b>  AI is changing the labor market — even if it’s not killing jobs · <a href=\"https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html\">CNBC</a>\n\n<b><u>BIG US TECH</u></b>\n\n<b>7</b>  Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show · <a href=\"https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html\">CNBC</a> +1\n\n<b>8</b>  Nvidia's 10-Q delay adds to investor anxiety over Huang testimony · <a href=\"https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html\">CNBC</a>\n\n<b>9</b>  US official: China tested a new kind of space weapon nobody else has · <a href=\"https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/\">Ars Technica</a>\n<i>\"China appears to have done something the United States has not done.\"</i>\n\n<b>10</b>  Brooklyn art space faces backlash after hosting Palantir holiday party · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party\">The Verge</a>\n\n<b>11</b>  Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is · <a href=\"https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/\">Wired</a> +1\n\n<b>12</b>  Yo, one of the most pointless apps ever, is back · <a href=\"https://www.theverge.com/tech/1050940/yo-social-app-back\">The Verge</a>\n\n<b><u>AI &amp; CHIPS</u></b>\n\n<b>13</b>  Anthropic’s Claude Still Falls for Old Jailbreak Exploits · <a href=\"https://spectrum.ieee.org/anthropic-ipo-security\">IEEE Spectrum</a>\n\n<b>14</b>  OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ · <a href=\"https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/\">TechCrunch</a>\n\n<b>15</b>  OpenAI and Anthropic found ‘weaknesses’ in internet cryptography · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography\">The Verge</a>\n\n<b>16</b>  Jensen Huang does not recall · <a href=\"https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/\">TechCrunch</a>\n\n<b>17</b>  How to train your robot, with Odyssey CEO Oliver Cameron · <a href=\"https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation\">The Verge</a>\n\n<b>18</b>  AI Safety Has a Lot to Learn From Aviation · <a href=\"https://spectrum.ieee.org/ai-safety-aviation-lessons\">IEEE Spectrum</a>\n\n<b><u>ROBOTICS</u></b>\n\n<b>19</b>  Video Friday: The Robot You’ll Want to Hug · <a href=\"https://spectrum.ieee.org/video-friday-general-purpose-robot\">IEEE Spectrum</a>\n\n<b>20</b>  How to choose the right perception for mobile robots · <a href=\"https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/\">The Robot Report</a>\n\n<b>21</b>  Put the right intelligence in the right place · <a href=\"https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/\">The Robot Report</a>\n\n<b><u>SPACE &amp; AIRCRAFT</u></b>\n\n<b>22</b>  SpaceX launches classified spy satellites from California for US National Reconnaissance Office · <a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos\">Space.com</a>\n\n<b>23</b>  SpaceX launches intelligence-gathering satellites for the NRO · <a href=\"https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/\">Spaceflight Now</a>\n\n<b>24</b>  On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight · <a href=\"https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026\">Space.com</a>\n\n<b>25</b>  Blue Origin fires up first New Glenn GS2 on historic B-2 stand · <a href=\"https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/\">NASASpaceflight</a> +1\n\n<b>26</b>  SpaceX launches Canadian radar-imaging satellites from Cape Canaveral · <a href=\"https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/\">Spaceflight Now</a>\n\n<b>27</b>  Ship 43 set for static fire as Booster 24 preps for KSC · <a href=\"https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/\">NASASpaceflight</a>\n\n<b><u>TECHNOLOGY</u></b>\n\n<b>28</b>  Common problems with Fitbit devices and how to fix them · <a href=\"https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/\">Engadget</a> +1\n<i>Your Fitbit can hit snags at the worst possible moment.</i>\n\n<b>29</b>  How to rename a Bluetooth device on your iPhone, iPad and Mac · <a href=\"https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/\">Engadget</a>\n\n<b>30</b>  8 more iPhone Duo apps that put its foldable screen to good use · <a href=\"https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/\">TechCrunch</a>\n\n<b>31</b>  XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package · <a href=\"https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/\">TechCrunch</a>\n\n<b>32</b>  Vagueposting Is Fueling AI-Related Encryption Panic · <a href=\"https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/\">Wired</a>\n\n<b>33</b>  Somebody Made a Better Desktop App for Spotify · <a href=\"https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/\">Wired</a>\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,297.07 ▼1.47%\nNasdaq         24,186.78 ▼2.37%\nDow Jones      50,760.79 ▼0.77%\nIHSG (Jakarta)  5,410.69 ▼0.05%\nGold (XAU)      3,783.30 ▲0.33%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  345.87 ▼0.3%\nAMD   451.14 ▼8.0%\nAMZN  254.52 ▼1.6%\nBRK-B 581.95 ▲1.3%\nGOOGL 285.39 ▼2.2%\nIBM   270.61 ▼1.5%\nINTC   58.51 ▼7.2%\nKO     95.72 ▲0.9%\nMAR   423.03 ▼0.2%\nMETA  625.70 ▼0.3%\nMSFT  450.00 ▼3.7%\nMU    727.08 ▼4.5%\nNVDA  138.81 ▼7.8%\nSTX   543.12 ▼6.6%\nTSLA  410.65 ▼3.3%\nTSM   358.41 ▼4.7%\n\nIDR\nANTM 2,770 ▼1.1%\nBBCA 6,100 ▲2.5%\nBBRI 3,100 ▲1.0%\nBMRI 4,000 =0.0%\nPGEO   875 ▼1.7%\nTLKM 2,120 ▲1.9%</pre>\nNot financial advice.\n\nEvery summary, the charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "telegram_cover": "cards/2026-12-06/digest-photos.jpg",
+      "created_at": "2026-12-06T06:12:44+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:64",
+          "at": "2026-12-06T06:12:50+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b14fce41c202fc1dc5bfc95",
+          "at": "2026-12-06T06:12:50+00:00"
+        }
+      }
+    },
+    "digest-2026-12-07": {
+      "id": "digest-2026-12-07",
+      "kind": "digest",
+      "date": "2026-12-07",
+      "story_ids": [
+        "48638c74da",
+        "f659490afb",
+        "62d8528d7e",
+        "57611e96eb",
+        "1f1d106ca9"
+      ],
+      "cards": [
+        "cards/2026-12-07/digest.png",
+        "cards/2026-12-07/48638c74da.png",
+        "cards/2026-12-07/f659490afb.png",
+        "cards/2026-12-07/62d8528d7e.png",
+        "cards/2026-12-07/57611e96eb.png",
+        "cards/2026-12-07/1f1d106ca9.png"
+      ],
+      "alts": [
+        "Morrow Brief for Monday 7 December 2026: No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says; Don’t sleep on the stock market today. Trading will go on for 23 hours.; 5 cool apps you should try out on your iPhone Duo; Transaksi Harian Naik 23,3% Selama Sepekan, Asing Borong 10 Saham Ini; Prime Video drops Vought Rising trailer at CCXP Brazil",
+        "Morrow Brief card. No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says. Reported by 2 outlets: CNBC, TechCrunch.",
+        "Morrow Brief card. Don’t sleep on the stock market today. Trading will go on for 23 hours.. Reported by 2 outlets, first: MarketWatch.",
+        "Morrow Brief card. 5 cool apps you should try out on your iPhone Duo. Reported by 2 outlets, first: Engadget.",
+        "Morrow Brief card. Transaksi Harian Naik 23,3% Selama Sepekan, Asing Borong 10 Saham Ini. Reported by CNBC Indonesia.",
+        "Morrow Brief card. Prime Video drops Vought Rising trailer at CCXP Brazil. Reported by Ars Technica."
+      ],
+      "telegram": "<b>Morrow Brief</b> · Mon 7 Dec\n\n<b>1.</b> <a href=\"https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html\">No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says</a>\nProsecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.\nBig US Tech · 2 outlets: <a href=\"https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html\">CNBC</a> · <a href=\"https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/\">TechCrunch</a>\n\n<b>2.</b> <a href=\"https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories\">Don’t sleep on the stock market today. Trading will go on for 23 hours.</a>\nMarkets · 2 outlets, first: MarketWatch\n\n<b>3.</b> <a href=\"https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/\">5 cool apps you should try out on your iPhone Duo</a>\nTechnology · 2 outlets, first: Engadget\n\n<b>4.</b> <a href=\"https://www.cnbcindonesia.com/market/20261207060155-17-791535/transaksi-harian-naik-233-selama-sepekan-asing-borong-10-saham-ini\">Transaksi Harian Naik 23,3% Selama Sepekan, Asing Borong 10 Saham Ini</a>\nMarkets · via CNBC Indonesia\n\n<b>5.</b> <a href=\"https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/\">Prime Video drops Vought Rising trailer at CCXP Brazil</a>\nBig US Tech · via Ars Technica\n\nMarkets: S&amp;P 500 ▼1.47% · Nasdaq ▼2.37% · Dow Jones ▼0.77% · IHSG (Jakarta) ▼0.05%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Morrow Brief · Mon 7 Dec\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe whole edition, with index levels and stock prices, is one Telegram message every day at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says\n\nProsecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.\n\n2 outlets: CNBC, TechCrunch\nhttps://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+        "2/5 Don’t sleep on the stock market today. Trading will go on for 23 hours.\n\nMarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.\n\n2 outlets, first: MarketWatch\nhttps://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+        "3/5 5 cool apps you should try out on your iPhone Duo\n\nApple's first foldable is only as good as its software.\n\n2 outlets, first: Engadget\nhttps://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/",
+        "4/5 Transaksi Harian Naik 23,3% Selama Sepekan, Asing Borong 10 Saham Ini\n\nBEI mencatat peningkatan transaksi saham dan IHSG selama 30 Nov-4 Des 2026. Investor asing aktif beli saham perbankan.\n\nvia CNBC Indonesia\nhttps://www.cnbcindonesia.com/market/20261207060155-17-791535/transaksi-harian-naik-233-selama-sepekan-asing-borong-10-saham-ini",
+        "5/5 Prime Video drops Vought Rising trailer at CCXP Brazil\n\n\"We will transform you from tools of the military into symbols of prosperity.\"\n\nvia Ars Technica\nhttps://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
+      ],
+      "threads": "Morrow Brief · Mon 7 Dec\n\n1. No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says (CNBC +1)\n2. Don’t sleep on the stock market today. Trading will go on for 23 hours. (MarketWatch +1)\n3. 5 cool apps you should try out on your iPhone Duo (Engadget +1)\n4. Transaksi Harian Naik 23,3% Selama Sepekan, Asing Borong 10 Saham Ini (CNBC Indonesia)\n\n+1 more from Ars Technica. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Morrow Brief · Monday 7 December 2026\n\n1. No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says\n   Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.\n   Reported by 2 outlets: CNBC, TechCrunch\n\n2. Don’t sleep on the stock market today. Trading will go on for 23 hours.\n   MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.\n   Reported by 2 outlets, first: MarketWatch\n\n3. 5 cool apps you should try out on your iPhone Duo\n   Apple's first foldable is only as good as its software.\n   Reported by 2 outlets, first: Engadget\n\n4. Transaksi Harian Naik 23,3% Selama Sepekan, Asing Borong 10 Saham Ini\n   BEI mencatat peningkatan transaksi saham dan IHSG selama 30 Nov-4 Des 2026. Investor asing aktif beli saham perbankan.\n   Reported by CNBC Indonesia\n\n5. Prime Video drops Vought Rising trailer at CCXP Brazil\n   \"We will transform you from tools of the military into symbols of prosperity.\"\n   Reported by Ars Technica\n\nMarkets: S&P 500 ▼1.47% · Nasdaq ▼2.37% · Dow Jones ▼0.77% · IHSG (Jakarta) ▼0.05%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#BigTech #Nvidia #Markets #Stock #Tech",
+      "telegram_edition": "<b>MORROW BRIEF</b> · Mon 7 Dec\n32 stories · 15 outlets\nTap the outlet's name to read a story.\n\n<b><u>BIG US TECH</u></b>\n\n<b>1</b>  No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says · <a href=\"https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html\">CNBC</a> +1\n<i>Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.</i>\n\n<b>2</b>  Prime Video drops Vought Rising trailer at CCXP Brazil · <a href=\"https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/\">Ars Technica</a>\n\n<b>3</b>  OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks · <a href=\"https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html\">CNBC</a>\n\n<b>4</b>  Apple could build an App Store for AI agents · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store\">The Verge</a>\n\n<b>5</b>  Steam's canceled Next Fest leaves indie developers scrambling to survive · <a href=\"https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/\">Ars Technica</a>\n\n<b>6</b>  The uncredited father of the CD has died · <a href=\"https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died\">The Verge</a>\n\n<b><u>MARKETS</u></b>\n\n<b>7</b>  Don’t sleep on the stock market today. Trading will go on for 23 hours. · <a href=\"https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories\">MarketWatch</a> +1\n<i>MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.</i>\n\n<b>8</b>  Transaksi Harian Naik 23,3% Selama Sepekan, Asing Borong 10 Saham Ini · <a href=\"https://www.cnbcindonesia.com/market/20261207060155-17-791535/transaksi-harian-naik-233-selama-sepekan-asing-borong-10-saham-ini\">CNBC Indonesia</a>\n\n<b>9</b>  15 Sentimen, 5 Hari Penuh Guncangan: Pemilihan Wapres - Keputusan Fed · <a href=\"https://www.cnbcindonesia.com/research/20261205220538-128-791401/15-sentimen-5-hari-penuh-guncangan-pemilihan-wapres--keputusan-fed\">CNBC Indonesia</a>\n\n<b>10</b>  ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with… · <a href=\"https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b>11</b>  AI is changing the labor market — even if it’s not killing jobs · <a href=\"https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html\">CNBC</a>\n\n<b>12</b>  Indonesia seeks private partners to develop ports · <a href=\"https://en.antaranews.com/news/447971/indonesia-seeks-private-partners-to-develop-ports\">Antara News</a>\n\n<b><u>AI &amp; CHIPS</u></b>\n\n<b>13</b>  Anthropic’s Claude Still Falls for Old Jailbreak Exploits · <a href=\"https://spectrum.ieee.org/anthropic-ipo-security\">IEEE Spectrum</a>\n\n<b>14</b>  Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation · <a href=\"https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/\">TechCrunch</a>\n\n<b>15</b>  SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing · <a href=\"https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/\">TechCrunch</a>\n<i>This was probably inevitable.</i>\n\n<b>16</b>  YouTube is demonetizing AI music · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music\">The Verge</a>\n\n<b>17</b>  OpenAI and Anthropic found ‘weaknesses’ in internet cryptography · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography\">The Verge</a>\n\n<b><u>ROBOTICS</u></b>\n\n<b>18</b>  Video Friday: The Robot You’ll Want to Hug · <a href=\"https://spectrum.ieee.org/video-friday-general-purpose-robot\">IEEE Spectrum</a>\n\n<b>19</b>  How to choose the right perception for mobile robots · <a href=\"https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/\">The Robot Report</a>\n\n<b>20</b>  Put the right intelligence in the right place · <a href=\"https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/\">The Robot Report</a>\n\n<b><u>SPACE &amp; AIRCRAFT</u></b>\n\n<b>21</b>  SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos) · <a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos\">Space.com</a>\n\n<b>22</b>  SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield · <a href=\"https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/\">Teslarati</a>\n\n<b>23</b>  SpaceX launches intelligence-gathering satellites for the NRO · <a href=\"https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/\">Spaceflight Now</a>\n\n<b>24</b>  APOD: 2026 December 6: Parker: Sounds of the Solar Wind · <a href=\"https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/\">NASA</a>\n\n<b>25</b>  On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station · <a href=\"https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026\">Space.com</a>\n\n<b>26</b>  Elon Musk calls Lewis Hamilton a ‘hypocrite’ after criticism of trillionaire status · <a href=\"https://www.teslarati.com/elon-musk-calls-lewis-hamilton-hypocrite-after-criticism-trillionaire-status/\">Teslarati</a>\n\n<b><u>TECHNOLOGY</u></b>\n\n<b>27</b>  5 cool apps you should try out on your iPhone Duo · <a href=\"https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/\">Engadget</a> +1\n<i>Apple's first foldable is only as good as its software.</i>\n\n<b>28</b>  This open-source alternative could give NVIDIA's DLSS a run for its money · <a href=\"https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/\">Engadget</a>\n\n<b>29</b>  TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis · <a href=\"https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/\">TechCrunch</a>\n\n<b>30</b>  Done obsessing over Spotify Wrapped? Meet the copycats · <a href=\"https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/\">TechCrunch</a>\n\n<b>31</b>  Vagueposting Is Fueling AI-Related Encryption Panic · <a href=\"https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/\">Wired</a>\n\n<b>32</b>  Somebody Made a Better Desktop App for Spotify · <a href=\"https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/\">Wired</a>\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,297.07 ▼1.47%\nNasdaq         24,186.78 ▼2.37%\nDow Jones      50,760.79 ▼0.77%\nIHSG (Jakarta)  5,410.69 ▼0.05%\nGold (XAU)      3,839.20 ▲1.48%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  345.87 ▼0.3%\nAMD   451.14 ▼8.0%\nAMZN  254.52 ▼1.6%\nBRK-B 581.95 ▲1.3%\nGOOGL 285.39 ▼2.2%\nIBM   270.61 ▼1.5%\nINTC   58.51 ▼7.2%\nKO     95.72 ▲0.9%\nMAR   423.03 ▼0.2%\nMETA  625.70 ▼0.3%\nMSFT  450.00 ▼3.7%\nMU    727.08 ▼4.5%\nNVDA  138.81 ▼7.8%\nSTX   543.12 ▼6.6%\nTSLA  410.65 ▼3.3%\nTSM   358.41 ▼4.7%\n\nIDR\nANTM 2,770 ▼1.1%\nBBCA 6,100 ▲2.5%\nBBRI 3,100 ▲1.0%\nBMRI 4,000 =0.0%\nPGEO   875 ▼1.7%\nTLKM 2,120 ▲1.9%</pre>\nNot financial advice.\n\nEvery summary, the charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "telegram_cover": "cards/2026-12-07/digest-photos.jpg",
+      "created_at": "2026-12-07T01:00:04+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:65",
+          "at": "2026-12-07T01:00:11+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b16052116d4a81b5a082e95",
+          "at": "2026-12-07T01:00:11+00:00"
+        }
+      }
+    },
+    "story-05d303054b": {
+      "id": "story-05d303054b",
+      "kind": "alert",
+      "date": "2026-12-07",
+      "story_ids": [
+        "05d303054b"
+      ],
+      "cards": [
+        "cards/2026-12-07/05d303054b.png"
+      ],
+      "alts": [
+        "Morrow Brief card. Layar iPhone Duo Rusak, Harga Gantinya Bisa Beli iPhone 16 Baru. Reported by 3 outlets: CNBC Indonesia, Engadget, TechCrunch."
+      ],
+      "telegram": "<b>Layar iPhone Duo Rusak, Harga Gantinya Bisa Beli iPhone 16 Baru</b>\n\nApple mulai menjual suku cadang untuk iPhone Duo di AS, termasuk layar seharga hampir US$1.000. Simak!\n\nReported by 3 outlets:\n<a href=\"https://www.cnbcindonesia.com/tech/20261207121823-37-791645/layar-iphone-duo-rusak-harga-gantinya-bisa-beli-iphone-16-baru\">CNBC Indonesia</a> · <a href=\"https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/\">Engadget</a> · <a href=\"https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/\">TechCrunch</a>",
+      "x": [
+        "Layar iPhone Duo Rusak, Harga Gantinya Bisa Beli iPhone 16 Baru\n\nApple mulai menjual suku cadang untuk iPhone Duo di AS, termasuk layar seharga hampir US$1.000. Simak!\n\n3 outlets: CNBC Indonesia, Engadget, TechCrunch\nhttps://www.cnbcindonesia.com/tech/20261207121823-37-791645/layar-iphone-duo-rusak-harga-gantinya-bisa-beli-iphone-16-baru"
+      ],
+      "threads": "Layar iPhone Duo Rusak, Harga Gantinya Bisa Beli iPhone 16 Baru\n\nApple mulai menjual suku cadang untuk iPhone Duo di AS, termasuk layar seharga hampir US$1.000. Simak!\n\n3 outlets: CNBC Indonesia, Engadget, TechCrunch\nhttps://www.cnbcindonesia.com/tech/20261207121823-37-791645/layar-iphone-duo-rusak-harga-gantinya-bisa-beli-iphone-16-baru",
+      "instagram": "Layar iPhone Duo Rusak, Harga Gantinya Bisa Beli iPhone 16 Baru\n\nApple mulai menjual suku cadang untuk iPhone Duo di AS, termasuk layar seharga hampir US$1.000. Simak!\n\nReported by 3 outlets: CNBC Indonesia, Engadget, TechCrunch\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#Markets #Apple",
+      "telegram_cover": "cards/2026-12-07/05d303054b-photo.jpg",
+      "created_at": "2026-12-07T08:33:02+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:66",
+          "at": "2026-12-07T08:33:06+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "X gets the daily digest thread only"
+        }
+      }
+    },
+    "digest-2026-12-08": {
+      "id": "digest-2026-12-08",
+      "kind": "digest",
+      "date": "2026-12-08",
+      "story_ids": [
+        "a7509e10e7",
+        "53b7d5944b",
+        "db9b358c51",
+        "cfb36465f7",
+        "83d27832c8"
+      ],
+      "cards": [
+        "cards/2026-12-08/digest.png",
+        "cards/2026-12-08/a7509e10e7.png",
+        "cards/2026-12-08/53b7d5944b.png",
+        "cards/2026-12-08/db9b358c51.png",
+        "cards/2026-12-08/cfb36465f7.png",
+        "cards/2026-12-08/83d27832c8.png"
+      ],
+      "alts": [
+        "Morrow Brief for Tuesday 8 December 2026: SpaceX and Tesla terminate merger talks after valuation clash; Nvidia’s stock drops as 10-Q delay raises fresh questions for investors; NASA Releases First Images From Nancy Grace Roman Space Telescope; NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole; New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+        "Morrow Brief card. SpaceX and Tesla terminate merger talks after valuation clash. Reported by 3 outlets: CNBC, TechCrunch, Teslarati.",
+        "Morrow Brief card. Nvidia’s stock drops as 10-Q delay raises fresh questions for investors. Reported by 4 outlets, first: MarketWatch.",
+        "Morrow Brief card. NASA Releases First Images From Nancy Grace Roman Space Telescope. Reported by 3 outlets, first: NASA.",
+        "Morrow Brief card. NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole. Reported by 3 outlets, first: NASA.",
+        "Morrow Brief card. New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head. Reported by 3 outlets, first: Ars Technica."
+      ],
+      "telegram": "<b>Morrow Brief</b> · Tue 8 Dec\n\n<b>1.</b> <a href=\"https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html\">SpaceX and Tesla terminate merger talks after valuation clash</a>\nSpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.\nBig US Tech · 3 outlets: <a href=\"https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html\">CNBC</a> · <a href=\"https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/\">TechCrunch</a> · <a href=\"https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/\">Teslarati</a>\n\n<b>2.</b> <a href=\"https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories\">Nvidia’s stock drops as 10-Q delay raises fresh questions for investors</a>\nMarkets · 4 outlets, first: MarketWatch\n\n<b>3.</b> <a href=\"https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\">NASA Releases First Images From Nancy Grace Roman Space Telescope</a>\nSpace &amp; Aircraft · 3 outlets, first: NASA\n\n<b>4.</b> <a href=\"https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/\">NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole</a>\nSpace &amp; Aircraft · 3 outlets, first: NASA\n\n<b>5.</b> <a href=\"https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/\">New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head</a>\nBig US Tech · 3 outlets, first: Ars Technica\n\nMarkets: S&amp;P 500 ▼1.02% · Nasdaq ▼1.49% · Dow Jones ▼0.67% · IHSG (Jakarta) ▼0.97%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Morrow Brief · Tue 8 Dec\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe whole edition, with index levels and stock prices, is one Telegram message every day at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 SpaceX and Tesla terminate merger talks after valuation clash\n\nSpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.\n\n3 outlets: CNBC, TechCrunch +1\nhttps://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+        "2/5 Nvidia’s stock drops as 10-Q delay raises fresh questions for investors\n\n4 outlets, first: MarketWatch\nhttps://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+        "3/5 NASA Releases First Images From Nancy Grace Roman Space Telescope\n\n3 outlets, first: NASA\nhttps://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+        "4/5 NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole\n\n3 outlets, first: NASA\nhttps://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+        "5/5 New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head\n\nPeople on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.\n\n3 outlets, first: Ars Technica\nhttps://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/"
+      ],
+      "threads": "Morrow Brief · Tue 8 Dec\n\n1. SpaceX and Tesla terminate merger talks after valuation clash (CNBC +2)\n2. Nvidia’s stock drops as 10-Q delay raises fresh questions for investors (MarketWatch +3)\n3. NASA Releases First Images From Nancy Grace Roman Space Telescope (NASA +2)\n4. NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole (NASA +2)\n\n+1 more from Ars Technica. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Morrow Brief · Tuesday 8 December 2026\n\n1. SpaceX and Tesla terminate merger talks after valuation clash\n   SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.\n   Reported by 3 outlets: CNBC, TechCrunch, Teslarati\n\n2. Nvidia’s stock drops as 10-Q delay raises fresh questions for investors\n   Reported by 4 outlets, first: MarketWatch\n\n3. NASA Releases First Images From Nancy Grace Roman Space Telescope\n   Reported by 3 outlets, first: NASA\n\n4. NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole\n   Reported by 3 outlets, first: NASA\n\n5. New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head\n   People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.\n   Reported by 3 outlets, first: Ars Technica\n\nMarkets: S&P 500 ▼1.02% · Nasdaq ▼1.49% · Dow Jones ▼0.67% · IHSG (Jakarta) ▼0.97%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#BigTech #SpaceX #Markets #Nvidia #Space",
+      "telegram_edition": "<b>MORROW BRIEF</b> · Tue 8 Dec\n32 stories · 14 outlets\nTap the outlet's name to read a story.\n\n<b><u>BIG US TECH</u></b>\n\n<b>1</b>  SpaceX and Tesla terminate merger talks after valuation clash · <a href=\"https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html\">CNBC</a> +2\n<i>SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.</i>\n\n<b>2</b>  New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head · <a href=\"https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/\">Ars Technica</a> +2\n<i>People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.</i>\n\n<b>3</b>  Vance says Jensen Huang hearing shows Congress should strengthen export controls · <a href=\"https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html\">CNBC</a> +1\n\n<b>4</b>  Kindle books are getting author commentaries · <a href=\"https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries\">The Verge</a> +2\n\n<b>5</b>  SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth · <a href=\"https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/\">Ars Technica</a>\n\n<b>6</b>  Amazon’s Echo Time is back down to its Black Friday price · <a href=\"https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale\">The Verge</a>\n\n<b><u>MARKETS</u></b>\n\n<b>7</b>  Nvidia’s stock drops as 10-Q delay raises fresh questions for investors · <a href=\"https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories\">MarketWatch</a> +3\n\n<b>8</b>  The Fed's looming interest rate increase is the easy part. What comes next will be harder · <a href=\"https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html\">CNBC</a>\n\n<b>9</b>  Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’ · <a href=\"https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b>10</b>  Investor RI Menanti Kabar Baik! Tapi Ujian dari China-AS di Depan Mata · <a href=\"https://www.cnbcindonesia.com/research/20261207185751-128-791784/investor-ri-menanti-kabar-baik-tapi-ujian-dari-china-as-di-depan-mata\">CNBC Indonesia</a>\n\n<b>11</b>  Kalshi wants the Supreme Court to punt on sports prediction markets case · <a href=\"https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html\">CNBC</a>\n\n<b>12</b>  Kim Jong Un Mau Bikin Kapal Perang, Rakyat Korut Disuruh Patungan · <a href=\"https://www.cnbcindonesia.com/news/20261208062100-4-791845/kim-jong-un-mau-bikin-kapal-perang-rakyat-korut-disuruh-patungan\">CNBC Indonesia</a>\n\n<b><u>SPACE &amp; AIRCRAFT</u></b>\n\n<b>13</b>  NASA Releases First Images From Nancy Grace Roman Space Telescope · <a href=\"https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\">NASA</a> +2\n\n<b>14</b>  NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole · <a href=\"https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/\">NASA</a> +2\n\n<b>15</b>  SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat · <a href=\"https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/\">Spaceflight Now</a> +1\n\n<b>16</b>  Elon Musk predicts when SpaceX will land on the Moon and Mars · <a href=\"https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/\">Teslarati</a>\n\n<b>17</b>  On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century · <a href=\"https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026\">Space.com</a>\n\n<b>18</b>  Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites · <a href=\"https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites\">Space.com</a>\n\n<b><u>AI &amp; CHIPS</u></b>\n\n<b>19</b>  Brazil Bets on Building Its Own AI Capabilities · <a href=\"https://spectrum.ieee.org/brazil-ai-supercomputers-llms\">IEEE Spectrum</a>\n\n<b>20</b>  Nvidia, Microsoft, and OpenAI team up to connect AI agents · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect\">The Verge</a>\n\n<b>21</b>  OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations · <a href=\"https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/\">TechCrunch</a>\n\n<b>22</b>  Instinct and DoorDash team up for agent-led deliveries · <a href=\"https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/\">TechCrunch</a>\n\n<b>23</b>  How to train your robot, with Odyssey CEO Oliver Cameron · <a href=\"https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation\">The Verge</a>\n\n<b><u>ROBOTICS</u></b>\n\n<b>24</b>  The Ups and Downs of Robot Sounds · <a href=\"https://spectrum.ieee.org/robot-sounds\">IEEE Spectrum</a>\n\n<b>25</b>  AMD acquires robotics simulation developer Robotec.ai · <a href=\"https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/\">The Robot Report</a>\n\n<b>26</b>  Inside Motional’s road to driverless robotaxis with Uber · <a href=\"https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/\">The Robot Report</a>\n\n<b><u>TECHNOLOGY</u></b>\n\n<b>27</b>  DoorDash data breach leaks over 273M users’ addresses · <a href=\"https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/\">TechCrunch</a> +1\n\n<b>28</b>  Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ · <a href=\"https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/\">TechCrunch</a>\n\n<b>29</b>  Intel's rumored 52-core CPU could beat AMD at its own game · <a href=\"https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/\">Engadget</a>\n\n<b>30</b>  Dyson CameraJet toothbrush review: Clever tech and some first-gen teething issues · <a href=\"https://www.engadget.com/2337993/dyson-camerajet-toothbrush-review/\">Engadget</a> +1\n<i>Dyson CameraJet toothbrush forces you to relearn how to you brush your teeth.</i>\n\n<b>31</b>  Vagueposting Is Fueling AI-Related Encryption Panic · <a href=\"https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/\">Wired</a>\n\n<b>32</b>  Somebody Made a Better Desktop App for Spotify · <a href=\"https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/\">Wired</a>\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,222.54 ▼1.02%\nNasdaq         23,826.03 ▼1.49%\nDow Jones      50,420.61 ▼0.67%\nIHSG (Jakarta)  5,357.99 ▼0.97%\nGold (XAU)      3,805.70 ▲0.59%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  349.46 ▲1.0%\nAMD   428.69 ▼5.0%\nAMZN  255.26 ▲0.3%\nBRK-B 576.28 ▼1.0%\nGOOGL 287.75 ▲0.8%\nIBM   268.08 ▼0.9%\nINTC   55.64 ▼4.9%\nKO     96.34 ▲0.6%\nMAR   425.82 ▲0.7%\nMETA  650.60 ▲4.0%\nMSFT  458.57 ▲1.9%\nMU    678.12 ▼6.7%\nNVDA  130.87 ▼5.7%\nSTX   509.63 ▼6.2%\nTSLA  368.12 ▼10.4%\nTSM   340.80 ▼4.9%\n\nIDR\nANTM 2,800 ▲1.1%\nBBCA 6,050 ▼0.8%\nBBRI 3,080 ▼0.6%\nBMRI 3,960 ▼1.0%\nPGEO   865 ▼1.1%\nTLKM 2,080 ▼1.9%</pre>\nNot financial advice.\n\nEvery summary, the charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "telegram_cover": "cards/2026-12-08/digest-photos.jpg",
+      "created_at": "2026-12-08T01:00:04+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:67",
+          "at": "2026-12-08T01:00:08+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b1756a20fb5237c3f12e7ef",
+          "at": "2026-12-08T01:00:08+00:00"
+        }
+      }
+    },
+    "story-c6efc0618c": {
+      "id": "story-c6efc0618c",
+      "kind": "alert",
+      "date": "2026-12-08",
+      "story_ids": [
+        "c6efc0618c"
+      ],
+      "cards": [
+        "cards/2026-12-08/c6efc0618c.png"
+      ],
+      "alts": [
+        "Morrow Brief card. Kindle books are getting author commentaries. Reported by 3 outlets, first: The Verge."
+      ],
+      "telegram": "<b>Kindle books are getting author commentaries</b>\n\nAmazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for…\n\nReported by 3 outlets. First: <a href=\"https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries\">The Verge</a>",
+      "x": [
+        "Kindle books are getting author commentaries\n\n3 outlets, first: The Verge\nhttps://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries"
+      ],
+      "threads": "Kindle books are getting author commentaries\n\nAmazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for…\n\n3 outlets, first: The Verge\nhttps://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+      "instagram": "Kindle books are getting author commentaries\n\nAmazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for…\n\nReported by 3 outlets, first: The Verge\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#BigTech #Amazon",
+      "telegram_cover": "cards/2026-12-08/c6efc0618c-photo.jpg",
+      "created_at": "2026-12-08T11:01:50+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:68",
+          "at": "2026-12-08T11:01:52+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "X gets the daily digest thread only"
+        }
+      }
+    },
+    "digest-2026-12-09": {
+      "id": "digest-2026-12-09",
+      "kind": "digest",
+      "date": "2026-12-09",
+      "story_ids": [
+        "754c6dfe62",
+        "7e84b90d08",
+        "623145ed06",
+        "f5057674b7",
+        "8f283be08d"
+      ],
+      "cards": [
+        "cards/2026-12-09/digest.png",
+        "cards/2026-12-09/754c6dfe62.png",
+        "cards/2026-12-09/7e84b90d08.png",
+        "cards/2026-12-09/623145ed06.png",
+        "cards/2026-12-09/f5057674b7.png",
+        "cards/2026-12-09/8f283be08d.png"
+      ],
+      "alts": [
+        "Morrow Brief for Wednesday 9 December 2026: Anthropic restricts Claude AI models from being used to break cryptography; DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.; Google unveils Nano Banana 3 image model supporting transparency and layers; New York Times sues SpaceX over Grok copyright infringement; Elon Musk’s Tesla-SpaceX mega-merger was…",
+        "Morrow Brief card. Anthropic restricts Claude AI models from being used to break cryptography. Reported by 4 outlets: CNBC, TechCrunch, The Verge, Engadget.",
+        "Morrow Brief card. DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.. Reported by 4 outlets, first: MarketWatch.",
+        "Morrow Brief card. Google unveils Nano Banana 3 image model supporting transparency and layers. Reported by 3 outlets, first: Ars Technica.",
+        "Morrow Brief card. New York Times sues SpaceX over Grok copyright infringement. Reported by 2 outlets, first: The Verge.",
+        "Morrow Brief card. Elon Musk’s Tesla-SpaceX mega-merger was never going to add up. Reported by 2 outlets, first: TechCrunch."
+      ],
+      "telegram": "<b>Morrow Brief</b> · Wed 9 Dec\n\n<b>1.</b> <a href=\"https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html\">Anthropic restricts Claude AI models from being used to break cryptography</a>\nThe AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.\nBig US Tech · 4 outlets: <a href=\"https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html\">CNBC</a> · <a href=\"https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/\">TechCrunch</a> · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research\">The Verge</a> · <a href=\"https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/\">Engadget</a>\n\n<b>2.</b> <a href=\"https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories\">DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.</a>\nMarkets · 4 outlets, first: MarketWatch\n\n<b>3.</b> <a href=\"https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/\">Google unveils Nano Banana 3 image model supporting transparency and layers</a>\nBig US Tech · 3 outlets, first: Ars Technica\n\n<b>4.</b> <a href=\"https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright\">New York Times sues SpaceX over Grok copyright infringement</a>\nAI &amp; Chips · 2 outlets, first: The Verge\n\n<b>5.</b> <a href=\"https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/\">Elon Musk’s Tesla-SpaceX mega-merger was never going to add up</a>\nAI &amp; Chips · 2 outlets, first: TechCrunch\n\nMarkets: S&amp;P 500 ▲0.48% · Nasdaq ▲0.84% · Dow Jones ▲0.63% · IHSG (Jakarta) ▼0.10%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Morrow Brief · Wed 9 Dec\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe whole edition, with index levels and stock prices, is one Telegram message every day at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 Anthropic restricts Claude AI models from being used to break cryptography\n\nThe AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.\n\n4 outlets: CNBC, TechCrunch +2\nhttps://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+        "2/5 DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.\n\n4 outlets, first: MarketWatch\nhttps://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+        "3/5 Google unveils Nano Banana 3 image model supporting transparency and layers\n\nThe new model rolls out across Google's Gemini ecosystem today.\n\n3 outlets, first: Ars Technica\nhttps://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+        "4/5 New York Times sues SpaceX over Grok copyright infringement\n\n2 outlets, first: The Verge\nhttps://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+        "5/5 Elon Musk’s Tesla-SpaceX mega-merger was never going to add up\n\nA whole list of reasons killed the merger. Even so, these companies will continue to get closer.\n\n2 outlets, first: TechCrunch\nhttps://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+      ],
+      "threads": "Morrow Brief · Wed 9 Dec\n\n1. Anthropic restricts Claude AI models from being used to break cryptography (CNBC +3)\n2. DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company. (MarketWatch +3)\n3. Google unveils Nano Banana 3 image model supporting transparency and layers (Ars Technica +2)\n4. New York Times sues SpaceX over Grok copyright infringement (The Verge +1)\n\n+1 more from TechCrunch. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Morrow Brief · Wednesday 9 December 2026\n\n1. Anthropic restricts Claude AI models from being used to break cryptography\n   The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.\n   Reported by 4 outlets: CNBC, TechCrunch, The Verge, Engadget\n\n2. DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.\n   Reported by 4 outlets, first: MarketWatch\n\n3. Google unveils Nano Banana 3 image model supporting transparency and layers\n   The new model rolls out across Google's Gemini ecosystem today.\n   Reported by 3 outlets, first: Ars Technica\n\n4. New York Times sues SpaceX over Grok copyright infringement\n   Reported by 2 outlets, first: The Verge\n\n5. Elon Musk’s Tesla-SpaceX mega-merger was never going to add up\n   A whole list of reasons killed the merger. Even so, these companies will continue to get closer.\n   Reported by 2 outlets, first: TechCrunch\n\nMarkets: S&P 500 ▲0.48% · Nasdaq ▲0.84% · Dow Jones ▲0.63% · IHSG (Jakarta) ▼0.10%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#BigTech #OpenAI #Markets #Nvidia #AI",
+      "telegram_edition": "<b>MORROW BRIEF</b> · Wed 9 Dec\n32 stories · 14 outlets\nTap the outlet's name to read a story.\n\n<b><u>BIG US TECH</u></b>\n\n<b>1</b>  Anthropic restricts Claude AI models from being used to break cryptography · <a href=\"https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html\">CNBC</a> +3\n<i>The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.</i>\n\n<b>2</b>  Amazon testing four-legged delivery robots in Austin · <a href=\"https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\">CNBC</a> +1\n\n<b>3</b>  Google unveils Nano Banana 3 image model supporting transparency and layers · <a href=\"https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/\">Ars Technica</a> +2\n<i>The new model rolls out across Google's Gemini ecosystem today.</i>\n\n<b>4</b>  Microsoft president says AI models converse using \"language\" humans don't understand · <a href=\"https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/\">Ars Technica</a> +1\n\n<b>5</b>  Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort · <a href=\"https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/\">Wired</a>\n\n<b>6</b>  Apple’s robot HomeView may launch next year · <a href=\"https://www.theverge.com/tech/1052352/apple-robot-homeview\">The Verge</a>\n\n<b><u>MARKETS</u></b>\n\n<b>7</b>  DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company. · <a href=\"https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories\">MarketWatch</a> +3\n\n<b>8</b>  Dunia dan RI Bersiap Menghadapi 20 Jam Penuh Kecemasan dan Gejolak · <a href=\"https://www.cnbcindonesia.com/research/20261208181541-128-792210/dunia-ri-bersiap-menghadapi-20-jam-penuh-kecemasan-gejolak\">CNBC Indonesia</a>\n\n<b>9</b>  Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says · <a href=\"https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b>10</b>  Fed survey: After a December hike, inflation worries point to another one by spring · <a href=\"https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html\">CNBC</a>\n\n<b>11</b>  Dana Asing Masuk Rp39,2 Miliar, Asing Borong 10 Saham Ini · <a href=\"https://www.cnbcindonesia.com/market/20261209065027-17-792231/dana-asing-masuk-rp392-miliar-asing-borong-10-saham-ini\">CNBC Indonesia</a>\n\n<b>12</b>  Peterson: Why this could be the last boring Fed meeting · <a href=\"https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html\">CNBC</a>\n\n<b><u>AI &amp; CHIPS</u></b>\n\n<b>13</b>  New York Times sues SpaceX over Grok copyright infringement · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright\">The Verge</a> +1\n\n<b>14</b>  Elon Musk’s Tesla-SpaceX mega-merger was never going to add up · <a href=\"https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/\">TechCrunch</a> +1\n<i>A whole list of reasons killed the merger.</i>\n\n<b>15</b>  Nvidia keeps finding out about chip diversion from journalists · <a href=\"https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/\">TechCrunch</a> +1\n\n<b>16</b>  Nvidia, Microsoft, and OpenAI team up to connect AI agents · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect\">The Verge</a>\n\n<b>17</b>  Brazil Bets on Building Its Own AI Capabilities · <a href=\"https://spectrum.ieee.org/brazil-ai-supercomputers-llms\">IEEE Spectrum</a>\n\n<b><u>ROBOTICS</u></b>\n\n<b>18</b>  Russia Wants to Protect Its Data Centers from Drone Attacks · <a href=\"https://spectrum.ieee.org/russian-data-centers-drone-attacks\">IEEE Spectrum</a>\n\n<b>19</b>  Burro’s mobile robots finding new fields of work · <a href=\"https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/\">The Robot Report</a>\n\n<b>20</b>  AMD acquires robotics simulation developer Robotec.ai · <a href=\"https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/\">The Robot Report</a>\n\n<b><u>SPACE &amp; AIRCRAFT</u></b>\n\n<b>21</b>  SpaceX gets fired up for its next Starship launch with full duration upper stage engine test · <a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video\">Space.com</a>\n\n<b>22</b>  Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled · <a href=\"https://www.nasaspaceflight.com/2026/12/launch-preview-120826/\">NASASpaceflight</a>\n\n<b>23</b>  Aitech and APL join SR-1 Freedom ahead of NASA update · <a href=\"https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/\">NASASpaceflight</a>\n\n<b>24</b>  On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar… · <a href=\"https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026\">Space.com</a>\n\n<b>25</b>  SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat · <a href=\"https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/\">Spaceflight Now</a>\n\n<b>26</b>  SpaceX Super Intelligence sued by New York Times, claims Grok ‘recites verbatim’ · <a href=\"https://www.teslarati.com/spacex-super-intelligence-sued-new-york-times-claims-grok-recites-verbatim/\">Teslarati</a>\n\n<b><u>TECHNOLOGY</u></b>\n\n<b>27</b>  Which Android smart watch is the closest counterpart to the Apple Watch Series 12? · <a href=\"https://www.engadget.com/2335604/which-android-smartwatch-equivalent-to-apple-watch-series-12/\">Engadget</a>\n\n<b>28</b>  Quiver debuts a newsreader that uses AI to organize articles by topic · <a href=\"https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/\">TechCrunch</a>\n\n<b>29</b>  Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round · <a href=\"https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/\">TechCrunch</a>\n\n<b>30</b>  An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing · <a href=\"https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\">Wired</a>\n\n<b>31</b>  Why your Roku device keeps losing its Wi-Fi connection · <a href=\"https://www.engadget.com/2335606/roku-device-wifi-disconnecting-5ghz-fixes/\">Engadget</a>\n\n<b>32</b>  Dell Coupon Codes: 20% Off for December 2026 · <a href=\"https://www.wired.com/story/dell-coupon-code/\">Wired</a>\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,257.08 ▲0.48%\nNasdaq         24,026.10 ▲0.84%\nDow Jones      50,738.80 ▲0.63%\nIHSG (Jakarta)  5,352.62 ▼0.10%\nGold (XAU)      3,778.00 ▼0.18%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  354.05 ▲1.3%\nAMD   418.96 ▼2.3%\nAMZN  259.43 ▲1.6%\nBRK-B 577.37 ▲0.2%\nGOOGL 284.55 ▼1.1%\nIBM   286.19 ▲6.8%\nINTC   55.35 ▼0.5%\nKO     97.05 ▲0.7%\nMAR   432.09 ▲1.5%\nMETA  660.62 ▲1.5%\nMSFT  476.88 ▲4.0%\nMU    665.15 ▼1.9%\nNVDA  129.86 ▼0.8%\nSTX   513.79 ▲0.8%\nTSLA  364.70 ▼0.9%\nTSM   337.64 ▼0.9%\n\nIDR\nANTM 2,760 ▼1.4%\nBBCA 6,050 =0.0%\nBBRI 3,020 ▼1.9%\nBMRI 3,960 =0.0%\nPGEO   860 ▼0.6%\nTLKM 2,110 ▲1.4%</pre>\nNot financial advice.\n\nEvery summary, the charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "telegram_cover": "cards/2026-12-09/digest-photos.jpg",
+      "created_at": "2026-12-09T01:00:05+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:69",
+          "at": "2026-12-09T01:00:10+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b18a81fafaac1d090c0a226",
+          "at": "2026-12-09T01:00:10+00:00"
+        }
+      }
+    },
+    "digest-2026-12-10": {
+      "id": "digest-2026-12-10",
+      "kind": "digest",
+      "date": "2026-12-10",
+      "story_ids": [
+        "64b7957f50",
+        "e35a23af22",
+        "92b5534ef0",
+        "ecbea20673",
+        "c8daf44ca4"
+      ],
+      "cards": [
+        "cards/2026-12-10/digest.png",
+        "cards/2026-12-10/64b7957f50.png",
+        "cards/2026-12-10/e35a23af22.png",
+        "cards/2026-12-10/92b5534ef0.png",
+        "cards/2026-12-10/ecbea20673.png",
+        "cards/2026-12-10/c8daf44ca4.png"
+      ],
+      "alts": [
+        "Morrow Brief for Thursday 10 December 2026: Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers; Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others; NASA Awards Moon Base Transportation Engineering Support Contract; Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q; Senator Hawley…",
+        "Morrow Brief card. Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers. Reported by 3 outlets: CNBC, TechCrunch, The Verge.",
+        "Morrow Brief card. Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others. Reported by 3 outlets, first: CNBC.",
+        "Morrow Brief card. NASA Awards Moon Base Transportation Engineering Support Contract. Reported by 3 outlets, first: NASA.",
+        "Morrow Brief card. Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q. Reported by 3 outlets, first: MarketWatch.",
+        "Morrow Brief card. Senator Hawley introduces a data center moratorium bill, the first from a Republican. Reported by 2 outlets, first: TechCrunch."
+      ],
+      "telegram": "<b>Morrow Brief</b> · Thu 10 Dec\n\n<b>1.</b> <a href=\"https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html\">Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers</a>\nThe Gemini AI \"minis\" agents work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic alongside its own models.\nBig US Tech · 3 outlets: <a href=\"https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html\">CNBC</a> · <a href=\"https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/\">TechCrunch</a> · <a href=\"https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis\">The Verge</a>\n\n<b>2.</b> <a href=\"https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html\">Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others</a>\nBig US Tech · 3 outlets, first: CNBC\n\n<b>3.</b> <a href=\"https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/\">NASA Awards Moon Base Transportation Engineering Support Contract</a>\nSpace &amp; Aircraft · 3 outlets, first: NASA\n\n<b>4.</b> <a href=\"https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories\">Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q</a>\nMarkets · 3 outlets, first: MarketWatch\n\n<b>5.</b> <a href=\"https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/\">Senator Hawley introduces a data center moratorium bill, the first from a Republican</a>\nAI &amp; Chips · 2 outlets, first: TechCrunch\n\nMarkets: S&amp;P 500 ▲0.01% · Nasdaq ▲0.16% · Dow Jones ▼0.01% · IHSG (Jakarta) ▼1.68%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Morrow Brief · Thu 10 Dec\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe whole edition, with index levels and stock prices, is one Telegram message every day at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers\n\n3 outlets: CNBC, TechCrunch +1\nhttps://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+        "2/5 Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others\n\n3 outlets, first: CNBC\nhttps://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+        "3/5 NASA Awards Moon Base Transportation Engineering Support Contract\n\n3 outlets, first: NASA\nhttps://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+        "4/5 Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q\n\nNvidia was able to get the much-anticipated filing out by its extended deadline.\n\n3 outlets, first: MarketWatch\nhttps://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+        "5/5 Senator Hawley introduces a data center moratorium bill, the first from a Republican\n\nRepublican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.\n\n2 outlets, first: TechCrunch\nhttps://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+      ],
+      "threads": "Morrow Brief · Thu 10 Dec\n\n1. Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers (CNBC +2)\n2. Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others (CNBC +2)\n3. NASA Awards Moon Base Transportation Engineering Support Contract (NASA +2)\n\n+2 more from MarketWatch, TechCrunch. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Morrow Brief · Thursday 10 December 2026\n\n1. Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers\n   The Gemini AI \"minis\" agents work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic alongside its own models.\n   Reported by 3 outlets: CNBC, TechCrunch, The Verge\n\n2. Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others\n   The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.\n   Reported by 3 outlets, first: CNBC\n\n3. NASA Awards Moon Base Transportation Engineering Support Contract\n   Reported by 3 outlets, first: NASA\n\n4. Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q\n   Nvidia was able to get the much-anticipated filing out by its extended deadline.\n   Reported by 3 outlets, first: MarketWatch\n\n5. Senator Hawley introduces a data center moratorium bill, the first from a Republican\n   Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.\n   Reported by 2 outlets, first: TechCrunch\n\nMarkets: S&P 500 ▲0.01% · Nasdaq ▲0.16% · Dow Jones ▼0.01% · IHSG (Jakarta) ▼1.68%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#BigTech #OpenAI #Nvidia #Space #NASA",
+      "telegram_edition": "<b>MORROW BRIEF</b> · Thu 10 Dec\n31 stories · 14 outlets\nTap the outlet's name to read a story.\n\n<b><u>BIG US TECH</u></b>\n\n<b>1</b>  Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers · <a href=\"https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html\">CNBC</a> +2\n<i>The Gemini AI \"minis\" agents work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic alongside its own models.</i>\n\n<b>2</b>  Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others · <a href=\"https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html\">CNBC</a> +2\n\n<b>3</b>  Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar · <a href=\"https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/\">Ars Technica</a> +1\n\n<b>4</b>  Microsoft finally addresses years of complaints about Windows Search · <a href=\"https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/\">Ars Technica</a>\n\n<b>5</b>  The Guy Behind Siri Wants to Make Online Shopping Less Scammy · <a href=\"https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/\">Wired</a>\n\n<b>6</b>  Amazon Bee Eclipse Review: AI Notetaking Assistant · <a href=\"https://www.wired.com/review/amazon-bee-eclipse/\">Wired</a> +1\n\n<b><u>SPACE &amp; AIRCRAFT</u></b>\n\n<b>7</b>  NASA Awards Moon Base Transportation Engineering Support Contract · <a href=\"https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/\">NASA</a> +2\n\n<b>8</b>  NASA Invites Media to Artemis III Short Stack Tanking Test · <a href=\"https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/\">NASA</a>\n\n<b>9</b>  SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast · <a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos\">Space.com</a>\n\n<b>10</b>  California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station · <a href=\"https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/\">Spaceflight Now</a>\n\n<b>11</b>  Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout · <a href=\"https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/\">Teslarati</a>\n\n<b><u>MARKETS</u></b>\n\n<b>12</b>  Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q · <a href=\"https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories\">MarketWatch</a> +2\n<i>Nvidia was able to get the much-anticipated filing out by its extended deadline.</i>\n\n<b>13</b>  DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead · <a href=\"https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html\">CNBC</a> +1\n\n<b>14</b>  Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors · <a href=\"https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html\">CNBC</a>\n\n<b>15</b>  Why stocks staged a late comeback, even after the Fed warned of more rate hikes · <a href=\"https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b>16</b>  Bunga Fed Naik, Isu AS-China Mengancam: BEI Bakal Buka Suara Hari Ini · <a href=\"https://www.cnbcindonesia.com/research/20261209160426-128-792544/bunga-fed-naik-isu-as-china-mengancam-bei-bakal-buka-suara-hari-ini\">CNBC Indonesia</a>\n\n<b>17</b>  Tok! The Fed Naikkan Suku Bunga 25 Bps, Isyaratkan 2x Kenaikan di 2027 · <a href=\"https://www.cnbcindonesia.com/research/20261210042054-128-792743/tok-the-fed-naikkan-suku-bunga-25-bps-isyaratkan-2x-kenaikan-di-2027\">CNBC Indonesia</a>\n\n<b><u>AI &amp; CHIPS</u></b>\n\n<b>18</b>  Senator Hawley introduces a data center moratorium bill, the first from a Republican · <a href=\"https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/\">TechCrunch</a> +1\n\n<b>19</b>  ChatGPT is once again Apple’s most downloaded free iPhone app in the US · <a href=\"https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/\">TechCrunch</a>\n\n<b>20</b>  New Data Center Demos an Energy-Saving Mode · <a href=\"https://spectrum.ieee.org/aurora-energy-flexible-data-center\">IEEE Spectrum</a>\n\n<b>21</b>  New York governor says she made ‘over 500’ reforms with the help of AI · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms\">The Verge</a>\n\n<b>22</b>  Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it · <a href=\"https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety\">The Verge</a>\n\n<b><u>ROBOTICS</u></b>\n\n<b>23</b>  Russia Wants to Protect Its Data Centers From Drone Attacks · <a href=\"https://spectrum.ieee.org/russian-data-centers-drone-attacks\">IEEE Spectrum</a>\n\n<b>24</b>  Inside Neuralink’s brain-controlled robot arm · <a href=\"https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/\">The Robot Report</a>\n\n<b>25</b>  A surgeon’s take on J&amp;J’s Monarch robot for kidney stones · <a href=\"https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/\">The Robot Report</a>\n\n<b><u>TECHNOLOGY</u></b>\n\n<b>26</b>  Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals · <a href=\"https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/\">TechCrunch</a> +1\n\n<b>27</b>  This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too · <a href=\"https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/\">TechCrunch</a>\n\n<b>28</b>  Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp · <a href=\"https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/\">Engadget</a>\n\n<b>29</b>  The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded · <a href=\"https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/\">Wired</a>\n\n<b>30</b>  Apple takes its $2 billion EU fine to court · <a href=\"https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/\">Engadget</a>\n\n<b>31</b>  AirPods Pro 3 Are Still at Their Black Friday Price · <a href=\"https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/\">Wired</a>\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,258.07 ▲0.01%\nNasdaq         24,063.38 ▲0.16%\nDow Jones      50,735.17 ▼0.01%\nIHSG (Jakarta)  5,262.60 ▼1.68%\nGold (XAU)      3,849.40 ▲1.38%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  352.27 ▼0.5%\nAMD   437.85 ▲4.5%\nAMZN  257.55 ▼0.7%\nBRK-B 571.49 ▼1.0%\nGOOGL 282.54 ▼0.7%\nIBM   283.59 ▼0.9%\nINTC   57.55 ▲4.0%\nKO     96.08 ▼1.0%\nMAR   426.33 ▼1.3%\nMETA  651.17 ▼1.4%\nMSFT  457.89 ▼4.0%\nMU    739.08 ▲11.1%\nNVDA  132.82 ▲2.3%\nSTX   537.92 ▲4.7%\nTSLA  349.02 ▼4.3%\nTSM   341.43 ▲1.1%\n\nIDR\nANTM 2,760 =0.0%\nBBCA 5,875 ▼2.9%\nBBRI 3,000 ▼0.7%\nBMRI 3,930 ▼0.8%\nPGEO   845 ▼1.7%\nTLKM 2,090 ▼0.9%</pre>\nNot financial advice.\n\nEvery summary, the charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "telegram_cover": "cards/2026-12-10/digest-photos.jpg",
+      "created_at": "2026-12-10T01:00:05+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:70",
+          "at": "2026-12-10T01:00:10+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b19f99fd456f1c6e630af91",
+          "at": "2026-12-10T01:00:10+00:00"
+        }
+      }
+    },
+    "digest-2026-12-11": {
+      "id": "digest-2026-12-11",
+      "kind": "digest",
+      "date": "2026-12-11",
+      "story_ids": [
+        "2428f01339",
+        "e5918aab13",
+        "9af6679c85",
+        "d42bd93a5a",
+        "862afd1dbf"
+      ],
+      "cards": [
+        "cards/2026-12-11/digest.png",
+        "cards/2026-12-11/2428f01339.png",
+        "cards/2026-12-11/e5918aab13.png",
+        "cards/2026-12-11/9af6679c85.png",
+        "cards/2026-12-11/d42bd93a5a.png",
+        "cards/2026-12-11/862afd1dbf.png"
+      ],
+      "alts": [
+        "Morrow Brief for Friday 11 December 2026: Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling; Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary; A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction; Sony’s XM4C headphones are cheaper now than they were on…",
+        "Morrow Brief card. Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling. Reported by 4 outlets: The Verge, MarketWatch, TechCrunch, Ars Technica.",
+        "Morrow Brief card. Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary. Reported by 3 outlets, first: CNBC.",
+        "Morrow Brief card. A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction. Reported by 2 outlets, first: MarketWatch.",
+        "Morrow Brief card. Sony’s XM4C headphones are cheaper now than they were on Black Friday. Reported by 2 outlets, first: The Verge.",
+        "Morrow Brief card. FBI data breach exposed personal information of 100,000 people, lawmaker says. Reported by 2 outlets, first: TechCrunch."
+      ],
+      "telegram": "<b>Morrow Brief</b> · Fri 11 Dec\n\n<b>1.</b> <a href=\"https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing\">Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling</a>\nNvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling.\nAI &amp; Chips · 4 outlets: <a href=\"https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing\">The Verge</a> · <a href=\"https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories\">MarketWatch</a> · <a href=\"https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/\">TechCrunch</a> · <a href=\"https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/\">Ars Technica</a>\n\n<b>2.</b> <a href=\"https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html\">Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary</a>\nBig US Tech · 3 outlets, first: CNBC\n\n<b>3.</b> <a href=\"https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories\">A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction</a>\nMarkets · 2 outlets, first: MarketWatch\n\n<b>4.</b> <a href=\"https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale\">Sony’s XM4C headphones are cheaper now than they were on Black Friday</a>\nBig US Tech · 2 outlets, first: The Verge\n\n<b>5.</b> <a href=\"https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/\">FBI data breach exposed personal information of 100,000 people, lawmaker says</a>\nTechnology · 2 outlets, first: TechCrunch\n\nMarkets: S&amp;P 500 ▼2.91% · Nasdaq ▼3.03% · Dow Jones ▼3.13% · IHSG (Jakarta) ▲0.95%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Morrow Brief · Fri 11 Dec\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe whole edition, with index levels and stock prices, is one Telegram message every day at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling\n\n4 outlets: The Verge, MarketWatch +2\nhttps://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+        "2/5 Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary\n\nNvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned.\n\n3 outlets, first: CNBC\nhttps://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+        "3/5 A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction\n\nNscale announced it would be delaying construction of a major data center in West Virginia.\n\n2 outlets, first: MarketWatch\nhttps://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+        "4/5 Sony’s XM4C headphones are cheaper now than they were on Black Friday\n\nIf you missed out on Sony’s excellent headphone deals during Black Friday, you’re in luck.\n\n2 outlets, first: The Verge\nhttps://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
+        "5/5 FBI data breach exposed personal information of 100,000 people, lawmaker says\n\nRep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.\n\n2 outlets, first: TechCrunch\nhttps://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+      ],
+      "threads": "Morrow Brief · Fri 11 Dec\n\n1. Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling (The Verge +3)\n2. Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary (CNBC +2)\n3. A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction (MarketWatch +1)\n\n+2 more from The Verge, TechCrunch. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Morrow Brief · Friday 11 December 2026\n\n1. Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling\n   Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling.\n   Reported by 4 outlets: The Verge, MarketWatch, TechCrunch, Ars Technica\n\n2. Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary\n   Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned.\n   Reported by 3 outlets, first: CNBC\n\n3. A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction\n   Nscale announced it would be delaying construction of a major data center in West Virginia.\n   Reported by 2 outlets, first: MarketWatch\n\n4. Sony’s XM4C headphones are cheaper now than they were on Black Friday\n   If you missed out on Sony’s excellent headphone deals during Black Friday, you’re in luck.\n   Reported by 2 outlets, first: The Verge\n\n5. FBI data breach exposed personal information of 100,000 people, lawmaker says\n   Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.\n   Reported by 2 outlets, first: TechCrunch\n\nMarkets: S&P 500 ▼2.91% · Nasdaq ▼3.03% · Dow Jones ▼3.13% · IHSG (Jakarta) ▲0.95%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#AI #Chips #Nvidia #BigTech #Markets",
+      "telegram_edition": "<b>MORROW BRIEF</b> · Fri 11 Dec\n33 stories · 15 outlets\nTap the outlet's name to read a story.\n\n<b><u>AI &amp; CHIPS</u></b>\n\n<b>1</b>  Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling · <a href=\"https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing\">The Verge</a> +3\n\n<b>2</b>  The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude · <a href=\"https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants\">The Verge</a>\n\n<b>3</b>  Google engineer resigns over ‘reckless pace of AI development’ · <a href=\"https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\">TechCrunch</a>\n\n<b>4</b>  Instinct brings its AI agent to Google Messages with RCS support · <a href=\"https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/\">TechCrunch</a>\n\n<b>5</b>  New Data Center Demos an Energy-Saving Mode · <a href=\"https://spectrum.ieee.org/aurora-energy-flexible-data-center\">IEEE Spectrum</a>\n\n<b>6</b>  AI Feature Films Test the Limits of Model Consistency · <a href=\"https://spectrum.ieee.org/ai-movie-seedance-sora-films\">IEEE Spectrum</a>\n\n<b><u>BIG US TECH</u></b>\n\n<b>7</b>  Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary · <a href=\"https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html\">CNBC</a> +2\n\n<b>8</b>  Chip export control bills in peril as House fails to advance defense authorization measure · <a href=\"https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html\">CNBC</a>\n\n<b>9</b>  Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee · <a href=\"https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/\">Wired</a>\n\n<b>10</b>  Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says. · <a href=\"https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/\">Ars Technica</a>\n\n<b>11</b>  Sony’s XM4C headphones are cheaper now than they were on Black Friday · <a href=\"https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale\">The Verge</a> +1\n\n<b>12</b>  Polymarket sues Utah, says gambling ban violates First Amendment speech rights · <a href=\"https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/\">Ars Technica</a> +1\n<i>Polymarket claims speech violation after being forced to halt trading in Utah.</i>\n\n<b><u>MARKETS</u></b>\n\n<b>13</b>  A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction · <a href=\"https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories\">MarketWatch</a> +1\n\n<b>14</b>  U.S. consumer prices dip in November, but annual rate still 3.7% · <a href=\"https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html\">CNBC</a>\n\n<b>15</b>  Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return · <a href=\"https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b>16</b>  Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner · <a href=\"https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html\">CNBC</a>\n\n<b>17</b>  Indonesia vows to safeguard fiscal credibility amid Fed rate hike · <a href=\"https://en.antaranews.com/news/449291/indonesia-vows-to-safeguard-fiscal-credibility-amid-fed-rate-hike\">Antara News</a> +1\n\n<b>18</b>  Bunga The Fed Naik, Apa BI Rate Harus Ikutan? Ini Kata Kemenkeu · <a href=\"https://www.cnbcindonesia.com/news/20261210151547-4-792975/bunga-the-fed-naik-apa-bi-rate-harus-ikutan-ini-kata-kemenkeu\">CNBC Indonesia</a>\n\n<b><u>ROBOTICS</u></b>\n\n<b>19</b>  Russia Wants to Protect Its Data Centers From Drone Attacks · <a href=\"https://spectrum.ieee.org/russian-data-centers-drone-attacks\">IEEE Spectrum</a>\n\n<b>20</b>  How Hai Robotics doubled its contracted robots in three months · <a href=\"https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/\">The Robot Report</a>\n\n<b>21</b>  Black Forest Labs acquires mimic robotics · <a href=\"https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/\">The Robot Report</a>\n\n<b><u>SPACE &amp; AIRCRAFT</u></b>\n\n<b>22</b>  NASA’s Space Station Research Advances Future Moon, Mars Infrastructure · <a href=\"https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/\">NASA</a>\n\n<b>23</b>  10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says · <a href=\"https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says\">Space.com</a>\n\n<b>24</b>  More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers · <a href=\"https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/\">NASA</a>\n\n<b>25</b>  Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office · <a href=\"https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/\">Spaceflight Now</a>\n\n<b>26</b>  The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question · <a href=\"https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question\">Space.com</a>\n\n<b>27</b>  Tesla expands driverless Cybercab Robotaxi rides to Miami · <a href=\"https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/\">Teslarati</a>\n\n<b><u>TECHNOLOGY</u></b>\n\n<b>28</b>  FBI data breach exposed personal information of 100,000 people, lawmaker says · <a href=\"https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/\">TechCrunch</a> +1\n\n<b>29</b>  Allstate’s website is down again, while agents complain of continued outages · <a href=\"https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/\">TechCrunch</a>\n\n<b>30</b>  Kodak is bringing back microfilm, pitching it as a defense against cyberattacks · <a href=\"https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/\">Engadget</a> +1\n\n<b>31</b>  Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says · <a href=\"https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/\">Engadget</a>\n\n<b>32</b>  Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026) · <a href=\"https://www.wired.com/gallery/gifts-for-gym-bros-2026/\">Wired</a>\n\n<b>33</b>  T-Mobile Promo Codes: 25% Off | December 2026 · <a href=\"https://www.wired.com/story/t-mobile-business-promo-code/\">Wired</a>\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,046.57 ▼2.91%\nNasdaq         23,334.34 ▼3.03%\nDow Jones      49,148.59 ▼3.13%\nIHSG (Jakarta)  5,312.35 ▲0.95%\nGold (XAU)      3,686.60 ▼3.03%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  341.43 ▼3.1%\nAMD   407.45 ▼6.9%\nAMZN  249.89 ▼3.0%\nBRK-B 563.55 ▼1.4%\nGOOGL 271.98 ▼3.7%\nIBM   278.38 ▼1.8%\nINTC   53.28 ▼7.4%\nKO     95.18 ▼0.9%\nMAR   421.29 ▼1.2%\nMETA  649.34 ▼0.3%\nMSFT  441.60 ▼3.6%\nMU    709.77 ▼4.0%\nNVDA  125.57 ▼5.5%\nSTX   504.57 ▼6.2%\nTSLA  347.87 ▼0.3%\nTSM   324.26 ▼5.0%\n\nIDR\nANTM 2,740 ▼0.7%\nBBCA 6,025 ▲2.6%\nBBRI 3,010 ▲0.3%\nBMRI 3,900 ▼0.8%\nPGEO   855 ▲1.2%\nTLKM 2,110 ▲1.0%</pre>\nNot financial advice.\n\nEvery summary, the charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "telegram_cover": "cards/2026-12-11/digest-photos.jpg",
+      "created_at": "2026-12-11T01:00:04+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:71",
+          "at": "2026-12-11T01:00:09+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b1b4b20898034b452287964",
+          "at": "2026-12-11T01:00:09+00:00"
+        }
+      }
+    },
+    "digest-2026-12-12": {
+      "id": "digest-2026-12-12",
+      "kind": "digest",
+      "date": "2026-12-12",
+      "story_ids": [
+        "4e1d9ef95b",
+        "7329659626",
+        "704abe9d6f",
+        "3c6b8be360",
+        "f2ba9acac7"
+      ],
+      "cards": [
+        "cards/2026-12-12/digest.png",
+        "cards/2026-12-12/4e1d9ef95b.png",
+        "cards/2026-12-12/7329659626.png",
+        "cards/2026-12-12/704abe9d6f.png",
+        "cards/2026-12-12/3c6b8be360.png",
+        "cards/2026-12-12/f2ba9acac7.png"
+      ],
+      "alts": [
+        "Morrow Brief for Saturday 12 December 2026: Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds; OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model; Humans Have Rights. Machines Do Not; BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities; Relativity plans…",
+        "Morrow Brief card. Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds. Reported by 4 outlets: CNBC, Ars Technica, Engadget, Wired.",
+        "Morrow Brief card. OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model. Reported by 2 outlets, first: CNBC.",
+        "Morrow Brief card. Humans Have Rights. Machines Do Not. Reported by 2 outlets, first: IEEE Spectrum.",
+        "Morrow Brief card. BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities. Reported by 2 outlets, first: NASASpaceflight.",
+        "Morrow Brief card. Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal. Reported by 2 outlets, first: NASASpaceflight."
+      ],
+      "telegram": "<b>Morrow Brief</b> · Sat 12 Dec\n\n<b>1.</b> <a href=\"https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html\">Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds</a>\nCyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.\nBig US Tech · 4 outlets: <a href=\"https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html\">CNBC</a> · <a href=\"https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/\">Ars Technica</a> · <a href=\"https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/\">Engadget</a> · <a href=\"https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/\">Wired</a>\n\n<b>2.</b> <a href=\"https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html\">OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model</a>\nBig US Tech · 2 outlets, first: CNBC\n\n<b>3.</b> <a href=\"https://spectrum.ieee.org/human-vs-machine-rights\">Humans Have Rights. Machines Do Not</a>\nAI &amp; Chips · 2 outlets, first: IEEE Spectrum\n\n<b>4.</b> <a href=\"https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/\">BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities</a>\nSpace &amp; Aircraft · 2 outlets, first: NASASpaceflight\n\n<b>5.</b> <a href=\"https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/\">Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal</a>\nSpace &amp; Aircraft · 2 outlets, first: NASASpaceflight\n\nMarkets: S&amp;P 500 ▲0.28% · Nasdaq ▲1.09% · Dow Jones ▼0.31% · IHSG (Jakarta) ▼2.22%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Morrow Brief · Sat 12 Dec\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe whole edition, with index levels and stock prices, is one Telegram message every day at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds\n\n4 outlets: CNBC, Ars Technica +2\nhttps://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+        "2/5 OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model\n\nOpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.\n\n2 outlets, first: CNBC\nhttps://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+        "3/5 Humans Have Rights. Machines Do Not\n\n2 outlets, first: IEEE Spectrum\nhttps://spectrum.ieee.org/human-vs-machine-rights",
+        "4/5 BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities\n\n2 outlets, first: NASASpaceflight\nhttps://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+        "5/5 Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal\n\n2 outlets, first: NASASpaceflight\nhttps://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/"
+      ],
+      "threads": "Morrow Brief · Sat 12 Dec\n\n1. Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds (CNBC +3)\n2. OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model (CNBC +1)\n3. Humans Have Rights. Machines Do Not (IEEE Spectrum +1)\n\n+2 more from NASASpaceflight. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Morrow Brief · Saturday 12 December 2026\n\n1. Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds\n   Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.\n   Reported by 4 outlets: CNBC, Ars Technica, Engadget, Wired\n\n2. OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model\n   OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.\n   Reported by 2 outlets, first: CNBC\n\n3. Humans Have Rights. Machines Do Not\n   Reported by 2 outlets, first: IEEE Spectrum\n\n4. BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities\n   Reported by 2 outlets, first: NASASpaceflight\n\n5. Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal\n   Reported by 2 outlets, first: NASASpaceflight\n\nMarkets: S&P 500 ▲0.28% · Nasdaq ▲1.09% · Dow Jones ▼0.31% · IHSG (Jakarta) ▼2.22%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#BigTech #OpenAI #AI #Chips #Space",
+      "telegram_edition": "<b>MORROW BRIEF</b> · Sat 12 Dec\n31 stories · 13 outlets\nTap the outlet's name to read a story.\n\n<b><u>BIG US TECH</u></b>\n\n<b>1</b>  Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds · <a href=\"https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html\">CNBC</a> +3\n<i>Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.</i>\n\n<b>2</b>  OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model · <a href=\"https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html\">CNBC</a> +1\n<i>OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.</i>\n\n<b>3</b>  CDC finally reports all measles deaths after RFK Jr. deleted some from data · <a href=\"https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/\">Ars Technica</a> +1\n\n<b>4</b>  Google’s SynthID Detector is checking for C2PA metadata now · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video\">The Verge</a>\n\n<b>5</b>  This is Microsoft’s new Windows 11 wallpaper · <a href=\"https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper\">The Verge</a>\n\n<b>6</b>  As medical bills crush Americans, healthcare CEOs take home $4.3B: Report · <a href=\"https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/\">Ars Technica</a>\n\n<b><u>MARKETS</u></b>\n\n<b>7</b>  The 10-year Treasury yield is falling fast in December as investors flip between relief and fear · <a href=\"https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b>8</b>  Rupiah-IHSG Loyo di Momentum Pemilihan: Ini Bukan Soal Wapres! · <a href=\"https://www.cnbcindonesia.com/market/20261211185251-17-793466/rupiah-ihsg-loyo-di-momentum-pemilihan-ini-bukan-soal-wapres\">CNBC Indonesia</a>\n\n<b>9</b>  Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes · <a href=\"https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html\">CNBC</a>\n\n<b>10</b>  Harga Emas Dunia Babak Belur Pekan Ini, The Fed Jadi Biang Keroknya · <a href=\"https://www.cnbcindonesia.com/research/20261212065036-128-793551/harga-emas-dunia-babak-belur-pekan-ini-the-fed-jadi-biang-keroknya\">CNBC Indonesia</a>\n\n<b>11</b>  Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey · <a href=\"https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html\">CNBC</a>\n\n<b>12</b>  Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans · <a href=\"https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b><u>AI &amp; CHIPS</u></b>\n\n<b>13</b>  Humans Have Rights. Machines Do Not · <a href=\"https://spectrum.ieee.org/human-vs-machine-rights\">IEEE Spectrum</a> +1\n\n<b>14</b>  SpaceX is building a 64-foot wall around its data center. Will it stop complaints? · <a href=\"https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/\">TechCrunch</a>\n\n<b>15</b>  SpaceX-inspired heat pump startup raises $320M to cool data centers · <a href=\"https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/\">TechCrunch</a>\n\n<b>16</b>  The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude · <a href=\"https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants\">The Verge</a>\n\n<b>17</b>  Elizabeth Warren is sharpening her knives for the AI industry · <a href=\"https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang\">The Verge</a>\n\n<b>18</b>  New Data Center Demos an Energy-Saving Mode · <a href=\"https://spectrum.ieee.org/aurora-energy-flexible-data-center\">IEEE Spectrum</a>\n\n<b><u>ROBOTICS</u></b>\n\n<b>19</b>  The hidden data problem holding back physical AI · <a href=\"https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/\">The Robot Report</a>\n\n<b>20</b>  Why cataract surgery is an eye-opening challenge for robots · <a href=\"https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/\">The Robot Report</a>\n\n<b><u>SPACE &amp; AIRCRAFT</u></b>\n\n<b>21</b>  BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities · <a href=\"https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/\">NASASpaceflight</a> +1\n\n<b>22</b>  Historical Wind Tunnel Gallery · <a href=\"https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/\">NASA</a>\n\n<b>23</b>  Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal · <a href=\"https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/\">NASASpaceflight</a> +1\n\n<b>24</b>  SpaceX launches mysterious US spy satellite to orbit from California · <a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53\">Space.com</a>\n\n<b>25</b>  Basic Object Motion · <a href=\"https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/\">NASA</a>\n\n<b>26</b>  On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century · <a href=\"https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026\">Space.com</a>\n\n<b><u>TECHNOLOGY</u></b>\n\n<b>27</b>  Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others · <a href=\"https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/\">Engadget</a>\n\n<b>28</b>  Anthropic co-founder Tom Brown is giving kids a piece of the AI boom · <a href=\"https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/\">TechCrunch</a>\n\n<b>29</b>  Threads gets its own version of Instagram’s ‘Close Friends’ · <a href=\"https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/\">TechCrunch</a>\n\n<b>30</b>  The AirPods Custom EQ is simple. Apple says that's exactly what users wanted · <a href=\"https://www.engadget.com/2343836/apple-airpods-custom-eq-development/\">Engadget</a>\n\n<b>31</b>  Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026) · <a href=\"https://www.wired.com/gallery/gifts-for-gym-bros-2026/\">Wired</a>\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,066.17 ▲0.28%\nNasdaq         23,587.96 ▲1.09%\nDow Jones      48,993.88 ▼0.31%\nIHSG (Jakarta)  5,194.49 ▼2.22%\nGold (XAU)      3,753.40 ▲0.20%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  338.65 ▼0.8%\nAMD   420.28 ▲3.1%\nAMZN  252.39 ▲1.0%\nBRK-B 560.72 ▼0.5%\nGOOGL 268.85 ▼1.2%\nIBM   275.30 ▼1.1%\nINTC   54.65 ▲2.6%\nKO     94.18 ▼1.1%\nMAR   417.82 ▼0.8%\nMETA  687.34 ▲5.9%\nMSFT  439.91 ▼0.4%\nMU    756.75 ▲6.6%\nNVDA  127.53 ▲1.6%\nSTX   509.54 ▲1.0%\nTSLA  349.17 ▲0.4%\nTSM   330.97 ▲2.1%\n\nIDR\nANTM 2,710 ▼1.1%\nBBCA 5,900 ▼2.1%\nBBRI 2,900 ▼3.7%\nBMRI 3,780 ▼3.1%\nPGEO   850 ▼0.6%\nTLKM 2,090 ▼0.9%</pre>\nNot financial advice.\n\nEvery summary, the charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "telegram_cover": "cards/2026-12-12/digest-photos.jpg",
+      "created_at": "2026-12-12T01:00:04+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:72",
+          "at": "2026-12-12T01:00:08+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b1c9c9cf30f22d7069af1db",
+          "at": "2026-12-12T01:00:08+00:00"
+        }
+      }
+    }
+  }
+}
