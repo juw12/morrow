@@ -888,16 +888,14 @@
           "at": "2026-12-19T11:05:17+00:00"
         },
         "instagram": {
-          "status": "sending",
+          "status": "expired",
           "attempts": 1,
-          "detail": "Buffer refused the API key (HTTP 401)",
-          "claim": "50507849032-1"
+          "detail": "older than 3 hours when delivery was tried"
         },
         "threads": {
-          "status": "sending",
+          "status": "expired",
           "attempts": 1,
-          "detail": "Buffer refused the API key (HTTP 401)",
-          "claim": "50507849032-1"
+          "detail": "older than 3 hours when delivery was tried"
         },
         "x": {
           "status": "skipped",
