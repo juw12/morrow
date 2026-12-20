@@ -479,7 +479,13 @@ Instagram is still to be connected in Buffer; until then it is recorded as `skip
    number in a post link `t.me/c/<number>/<post>`. (For a new bot: create it with @BotFather, then run the
    "Morrow Brief bot" workflow with action `setup`, then `photo`.)
 3. In Buffer, connect the Instagram, Threads and X accounts and create an API key. A separate Buffer account for
-   Morrow Brief keeps it apart from any personal channels.
+   Morrow Brief keeps it apart from any personal channels. **Buffer's keys run out**: 30 days unless another
+   time is picked, at most 1 year. Pick "1 year". The key of 14 November 2026 had the 30 days: from 14 December
+   Buffer answered "Access token is not valid" (HTTP 401) and no thread went out on X until a new key was set.
+   A refused key now shows as an error annotation on the run's page (`key_warnings`). On the MacBook Pro,
+   `Give Buffer a new key.command` (in `~/Documents/Vector/2026-12-20_20-57-55`) opens Buffer's API page, takes
+   the new key hidden, checks it with Buffer and puts it in this secret and in ReachPilot, which posts through
+   the same Buffer login; the day it runs out is written to `buffer-key-status.json` next to it.
 4. List the channel ids:
    ```
    BUFFER_API_KEY=... python scripts/social_post.py channels

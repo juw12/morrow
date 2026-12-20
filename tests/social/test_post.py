@@ -582,6 +582,12 @@ class DeliverTest(unittest.TestCase):
         self.assertEqual(self.statuses()["telegram"], "skipped")
         self.assertEqual(self.http.count("createPost"), 0)
         self.assert_no_secret(*log)
+        # A refused key is flagged on the run's page, once, without the key.
+        warnings = post_module.key_warnings(log)
+        self.assertEqual(len(warnings), 1)
+        self.assertTrue(warnings[0].startswith("::error title=Buffer refused BUFFER_API_KEY::"))
+        self.assert_no_secret(*warnings)
+        self.assertEqual(post_module.key_warnings(["digest-2026-11-14 x: delivered (buffer:1)"]), [])
 
     def test_a_buffer_error_message_is_recorded(self):
         self.http.create = [FakeResponse(200, {"data": {"createPost": {
