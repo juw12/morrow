@@ -782,6 +782,18 @@ def command_build(args, http=requests) -> int:
     return 0
 
 
+def key_warnings(lines: list[str]) -> list[str]:
+    """A GitHub annotation when Buffer refuses the key, so it shows on the run's page and not only in its log.
+
+    Buffer's API keys run out (30 days unless a longer time is picked): from 14 to 20 Dec 2026 the key of
+    14 Nov was refused and the X thread did not go out, while every run stayed green."""
+    if not any("Buffer refused the API key" in line for line in lines):
+        return []
+    return ["::error title=Buffer refused BUFFER_API_KEY::Nothing goes out on X, Threads or Instagram. Buffer's keys "
+            "run out: make a new one (Expiration: 1 year) at https://publish.buffer.com/settings/api and set the "
+            "secret BUFFER_API_KEY. See docs/RESUME.md."]
+
+
 def command_deliver(args) -> int:
     out_dir = Path(args.out)
     state = load_state(out_dir / "state.json")
@@ -789,6 +801,8 @@ def command_deliver(args) -> int:
                     image_bases=args.image_base or [], image_wait=args.image_wait, run_id=args.run_id)
     save_state(out_dir / "state.json", state)
     report(lines or ["nothing to deliver"])
+    for warning in key_warnings(lines):
+        print(warning)
     return 0
 
 
