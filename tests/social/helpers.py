@@ -26,9 +26,14 @@ def real_edition() -> dict:
     return feed.parse_edition((FIXTURES / "edition.html").read_text(encoding="utf-8"))
 
 
+def nonce(number: int) -> str:
+    """A made-up word of its own for each number, so two made-up headlines are never on the same news."""
+    return "".join("bcdfghjklm"[int(digit)] for digit in str(number)) + "ax"
+
+
 def story(number: int, section: str = "ai", coverage: int = 1, **fields) -> dict:
     base = {
-        "title": f"Story number {number} about something that happened",
+        "title": f"Story number {number} about {nonce(number)} and {nonce(number + 500)} today",
         "url": f"https://example.com/story-{number}",
         "source": f"Outlet {number}",
         "section": section,

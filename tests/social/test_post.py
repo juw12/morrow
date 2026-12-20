@@ -43,7 +43,9 @@ def at(hour: int, minute: int = 0, day: int = 14) -> dt.datetime:
 def real_edition_post() -> dict:
     """The digest of the real fixture page, with the one-message edition, as the workflow builds it."""
     edition = real_edition()
-    return feed.digest_post(feed.pick_digest(edition["stories"]), edition["markets"], edition["date"], edition)
+    shown, unlisted, _ = post_module.message_edition(edition, [])
+    stories = feed.pick_digest([item for item in shown["stories"] if item["id"] not in unlisted])
+    return feed.digest_post(stories, edition["markets"], edition["date"], shown, unlisted)
 
 
 def telegram_calls(http: FakeHttp) -> list[tuple[str, dict]]:
@@ -51,18 +53,26 @@ def telegram_calls(http: FakeHttp) -> list[tuple[str, dict]]:
     return [(url.rsplit("/", 1)[1], kwargs["data"]) for url, kwargs in http.calls if "api.telegram.org" in url]
 
 
-def alert_edition() -> dict:
-    """Five digest stories plus six more that three or more outlets report."""
+def morning_stories() -> list[dict]:
+    """The page at 08:00: five digest stories and eight more, all of them in the morning message."""
     stories = [story(1, "space", 6, kind="lead")]
     stories += [story(n, section, 5) for n, section in ((2, "ai"), (3, "ai"), (4, "big_tech"), (5, "big_tech"))]
     stories += [story(n, "robotics", 4) for n in (6, 7)]
     stories += [story(n, "technology", 3) for n in (8, 9, 10, 11)]
     stories += [story(12, "markets_news", 2), story(13, "markets_news", 1)]
-    return edition_from(stories)
+    return stories
+
+
+def alert_edition() -> dict:
+    """The page later that day: the morning's stories plus six new ones that three or more outlets report."""
+    later = [story(n, section, 4) for n, section in ((20, "robotics"), (21, "ai"), (22, "technology"))]
+    later += [story(n, section, 3) for n, section in ((23, "space"), (24, "big_tech"), (25, "markets_news"))]
+    return edition_from(morning_stories() + later)
 
 
 class PlanTest(unittest.TestCase):
     def setUp(self):
+        self.morning = edition_from(morning_stories())
         self.edition = alert_edition()
         self.state = post_module.empty_state()
 
@@ -135,6 +145,11 @@ class PlanTest(unittest.TestCase):
         self.assertEqual(naps, [])
         self.assertIn("no wait", said.getvalue())
 
+    def morning_digest(self) -> dict:
+        """Freeze the 08:00 message from the morning page, as the first run of the day does."""
+        post, _ = post_module.plan(self.morning, self.state, at(8))
+        return post_module.freeze(self.state, post, at(8))
+
     def test_first_post_of_the_day_is_the_digest_and_there_is_only_one(self):
         first = self.freeze_next(at(8))
         self.assertEqual(first["kind"], "digest")
@@ -151,7 +166,7 @@ class PlanTest(unittest.TestCase):
         self.assertIn("a digest needs 3", reason)
 
     def test_alerts_wait_ninety_minutes(self):
-        self.freeze_next(at(8))
+        self.morning_digest()
         post, reason = post_module.plan(self.edition, self.state, at(9, 29))
         self.assertIsNone(post)
         self.assertIn("alerts wait 90", reason)
@@ -159,7 +174,8 @@ class PlanTest(unittest.TestCase):
         self.assertEqual(post["kind"], "alert")
 
     def test_at_most_four_alerts_a_day_and_never_a_repeat(self):
-        frozen = [self.freeze_next(at(8) + dt.timedelta(minutes=91 * step)) for step in range(0, 9)]
+        frozen = [self.morning_digest()]
+        frozen += [self.freeze_next(at(8) + dt.timedelta(minutes=91 * step)) for step in range(1, 9)]
         alerts = [item for item in frozen if item and item["kind"] == "alert"]
         self.assertEqual(len(alerts), post_module.MAX_ALERTS_PER_DAY)
         posted = [story_id for item in frozen if item for story_id in item["story_ids"]]
@@ -178,7 +194,7 @@ class PlanTest(unittest.TestCase):
         self.assertIn("3 or more outlets", reason)
 
     def test_freeze_refuses_a_story_already_posted_today(self):
-        digest = self.freeze_next(at(8))
+        digest = self.morning_digest()
         by_id = {item["id"]: item for item in self.edition["stories"]}
         repeat = feed.story_post(by_id[digest["story_ids"][0]], self.edition["date"])
         with self.assertRaises(ValueError):
@@ -191,6 +207,119 @@ class PlanTest(unittest.TestCase):
         self.assertIs(first, again)
         self.assertEqual(first["created_at"], "2026-11-14T01:00:00+00:00")
         self.assertEqual(set(first["targets"]), set(post_module.TARGETS))
+
+
+def old_posts() -> dict:
+    """The morning message and the 18:05 alert of 19 Dec 2026 as they were frozen, before posts kept the list
+    of the stories they showed."""
+    return json.loads((helpers.FIXTURES / "posts_2026-12-19.json").read_text(encoding="utf-8"))["posts"]
+
+
+def december(hour: int, minute: int = 0, day: int = 20) -> dt.datetime:
+    return dt.datetime(2026, 12, day, hour, minute, tzinfo=WIB)
+
+
+NSF = "https://www.nasaspaceflight.com/2026/12/"
+SPACE_COM = "https://www.space.com/"
+
+
+class RepeatPlanTest(unittest.TestCase):
+    """Nothing goes out twice: not as an alert after the morning message, not in the next mornings' messages."""
+
+    def setUp(self):
+        self.state = post_module.empty_state()
+
+    def freeze_at(self, edition: dict, moment: dt.datetime) -> tuple[dict | None, str]:
+        post, reason = post_module.plan(edition, self.state, moment)
+        if post:
+            post_module.freeze(self.state, post, moment)
+        return post, reason
+
+    def test_a_story_in_the_morning_message_never_comes_again_as_an_alert(self):
+        morning = edition_from(morning_stories())
+        digest, _ = self.freeze_at(morning, at(8))
+        listed = set(feed.edition_numbers(digest["telegram_edition"]))
+        reported = {item["url"] for item in morning["stories"] if item["coverage"] >= feed.ALERT_MIN_OUTLETS}
+        # Stories 6 to 11 have three or more outlets and are not among the digest's five, but the message listed them.
+        self.assertTrue(reported - {item["url"] for item in morning["stories"] if item["id"] in digest["story_ids"]})
+        self.assertLessEqual(reported, listed)
+        for hour in (10, 12, 14, 16, 18, 20):
+            post, reason = self.freeze_at(morning, at(hour))
+            self.assertIsNone(post, hour)
+            # Every story the message listed is used for the day, not only the digest's five.
+            self.assertIn("no unused story", reason)
+        self.assertEqual(set(self.state["days"]["2026-11-14"]["used"]), {item["id"] for item in morning["stories"]})
+
+    def test_the_next_morning_leaves_out_what_went_out_the_days_before(self):
+        first_day = morning_stories()
+        self.freeze_at(edition_from(first_day), at(8))
+        alert, _ = self.freeze_at(edition_from(first_day + [story(20, "robotics", 4)]), at(12))
+        self.assertEqual(alert["kind"], "alert")
+        # The next page still holds eight of the first day's stories and the alert's story, and three new ones.
+        new = [story(30, "ai", 2), story(31, "space", 2), story(32, "markets_news", 2)]
+        next_day = edition_from(first_day[5:] + [story(20, "robotics", 4)] + new, date="November 15, 2026")
+        digest, reason = self.freeze_at(next_day, at(8, day=15))
+        self.assertEqual(digest["kind"], "digest")
+        self.assertIn("9 stories sent in the last 3 days left out", reason)
+        self.assertEqual(sorted(feed.edition_numbers(digest["telegram_edition"])),
+                         sorted(item["url"] for item in new))
+        self.assertIn("3 stories", digest["telegram_edition"])
+        # Three days on, the first day is forgotten: a story of it may come again.
+        again, _ = self.freeze_at(edition_from(first_day, date="November 18, 2026"), at(8, day=18))
+        self.assertEqual(again["kind"], "digest")
+
+    def test_a_page_that_only_repeats_the_day_before_sends_no_message(self):
+        self.freeze_at(edition_from(morning_stories()), at(8))
+        post, reason = self.freeze_at(edition_from(morning_stories(), date="November 15, 2026"), at(8, day=15))
+        self.assertIsNone(post)
+        self.assertIn("did not go out in the last 3 days, a digest needs 3", reason)
+
+    def test_the_starship_flight_16_repeats_of_19_and_20_december_stop(self):
+        """On 19 Dec 2026 the 18:05 alert was on the news of that morning's first story, the 20 Dec message
+        opened with the alert's story again, two more of its stories had the same news, and at 12:17 another
+        alert had it once more. Replayed here from the 19 Dec posts as they were frozen then."""
+        self.state["posts"] = old_posts()
+        date = "December 20, 2026"
+        morning = [
+            story(1, "space", 3, kind="lead", source="NASASpaceflight",
+                  title="Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+                  url=NSF + "starship-flight-16-pad-2-24-completes-first-tanking-39a/"),
+            story(2, "space", 3, source="Space.com",
+                  title="SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission",
+                  url=SPACE_COM + "space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-"
+                                  "flight-16-double-catch-mission-photos"),
+            story(3, "space", 1, source="Space.com",
+                  title="SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
+                  url=SPACE_COM + "news/live/spacex-starship-flight-16-live-updates-december-19-2026"),
+            story(4, "markets_news", 2, source="CNBC",
+                  title="From market rout to rally: How we navigated Wall Street's wild week in stocks"),
+            story(5, "ai", 3, source="The Verge",
+                  title="Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019"),
+            story(6, "big_tech", 2, source="Ars Technica",
+                  title="Review: With Dune Part III, we have a sci-fi trilogy for the ages"),
+        ]
+        digest, reason = self.freeze_at(edition_from(morning, date=date), december(8))
+        message = digest["telegram_edition"]
+        self.assertNotIn("Pad 2", message)
+        self.assertIn("megarocket", message)
+        self.assertNotIn("live updates", message)
+        self.assertEqual(message.count("Starship"), 1)
+        self.assertIn("1 story sent in the last 3 days left out", reason)
+        self.assertIn("1 story on the same news as a listed one counted, not listed", reason)
+        noon = morning + [
+            story(7, "space", 3, source="NASASpaceflight",
+                  title="Starship Flight 16 set for launch with double catch attempt at Starbase",
+                  url=NSF + "starship-flight-16-catch-ship-booster/",
+                  related=[{"source": "Teslarati", "title": "SpaceX confirms Starship Flight 16 launch date",
+                            "url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date/"}]),
+        ]
+        post, reason = self.freeze_at(edition_from(noon, date=date), december(12, 17))
+        self.assertIsNone(post)
+        self.assertIn("went out already, or is on news that did", reason)
+        # Other news still gets its alert.
+        post, _ = self.freeze_at(edition_from(noon + [story(8, "markets_news", 4)], date=date), december(13))
+        self.assertEqual(post["kind"], "alert")
+        self.assertIn("Story number 8", post["telegram"])
 
 
 class PayloadTest(unittest.TestCase):
@@ -643,6 +772,19 @@ class CommandTest(unittest.TestCase):
         # The next run starts from the saved state, as it would after run 101 died.
         text = self.run_command("deliver", "--out", out, "--run", "102-1", "--now", "2026-11-14T08:30:00+07:00")
         self.assertEqual(text.count("unconfirmed, will not retry"), 4)
+
+    def test_build_the_next_day_on_the_same_stories_sends_nothing(self):
+        out = str(self.folder / "data")
+        self.run_command("build", "--page", self.page, "--out", out, "--now", "2026-11-14T08:00:00+07:00")
+        next_day = self.folder / "next-day.html"
+        next_day.write_text(Path(self.page).read_text(encoding="utf-8").replace("November 14, 2026", "November 15, 2026"),
+                            encoding="utf-8")
+        text = self.run_command("build", "--page", str(next_day), "--out", out, "--now", "2026-11-15T08:00:00+07:00")
+        self.assertIn("no new post: only 0 stories on the page that did not go out in the last 3 days", text)
+        state = json.loads((self.folder / "data" / "state.json").read_text(encoding="utf-8"))
+        self.assertEqual(list(state["posts"]), ["digest-2026-11-14"])
+        public = json.loads((self.folder / "data" / "feed.json").read_text(encoding="utf-8"))
+        self.assertEqual(public["stats"]["stories"], 31)
 
     def test_build_on_a_stale_page_posts_nothing(self):
         out = str(self.folder / "data")

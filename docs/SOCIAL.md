@@ -123,11 +123,54 @@ digest under Markets. The list is `OFF_TOPIC_PATHS` in `scripts/social_feed.py`;
 Until 17 November 2026 the digest was a photo with a 5-story caption, followed by the whole edition as two or
 three silent text messages. The 08:04 digest of that day was the last in that form.
 
-**An alert** is a single story outside the digest that 3 or more outlets report. Alerts are limited to 4 a day,
-at least 90 minutes apart, between 08:00 and 22:00 WIB. Most days have none or one. On Telegram an alert arrives
-silently; only the digest sends a notification.
+**An alert** is a single story that 3 or more outlets report and that no post had: in practice a story that
+reached the page after the 08:00 message. Alerts are limited to 4 a day, at least 90 minutes apart, between
+08:00 and 22:00 WIB. Most days have none or one. On Telegram an alert arrives silently; only the digest sends a
+notification.
 
-No story is posted twice in a day, and a story in the digest is never sent again as an alert.
+### Nothing twice
+
+Every post keeps the list of the stories it showed (`sent` in `state.json`): the morning message every story it
+lists, an alert its story with each outlet's link. What a post showed in the last 3 days (`REPEAT_DAYS`) is not
+sent again:
+
+- **Not as an alert.** A story, or any of its outlets' articles, that a post showed is never an alert. Nor is a
+  story on the same news as one a post had in the last 48 hours (`SAME_NEWS_WINDOW`), from any outlet.
+- **Not in the next morning's message.** A story that went out (the same story, the same article, or another
+  outlet's article a post linked to, on the same news) is left out of the message. The page keeps it.
+- **One line per news in the message.** Of several stories on the same news only the best covered one is listed;
+  the others are counted in the "+N more stories" at the end.
+- A page whose stories all went out already gets no message ("only 0 stories on the page that did not go out in
+  the last 3 days").
+
+Two headlines are on the same news when they share at least 3 key words, and either half the key words of the
+shorter one or two pairs of them in a row (`same_news` in `scripts/social_feed.py`; key words leave out filler,
+months, years and single letters). "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking
+test" and "What time will SpaceX launch Starship Flight 16 on double landing test?" are the same news; "Nvidia's
+stock books its biggest gain since Jensen Huang's return" and "Nvidia's Huang admitted to affairs" are not. On
+1,510 headlines from 12 November to 20 December 2026 the test joined stories that a reader would call one piece of
+news or one running story (the Starship flights, the Huang affair, Black Friday deal lists); it folds 0 to 2 lines
+of a morning message.
+
+Why (20 December 2026, "why morrow brief keep spamming starflight news"): since 17 November the Telegram digest
+is the whole edition, but the record of what went out held only the digest's five stories, and only for the
+day. From 17 to 20 December 5 of the 7 alerts were stories already in that morning's message, each morning
+repeated 1 to 9 stories of the 3 days before (9 of 32 on 20 December), and Starship news went out in six posts
+from 18 to 20 December: alerts at 12:37 on the 18th, 18:05 on the 19th and 12:17 on the 20th, and the three
+morning messages. The first two alerts repeated a story of that morning's message and came back in the next
+morning's (the message of the 20th opened with the alert of the 19th); the third was on the same news as two
+stories of that morning's message, which had three on Flight 16. Replayed with the real pages of 13
+to 20 December and the times the workflow really ran, the new rules send 3 alerts (TikTok and Block fined, Meta
+ads from Muse chats), all news no post had, none on Starship, no story twice, and at most 2 Starship lines a
+morning, each on different news.
+
+Posts frozen before this change have no list; `post_stories` reads their stories back from their Telegram text
+(the numbered lines of the message, the headline and links of an alert).
+
+What it does not do: a story from another outlet on news of the day before, with no article in common, can be in
+the next morning's message once, because it may carry what happened next (the launch after the preview). And an
+alert on news a post had in the last 48 hours is not sent even if something new happened; it is in the next
+morning's message.
 
 Each platform gets its own format:
 
@@ -642,7 +685,7 @@ local repository. The following have not been run against the real services:
 
 | Path | What it does |
 |---|---|
-| `scripts/social_feed.py` | reads the edition, picks the digest and alerts, writes the text for each platform and the one-message edition for Telegram |
+| `scripts/social_feed.py` | reads the edition, picks the digest and alerts, knows what went out already (`already_sent`, `same_news`), writes the text for each platform and the one-message edition for Telegram |
 | `scripts/social_cards.py` | draws the cards |
 | `scripts/social_post.py` | `build`, `deliver`, `channels`, `preview`, `hold` (the wait for 08:00) and `sample` (today's digest to the channel by hand) |
 | `scripts/social_edition.py` | the cloud edition: `due` (has the PC stopped publishing?), `buildlog` (a safe summary of the generator's log) and `accept` (the gate a built page must pass) |

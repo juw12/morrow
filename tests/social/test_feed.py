@@ -129,6 +129,154 @@ class SelectionTest(unittest.TestCase):
         self.assertEqual(feed.alert_candidates(edition["stories"], used), [])
 
 
+class RepeatTest(unittest.TestCase):
+    """What counts as the same story, the same article and the same news, on real headlines of Dec 2026."""
+
+    SAME = [
+        ("Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
+         "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)"),
+        ("Starship Flight 16 set for launch with double catch attempt at Starbase",
+         "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission"),
+        ("SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission",
+         "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try"),
+        ("Ariane 6 to launch MetOp-SGB1 weather satellite",
+         "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite"),
+        ("Google Takes on Meta\u2019s Muse With Gemini Agent",
+         "Google overhauls its Gemini AI agent to better compete with Muse and Dots"),
+        ("Why the SpaceX-Tesla merger fell apart", "Elon Musk debunks Tesla-SpaceX merger rumors: \u2018Fake news\u2019"),
+    ]
+    DIFFERENT = [
+        ("Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
+         "SpaceX launches Amazon Leo satellites from Florida"),
+        ("Google Takes on Meta\u2019s Muse With Gemini Agent", "Gemini\u2019s computer use is now free on Mac"),
+        ("Nvidia\u2019s stock books its biggest gain since the day of Jensen Huang\u2019s return as CEO",
+         "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say"),
+        ("APOD: 2026 November 22 \u2013 Swirls and Colors on Jupiter from Juno",
+         "APOD: 2026 November 24 \u2013 Galaxies Battle in the NGC 7771 Group"),
+        ("Nvidia board is not considering bringing Jensen Huang back as CEO, source tells CNBC",
+         "Anthropic likely to price IPO above the current range of $70 to $78, source tells CNBC"),
+        ("Only two \u2018Magnificent Seven\u2019 stocks have managed to beat the S&P 500 so far",
+         "Dow, S&P 500 enter correction as Nasdaq suffers worst week since 2020"),
+    ]
+
+    def test_headline_words_keep_what_names_the_news(self):
+        self.assertEqual(feed.headline_words("SpaceX\u2019s Starship Flight 16 set for launch on Dec. 20, 2026"),
+                         ["spacex", "starship", "flight", "16", "launch", "20"])
+        self.assertEqual(feed.headline_words("Video: BI Rate Naik Jadi 6%, IHSG dan Rupiah Melemah"),
+                         ["bi", "rate", "naik", "6", "ihsg", "rupiah", "melemah"])
+
+    def test_same_news_on_real_headlines(self):
+        for first, second in self.SAME:
+            with self.subTest(first=first[:40]):
+                self.assertTrue(feed.same_news(feed.headline_words(first), feed.headline_words(second)))
+                self.assertTrue(feed.same_news(feed.headline_words(second), feed.headline_words(first)))
+        for first, second in self.DIFFERENT:
+            with self.subTest(first=first[:40]):
+                self.assertFalse(feed.same_news(feed.headline_words(first), feed.headline_words(second)))
+
+    def test_one_article_has_one_key_whatever_the_tracking(self):
+        self.assertEqual(feed.link_key("https://www.marketwatch.com/story/a-b-098c7a97?mod=mw_rss_topstories"),
+                         feed.link_key("http://marketwatch.com/story/a-b-098c7a97/#comments"))
+        self.assertNotEqual(feed.link_key("https://example.com/story-1"), feed.link_key("https://example.com/story-2"))
+
+    def starship_page(self) -> dict:
+        return edition_from([
+            story(1, "markets_news", 2, kind="lead"),
+            story(2, "space", 1, title="SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch"),
+            story(3, "space", 3, title="SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission"),
+            story(4, "space", 2, title="SpaceX launches Amazon Leo satellites from Florida"),
+            story(5, "ai", 1),
+        ])
+
+    def test_of_several_stories_on_one_news_the_best_covered_is_listed(self):
+        edition = self.starship_page()
+        listed, folded = feed.one_per_news(edition["stories"])
+        self.assertEqual([item["title"][:22] for item in folded], ["SpaceX Starship Flight"])
+        self.assertIn("SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission",
+                      [item["title"] for item in listed])
+        page_order = [item["id"] for item in edition["stories"]]
+        self.assertEqual([item["id"] for item in listed], [ident for ident in page_order if ident != folded[0]["id"]])
+
+    def test_the_message_counts_a_folded_story_but_does_not_list_it(self):
+        edition = self.starship_page()
+        _, folded = feed.one_per_news(edition["stories"])
+        unlisted = {item["id"] for item in folded}
+        text, shown = feed.edition_message(edition, unlisted=unlisted)
+        self.assertNotIn("live updates", text)
+        self.assertIn("megarocket", text)
+        self.assertIn("5 stories", text)
+        self.assertIn("+1 more stories", text)
+        self.assertEqual(len(shown), 4)
+        self.assertEqual(feed.edition_telegram(edition, unlisted=unlisted), text)
+        post = feed.digest_post(feed.pick_digest(shown), edition["markets"], edition["date"], edition, unlisted)
+        # The folded story counts as sent: the listed one stood for it.
+        self.assertEqual({item["id"] for item in post["sent"]}, {item["id"] for item in edition["stories"]})
+        numbers = feed.edition_numbers(post["telegram_edition"])
+        self.assertEqual(sorted(numbers.values()), [1, 2, 3, 4])
+
+    def test_already_sent_knows_the_story_the_article_and_another_outlet_on_the_same_news(self):
+        first = story(1, "space", 3, title="Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test",
+                      url="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2/",
+                      related=[{"source": "Space.com", "title": "x", "url": "https://www.space.com/flight-16-what-time"}])
+        sent = [feed.sent_record(edition_from([first])["stories"][0], every_outlet=True)]
+        same_story = edition_from([{**first, "title": "Starship Flight 16 duo move to Pad 2"}])["stories"][0]
+        tracked = edition_from([{**first, "url": first["url"] + "?utm_source=rss"}])["stories"][0]
+        other_outlet = edition_from([story(2, "space", 3, url="https://www.space.com/flight-16-what-time",
+                                           title="What time will SpaceX launch Starship Flight 16 on a double landing test?")])
+        related_only = edition_from([story(3, "space", 3, title="Starship Flight 16 set for launch with a catch attempt",
+                                           related=[{"source": "Space.com", "title": "x",
+                                                     "url": "https://www.space.com/flight-16-what-time"}])])
+        unrelated = edition_from([story(4, "space", 3, title="SpaceX launches Amazon Leo satellites from Florida",
+                                        related=[{"source": "Space.com", "title": "x",
+                                                  "url": "https://www.space.com/flight-16-what-time"}])])
+        self.assertTrue(feed.already_sent(same_story, sent))
+        self.assertTrue(feed.already_sent(tracked, sent))
+        self.assertTrue(feed.already_sent(other_outlet["stories"][0], sent))
+        self.assertTrue(feed.already_sent(related_only["stories"][0], sent))
+        self.assertIsNone(feed.already_sent(unrelated["stories"][0], sent))
+        # For an alert one shared article is enough: that article already went out with the earlier post.
+        self.assertTrue(feed.already_sent(unrelated["stories"][0], sent, any_link=True))
+        self.assertIsNone(feed.already_sent(edition_from([story(5, "space", 3)])["stories"][0], sent, any_link=True))
+
+    def test_a_post_frozen_before_it_kept_its_stories_is_read_from_its_text(self):
+        edition = real_edition()
+        _, folded = feed.one_per_news(edition["stories"])
+        unlisted = {item["id"] for item in folded}
+        digest = feed.digest_post(feed.pick_digest(edition["stories"]), edition["markets"], edition["date"],
+                                  edition, unlisted)
+        alert = feed.story_post(edition["stories"][3], edition["date"])
+        for post in (digest, alert):
+            old = {key: value for key, value in post.items() if key != "sent"}
+            read = feed.post_stories(old)
+            listed = [item for item in post["sent"] if item["id"] not in unlisted]
+            self.assertEqual({item["id"] for item in read}, {item["id"] for item in listed}, post["id"])
+            by_id = {item["id"]: item for item in read}
+            for item in listed:
+                self.assertTrue(set(by_id[item["id"]]["links"]) & set(item["links"]), item["title"])
+                self.assertTrue(by_id[item["id"]]["title"], item["title"])
+        self.assertIs(feed.post_stories(digest), digest["sent"])
+
+    def test_alert_candidates_skip_what_went_out_and_news_a_post_just_had(self):
+        edition = edition_from([
+            story(1, "space", 4, title="Starship Flight 16 set for launch with double catch attempt at Starbase"),
+            story(2, "markets_news", 4, title="Block is fined nearly $1 billion over Cash App"),
+            story(3, "ai", 3),
+        ])
+        starship, block, other = (next(item for item in edition["stories"] if item["title"].startswith(start))
+                                  for start in ("Starship", "Block", "Story"))
+        morning = [{"id": "other", "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission",
+                    "section": "Space & Aircraft", "links": ["space.com/stacks"]}]
+
+        def titles(*arguments) -> list[str]:
+            return [item["title"] for item in feed.alert_candidates(edition["stories"], set(), *arguments)]
+
+        self.assertEqual(titles(), [starship["title"], block["title"], other["title"]])
+        self.assertEqual(titles(morning, morning), [block["title"], other["title"]])
+        # News a post had more than two days ago may come back as an alert; the same article may not.
+        self.assertEqual(titles(morning, []), [starship["title"], block["title"], other["title"]])
+        self.assertEqual(titles([feed.sent_record(block)], []), [starship["title"], other["title"]])
+
+
 class TextTest(unittest.TestCase):
     def test_x_counts_a_link_as_23_and_wide_characters_as_2(self):
         self.assertEqual(feed.x_length("abc"), 3)
@@ -479,7 +627,11 @@ class EditionMessageTest(unittest.TestCase):
         full = feed.digest_post(stories, edition["markets"], edition["date"], edition)
         self.assertNotIn("telegram_edition", plain)
         self.assertEqual(full["telegram_edition"], feed.edition_telegram(edition))
-        self.assertEqual({key: value for key, value in full.items() if key != "telegram_edition"}, plain)
+        self.assertEqual({key: value for key, value in full.items() if key not in ("telegram_edition", "sent")},
+                         {key: value for key, value in plain.items() if key != "sent"})
+        # The plain digest remembers its five stories; the one-message edition every story it lists.
+        self.assertEqual([item["id"] for item in plain["sent"]], plain["story_ids"])
+        self.assertEqual({item["id"] for item in full["sent"]}, {item["id"] for item in edition["stories"]})
         self.assertEqual(feed.post_problems(plain), [])
         self.assertEqual(feed.post_problems(full), [])
         self.assertNotIn("telegram_edition", feed.story_post(edition["stories"][0], edition["date"]))

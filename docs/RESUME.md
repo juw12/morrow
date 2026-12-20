@@ -1,6 +1,6 @@
 # Morrow Brief: where things are, and how to pick the work up again
 
-Last updated 2 December 2026. This page is the entry point; details are in [SOCIAL.md](SOCIAL.md).
+Last updated 20 December 2026. This page is the entry point; details are in [SOCIAL.md](SOCIAL.md).
 No secret values are written here or anywhere in this repository.
 
 ## What it is
@@ -22,7 +22,9 @@ Morrow Brief is the social page of the Morrow news edition (https://juw12.github
   move. Its cover is one image with up to 6 of the outlets' pictures, numbered to match the stories.
 - **X (from 19 Nov 2026):** at the same time, a thread of 6 on @chococakwe: the channel link with the cover,
   then five stories, each with its outlet's link. Sent through Buffer.
-- **Alerts:** a short post on Telegram when 3 or more outlets report the same story, with that story's picture.
+- **Alerts:** a short post on Telegram when 3 or more outlets report the same story, with that story's picture,
+  if no post had it: nothing a post showed in the last 3 days goes out again, as an alert or in the next
+  morning's message, and no alert is on news a post had in the last 48 hours. See "Nothing twice" in SOCIAL.md.
 - **Bot:** `/today`, `/full`, section commands, `/tape` (index and stock prices), `/find`, `/sources`, `/about`,
   `/privacy`. Answers come from `feed.json`; the Cloudflare Worker replies at once and a workflow polls as a
   fallback.
@@ -67,7 +69,10 @@ with action `setup` (bot profile and menu) or `channel-setup` (channel descripti
 
 ## Decisions already made
 
-- One message a day, not several. Every story is listed; summaries fill the room that is left.
+- One message a day, not several. Every story is listed, once (see "Nothing twice"); summaries fill the room that is left.
+- Nothing twice (20 Dec 2026, after Starship news went out in six posts in three days): a story that
+  went out is not sent again for 3 days, an alert is never on news a post had in the last 48 hours, and the
+  morning message lists one story per news.
 - The headline is plain text and the outlet's name is the link.
 - Stock prices come from the page's analysis table, A to Z, US dollars first, then rupiah.
 - Pictures are the outlets' own, small, credited, on Telegram only. Fewer than 4 available means the text card.
