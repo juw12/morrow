@@ -10,6 +10,7 @@ import hashlib
 import html as htmllib
 import re
 import unicodedata
+import urllib.parse
 
 from bs4 import BeautifulSoup
 
@@ -31,6 +32,36 @@ MIN_THREADS_STORIES = 3  # below this the Threads digest shortens headlines rath
 MAX_THREADS_URL = 160
 MAX_PER_SECTION = 2
 ALERT_MIN_OUTLETS = 3
+# Two headlines are on the same news when they share at least SAME_NEWS_WORDS key words and either
+# SAME_NEWS_SHARE of the shorter headline's key words or SAME_NEWS_PAIRS pairs of key words in a row
+# ("starship flight", "flight 16"). See same_news; tried on 1,510 headlines of 12 Nov to 20 Dec 2026.
+SAME_NEWS_WORDS = 3
+SAME_NEWS_SHARE = 0.5
+SAME_NEWS_PAIRS = 2
+# Words that say nothing about which news a headline is about: English and Indonesian function words,
+# the trade's filler ("live", "update", "report"), outlets that name themselves, months and weekdays.
+HEADLINE_FILLER = frozenset("""
+a an the and or but nor of in on at to for from by with without into onto over under about above below after
+before since until amid among against as than then so if is are was were be been being has have had do does did
+not no yes it its this that these those there here what which who whom whose why how when where will would
+can could may might must shall should just now new more most less least very much many some any all each every
+other another own same such only also too up down out off again further once says say said ahead next last
+first second third one two three four five six seven eight nine ten your you we our us they their them he his
+him she her me my get gets got make makes made set sets take takes year years week weeks day days today tonight
+tomorrow yesterday time times report reports reported video videos photo photos live watch update updates
+updated full via vs dont doesnt isnt wont cant didnt arent news source sources tell tells told according
+reportedly exclusive breaking cnbc reuters bloomberg
+january february march april may june july august september october november december
+jan feb mar apr jun jul aug sep sept oct nov dec monday tuesday wednesday thursday friday saturday sunday
+yang dan di ke dari ini itu untuk dengan pada jadi bakal akan saat usai soal kata ada tak tidak bisa juga
+masih sudah baru lagi hari kian makin lebih apa bagaimana gimana begini
+""".split())
+YEAR_PATTERN = re.compile(r"(19|20)\d\d")
+# A line of the one-message edition ("<b>3</b>  Headline · <a href=...>Outlet</a>") or of the older
+# digest caption ("<b>3.</b> <a href=...>Headline</a>"): how a post frozen before it kept its stories is read.
+MESSAGE_LINE = re.compile(
+    r'<b>\d+\.?</b>\s+(?:(?P<title>[^\n]*?) · <a href="(?P<url>[^"]+)">|<a href="(?P<url2>[^"]+)">(?P<title2>[^\n]*?)</a>)'
+)
 # A story whose address sits in one of these parts of its outlet's site is not tech or markets news,
 # whatever section the page filed it under. It is left out of the brief; the page is not changed.
 OFF_TOPIC_PATHS = frozenset({"lifestyle", "entertainment", "celebrity", "showbiz", "hiburan", "horoscope"})
@@ -313,11 +344,29 @@ def pick_digest(stories: list[dict], size: int = DIGEST_SIZE, per_section: int =
     return picked
 
 
-def alert_candidates(stories: list[dict], used_ids: set[str]) -> list[dict]:
-    return [
-        story for story in ranked(stories)
-        if story["coverage"] >= ALERT_MIN_OUTLETS and story["id"] not in used_ids
-    ]
+def alert_candidates(stories: list[dict], used_ids: set[str], sent: list[dict] = (),
+                     recent: list[dict] = ()) -> list[dict]:
+    """The stories that may still go out as an alert, best first: 3 or more outlets report them, and
+    none of them went out already.
+
+    Left out: a story posted today (`used_ids`); a story with any article that a post showed (`sent`, the
+    records of `post_stories`), its own or another outlet's; and a story on the same news as one a post
+    showed lately (`recent`). So one piece of news never comes as an alert after the morning message or
+    another alert already had it.
+    """
+    sent = list(sent)
+    recent_words = [headline_words(record["title"]) for record in recent if record.get("title")]
+    picks = []
+    for story in ranked(stories):
+        if story["coverage"] < ALERT_MIN_OUTLETS or story["id"] in used_ids:
+            continue
+        if already_sent(story, sent, any_link=True):
+            continue
+        words = headline_words(story["title"])
+        if any(same_news(words, other) for other in recent_words):
+            continue
+        picks.append(story)
+    return picks
 
 
 def outlet_names(story: dict) -> list[str]:
@@ -330,6 +379,131 @@ def outlet_names(story: dict) -> list[str]:
 
 def outlet_total(stories: list[dict]) -> int:
     return len({name for story in stories for name in outlet_names(story)})
+
+
+# --------------------------------------------------------------------------- repeats
+
+
+def link_key(url: str) -> str:
+    """An article's address without scheme, "www.", query, fragment or end slash, so one article has one key
+    whatever tracking was added to the link."""
+    parts = urllib.parse.urlsplit(url.strip())
+    host = parts.netloc.lower().removeprefix("www.")
+    return f"{host}{parts.path.rstrip('/')}" if host else url.strip()
+
+
+def headline_words(title: str) -> list[str]:
+    """The key words of a headline in their order: lower case, plain letters, no filler, years or single
+    letters, a plural s dropped. "SpaceX's Starship Flight 16 set for launch" gives spacex starship flight 16 launch.
+    """
+    text = unicodedata.normalize("NFKD", title).replace("\u2019", "").replace("'", "")
+    text = text.encode("ascii", "ignore").decode().lower()
+    words = []
+    for word in re.findall(r"[a-z0-9]+", text):
+        if word in HEADLINE_FILLER or YEAR_PATTERN.fullmatch(word) or (len(word) == 1 and not word.isdigit()):
+            continue
+        if len(word) > 3 and word.endswith("s") and not word.endswith("ss"):
+            word = word[:-1]
+        words.append(word)
+    return words
+
+
+def same_news(first: list[str], second: list[str]) -> bool:
+    """True when two headlines, given as headline_words, are about the same news.
+
+    They share at least 3 key words, and either half the key words of the shorter headline or two pairs of
+    words in a row. "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test" and "What
+    time will SpaceX launch Starship Flight 16 on double landing test?" share starship, flight, 16 and test,
+    and the pairs "starship flight" and "flight 16": the same news. Two headlines that only share a name
+    ("Nvidia", "Jensen Huang") are not.
+    """
+    first_set, second_set = set(first), set(second)
+    shared = first_set & second_set
+    if len(shared) < SAME_NEWS_WORDS:
+        return False
+    if len(shared) >= SAME_NEWS_SHARE * min(len(first_set), len(second_set)):
+        return True
+    pairs = set(zip(first, first[1:])) & set(zip(second, second[1:]))
+    return len(pairs) >= SAME_NEWS_PAIRS
+
+
+def sent_record(story: dict, every_outlet: bool = False) -> dict:
+    """What a post keeps of a story it showed: its id, its headline and the links a reader could open.
+    An alert links every outlet of its story; the morning message links the story's own outlet only."""
+    urls = [story["url"]] + ([item["url"] for item in story["related"]] if every_outlet else [])
+    return {
+        "id": story["id"],
+        "title": story["title"],
+        "section": story.get("section", ""),
+        "links": sorted({link_key(url) for url in urls if url}),
+    }
+
+
+def post_stories(post: dict) -> list[dict]:
+    """The stories a frozen post showed on Telegram, as sent_record gives them.
+
+    A post frozen before posts kept that list (20 Dec 2026) has it read back from its Telegram text: every
+    numbered line of the morning message, or the headline and outlet links of an alert."""
+    if "sent" in post:
+        return post["sent"]
+    records: list[dict] = []
+    if post.get("kind") == "digest":
+        for match in MESSAGE_LINE.finditer(post.get("telegram_edition") or post.get("telegram") or ""):
+            title = match["title"] if match["title"] is not None else match["title2"]
+            url = htmllib.unescape(match["url"] or match["url2"])
+            records.append({"id": story_id(url), "title": htmllib.unescape(re.sub(r"<[^>]+>", "", title)),
+                            "section": "", "links": [link_key(url)]})
+    else:
+        text = post.get("telegram") or ""
+        heading = re.match(r"<b>(.*?)</b>", text)
+        links = sorted({link_key(htmllib.unescape(url)) for url in re.findall(r'href="([^"]+)"', text)})
+        title = htmllib.unescape(heading.group(1)) if heading else ""
+        records += [{"id": ident, "title": title, "section": "", "links": links} for ident in post.get("story_ids", [])]
+    known = {record["id"] for record in records}
+    records += [{"id": ident, "title": "", "section": "", "links": []}
+                for ident in post.get("story_ids", []) if ident not in known]
+    return records
+
+
+def already_sent(story: dict, sent: list[dict], any_link: bool = False) -> dict | None:
+    """The record of a post that already showed this story, or None.
+
+    Shown means: the same story, the same article (its own link was in a post), or another outlet's article
+    that a post linked to, on the same news. A new headline on a story that keeps its address is a repeat.
+    With `any_link` (alerts) a story is shown once any of its outlets' articles was in a post, whatever its
+    headline: the page counts that article towards the outlets that make it alert-worthy."""
+    own = link_key(story["url"])
+    others = {link_key(item["url"]) for item in story["related"] if item.get("url")}
+    words: list[str] | None = None
+    for record in sent:
+        if story["id"] == record["id"] or own in record["links"]:
+            return record
+        if not others.intersection(record["links"]):
+            continue
+        if any_link:
+            return record
+        if record.get("title"):
+            words = headline_words(story["title"]) if words is None else words
+            if same_news(words, headline_words(record["title"])):
+                return record
+    return None
+
+
+def one_per_news(stories: list[dict]) -> tuple[list[dict], list[dict]]:
+    """Split the stories into those to list and those on the same news as a listed one (folded).
+
+    Of several stories on one piece of news the one ranked first stays (the lead, then the most reported);
+    both lists keep the page's order."""
+    kept: list[list[str]] = []
+    folded_ids: set[str] = set()
+    for story in ranked(stories):
+        words = headline_words(story["title"])
+        if any(same_news(words, other) for other in kept):
+            folded_ids.add(story["id"])
+        else:
+            kept.append(words)
+    return ([story for story in stories if story["id"] not in folded_ids],
+            [story for story in stories if story["id"] in folded_ids])
 
 
 # --------------------------------------------------------------------------- text helpers
@@ -655,6 +829,7 @@ def story_post(story: dict, date_iso: str) -> dict:
         "x": [story_x(story)],
         "threads": story_threads(story),
         "instagram": story_instagram(story),
+        "sent": [sent_record(story, every_outlet=True)],
     }
 
 
@@ -791,7 +966,13 @@ def _edition_story(number: int, story: dict, title_budget: int, summary: str) ->
     return f"{line}\n<i>{esc(summary)}</i>" if summary else line
 
 
-def edition_telegram(edition: dict, limit: int = EDITION_LIMIT) -> str:
+def edition_telegram(edition: dict, limit: int = EDITION_LIMIT, unlisted: frozenset[str] | set[str] = frozenset()) -> str:
+    """The whole edition as ONE Telegram message; see edition_message."""
+    return edition_message(edition, limit, unlisted)[0]
+
+
+def edition_message(edition: dict, limit: int = EDITION_LIMIT,
+                    unlisted: frozenset[str] | set[str] = frozenset()) -> tuple[str, list[dict]]:
     """The whole edition as ONE Telegram message.
 
     Every story on the page is there as a linked headline with its outlet, under its section, in the
@@ -800,13 +981,21 @@ def edition_telegram(edition: dict, limit: int = EDITION_LIMIT) -> str:
     most widely reported story first. A message holds 4,096 characters and a full page needs about
     twice that with every summary, so on a big day the rest of the summaries stay on the page.
     Only when the headlines alone do not fit are they shortened, and after that the list.
+
+    A story in `unlisted` (on the same news as a listed one) is counted like a story that did not fit:
+    in the count at the top and in the "+N more stories" at the end, not in the list.
+    Returns the message and the stories it lists, in the page's order.
     """
     date_iso = edition["date"]
     stories = edition["stories"]
     if not date_iso or not stories:
-        return ""
-    order = ranked(stories)
+        return "", []
+    order = [story for story in ranked(stories) if story["id"] not in unlisted]
     summarised = {story["id"] for story in stories if story["dek"] and story["dek"] != story["title"]}
+
+    def listed(shown: int) -> list[dict]:
+        keep = {story["id"] for story in order[:shown]}
+        return [story for story in stories if story["id"] in keep]
 
     def build(title_budget: int, summaries: dict[str, str], shown: int) -> str:
         keep = {story["id"] for story in order[:shown]}
@@ -843,29 +1032,33 @@ def edition_telegram(edition: dict, limit: int = EDITION_LIMIT) -> str:
         return visible_length(text) <= limit
 
     for title_budget in range(EDITION_TITLE, EDITION_MIN_TITLE - 1, -10):
-        if fits(build(title_budget, {}, len(stories))):
+        if fits(build(title_budget, {}, len(order))):
             break
     else:
         # Even short headlines do not all fit: list as many of the most reported stories as do.
         title_budget = EDITION_MIN_TITLE
-        for shown in range(len(stories) - 1, 0, -1):
+        for shown in range(len(order) - 1, 0, -1):
             if fits(build(title_budget, {}, shown)):
-                return build(title_budget, {}, shown)
-        return build(title_budget, {}, 1)
+                return build(title_budget, {}, shown), listed(shown)
+        return build(title_budget, {}, 1), listed(1)
     summaries: dict[str, str] = {}
     for story in order:
         if story["id"] not in summarised:
             continue
         # A summary may make the footer one phrase shorter, never longer, so the room is a safe measure.
-        room = limit - visible_length(build(title_budget, summaries, len(stories))) - 1
+        room = limit - visible_length(build(title_budget, summaries, len(order))) - 1
         summary = fit_dek(story["dek"], min(room, EDITION_DEK), cut=False)
         if summary:
             summaries[story["id"]] = summary
-    return build(title_budget, summaries, len(stories))
+    return build(title_budget, summaries, len(order)), listed(len(order))
 
 
-def digest_post(stories: list[dict], markets: list[dict], date_iso: str, edition: dict | None = None) -> dict:
-    """The day's digest. Given the edition, Telegram gets the whole edition as one message instead of the caption."""
+def digest_post(stories: list[dict], markets: list[dict], date_iso: str, edition: dict | None = None,
+                unlisted: frozenset[str] | set[str] = frozenset()) -> dict:
+    """The day's digest. Given the edition, Telegram gets the whole edition as one message instead of the caption.
+
+    `sent` records every story the Telegram post shows, and the `unlisted` ones it stands for (same news), so
+    that none of them is sent again: not as an alert later that day, not in the next mornings' messages."""
     post = {
         "id": f"digest-{date_iso}",
         "kind": "digest",
@@ -880,7 +1073,14 @@ def digest_post(stories: list[dict], markets: list[dict], date_iso: str, edition
         "instagram": digest_instagram(stories, markets, date_iso),
     }
     if edition:
-        post["telegram_edition"] = edition_telegram(edition)
+        post["telegram_edition"], shown = edition_message(edition, unlisted=unlisted)
+        shown += [story for story in edition["stories"] if story["id"] in unlisted]
+    else:
+        shown = []
+    # The digest's own stories go out on X and the other pages, so they count as sent even if the
+    # Telegram message had no room to list one of them.
+    shown += [story for story in stories if story["id"] not in {item["id"] for item in shown}]
+    post["sent"] = [sent_record(story) for story in shown]
     return post
 
 
