@@ -2,6 +2,14 @@
 
 Picking this work up again? Start at [RESUME.md](RESUME.md).
 
+> **Changed on 28 December 2026.** The channel, the bot and the posts are called **Bits & Tickers**, like the
+> podcast. The morning message is `morning_message` in `scripts/social_feed.py`: the top 5 stories with summaries,
+> the podcast episodes published that day (read from the podcast's `feed.xml`; at most 2, and none when the feed
+> cannot be read), the indexes, the stocks and a link to the page. `sent` in `state.json` holds the 5 stories,
+> `on_page` the others the page had by then, which are never an alert. The whole edition as one message is the
+> bot's `/full`. The cover holds 4, 3 or 2 pictures. Where the text below says the message lists every story, it
+> describes 17 November to 28 December.
+
 Morrow Brief is Morrow's page on Telegram, Instagram, Threads and X. It posts one digest a day and a few alerts,
 all taken from the published edition at https://juw12.github.io/morrow/. A Telegram bot answers questions about
 the day's edition.

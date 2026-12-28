@@ -72,8 +72,8 @@ LISTEN_POLL_SECONDS = 50
 LISTEN_MAX_FAILURES = 8
 LISTEN_FEED_REFRESH_SECONDS = 900
 SETTLE_ROUNDS = 5
-# The word a channel's name must contain before the listener takes it for the Morrow channel.
-CHANNEL_NAME_WORD = "morrow"
+# A channel's name must contain one of these before the listener takes it for this channel.
+CHANNEL_NAME_WORDS = ("bits & tickers", "morrow")
 PUBLIC_PAGE = "https://t.me/s/"  # a public channel's posts as anyone sees them in a browser
 SEAL_NONCE_BYTES = 8
 SEAL_ID_BYTES = 24
@@ -83,11 +83,11 @@ SEAL_CHECK_BYTES = 4
 def description(bot_username: str) -> str:
     """The channel's About text: what is posted, where the full edition and the bot are."""
     return "\n".join([
-        "Tech and markets, read across the outlets.",
-        "Daily at 08:00 Jakarta time: every story linked to its outlet, and stock prices.",
+        "Tech and markets at 08:00 Jakarta time: the top 5 stories, prices and the day's podcast.",
         "",
-        f"Full edition: {feed.SITE_SHORT}",
-        f"Sections and search: @{bot_username}",
+        f"Listen: {feed.PODCAST_SHORT}",
+        f"All stories: {feed.SITE_SHORT}",
+        f"Search: @{bot_username}",
         "",
         "Automated selection. Not financial advice.",
     ])
@@ -96,14 +96,14 @@ def description(bot_username: str) -> str:
 def welcome(bot_username: str) -> tuple[str, dict]:
     """The pinned post a new visitor reads first, and the two buttons under it."""
     text = "\n".join([
-        f"<b>{feed.BRAND}</b>",
-        "Tech and markets, read across the outlets.",
+        f"<b>{feed.esc(feed.BRAND)}</b>",
+        feed.TAGLINE,
         "",
         "<b>What is posted here</b>",
-        "• Every morning at 08:00 Jakarta time, one message: the day's stories by section, each with a link to "
-        "its outlet, then index and stock prices.",
+        "• Every morning at 08:00 Jakarta time, one message: the top 5 stories, each with a link to its outlet, "
+        "the day's podcast episode, then index and stock prices.",
         f"• An alert when {feed.ALERT_MIN_OUTLETS} or more outlets report the same story.",
-        "• Nothing is rewritten. Headlines belong to their outlets.",
+        "• Headlines here are not rewritten. They belong to their outlets.",
         "",
         "<b>Sections and search</b>",
         f"Send @{bot_username} a command: /today, /ai, /markets or /find nvidia. No sign-up, and it keeps no list "
@@ -112,7 +112,8 @@ def welcome(bot_username: str) -> tuple[str, dict]:
         "Automated selection from published reporting. Not financial advice.",
     ])
     buttons = {"inline_keyboard": [[
-        {"text": "Read today's edition", "url": feed.SITE_URL},
+        {"text": "Listen", "url": feed.PODCAST_URL},
+        {"text": "All stories", "url": feed.SITE_URL},
         {"text": "Open the bot", "url": f"https://t.me/{bot_username}"},
     ]]}
     return text, buttons
@@ -279,11 +280,11 @@ def setup(http, token: str, chat_id: str, picture: bytes) -> tuple[list[str], in
         record("description", ask(http, token, "setChatDescription",
                                   {"chat_id": chat_id, "description": about})[1], "can_change_info")
     record("picture", ask(http, token, "setChatPhoto", {"chat_id": chat_id},
-                          files={"photo": ("morrow-brief.jpg", picture, "image/jpeg")})[1], "can_change_info")
+                          files={"photo": ("bits-and-tickers.jpg", picture, "image/jpeg")})[1], "can_change_info")
 
     text, buttons = welcome(me["username"])
     pinned = chat.get("pinned_message") or {}
-    if (pinned.get("text") or "").startswith(feed.BRAND + "\n"):
+    if (pinned.get("text") or "").startswith(tuple(f"{name}\n" for name in (feed.BRAND, *feed.OLD_BRANDS))):
         # The welcome is already pinned: bring its wording up to date instead of posting a second one.
         record("welcome post (updated in place)", ask(http, token, "editMessageText", {
             "chat_id": chat_id, "message_id": pinned["message_id"], "text": text, "parse_mode": "HTML",
@@ -550,7 +551,7 @@ def listen(http, token: str, feed_data: dict, seconds: int, say=say_now, clock=t
         return None, None
     say(f"listening as @{me.get('username')} for up to {seconds // 60} minutes. The webhook is off: this run "
         "answers the bot's messages until it hands back.")
-    say(f"waiting for a channel with \"{CHANNEL_NAME_WORD}\" in its name where the bot is an admin: post "
+    say(f"waiting for a channel with \"{CHANNEL_NAME_WORDS[0]}\" in its name where the bot is an admin: post "
         "anything in it, change the bot's admin rights, or forward one of its posts to the bot")
     offset: int | None = None
     found: dict | None = None
@@ -590,7 +591,7 @@ def listen(http, token: str, feed_data: dict, seconds: int, say=say_now, clock=t
             offset = update["update_id"] + 1
             chat = channel_in(update)
             if chat:
-                named = CHANNEL_NAME_WORD in (chat.get("title") or "").casefold()
+                named = any(word in (chat.get("title") or "").casefold() for word in CHANNEL_NAME_WORDS)
                 if named and membership(http, token, chat["id"], me["id"])[0] == "administrator":
                     found = chat
                     break

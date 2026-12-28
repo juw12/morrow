@@ -1,15 +1,20 @@
-# Morrow Brief: where things are, and how to pick the work up again
+# Bits & Tickers, the morning message (Morrow Brief until 28 December 2026): where things are
 
-Last updated 20 December 2026. This page is the entry point; details are in [SOCIAL.md](SOCIAL.md).
+Last updated 28 December 2026. This page is the entry point; details are in [SOCIAL.md](SOCIAL.md).
 No secret values are written here or anywhere in this repository.
 
 ## What it is
 
-Morrow Brief is the social page of the Morrow news edition (https://juw12.github.io/morrow/).
+Bits & Tickers is one name for three things since 28 December 2026: the podcast
+(https://juw12.github.io/bits-and-tickers/), this morning message, and Morrow, the news page both link to
+(https://juw12.github.io/morrow/). The two pipelines stay separate on purpose: this one can build in the cloud,
+the podcast needs the MacBook awake, and a late episode only means the message goes out without its link. The
+channel's address and the bot's keep the old name, so old links work. Files, workflows and older notes still say
+Morrow Brief.
 
 | Thing | Where |
 | --- | --- |
-| Telegram channel | [@morrowbrief](https://t.me/morrowbrief), title "Morrow Brief" |
+| Telegram channel | [@morrowbrief](https://t.me/morrowbrief), title "Bits & Tickers" |
 | Telegram bot | [@Morrow_brief_bot](https://t.me/Morrow_brief_bot), admin of the channel |
 | Code | this repository: `scripts/social_*.py`, `bot/worker.js`, `tests/social/`, `.github/workflows/social*.yml` |
 | Page generator | a separate private repository and the PC task; not changed by this work |
@@ -17,9 +22,10 @@ Morrow Brief is the social page of the Morrow news edition (https://juw12.github
 
 ## What runs today
 
-- **08:00 Jakarta time, every day:** one Telegram message with every story of the edition under its section,
-  each with a link to its outlet, then a table of index prices and a table of every stock's price and one-day
-  move. Its cover is one image with up to 6 of the outlets' pictures, numbered to match the stories.
+- **08:00 Jakarta time, every day:** one Telegram message with the top 5 stories, each with a link to its outlet,
+  the podcast episodes published that morning, a table of index prices and a table of every stock's price and
+  one-day move, then a link to the page for the rest. Its cover is one image with 2 to 4 of the outlets' pictures,
+  numbered to match the stories, or the text card.
 - **X (from 19 Nov 2026):** at the same time, a thread of 6 on @chococakwe: the channel link with the cover,
   then five stories, each with its outlet's link. Sent through Buffer.
 - **Alerts:** a short post on Telegram when 3 or more outlets report the same story, with that story's picture,
@@ -70,7 +76,10 @@ with action `setup` (bot profile and menu) or `channel-setup` (channel descripti
 
 ## Decisions already made
 
-- One message a day, not several. Every story is listed, once (see "Nothing twice"); summaries fill the room that is left.
+- One name, Bits & Tickers, for the podcast, the message and the page (Juwen, 28 Dec 2026). Morrow Brief had 2
+  subscribers from 17 Nov to 28 Dec. Judge it on 28 Jan 2027: under 25 subscribers, stop promoting it.
+- One message a day, not several, with the top 5 stories (28 Dec 2026; before that every story). A story the page
+  had at 08:00 and the message left out is not an alert that day, and may lead a later morning.
 - Nothing twice (20 Dec 2026, after Starship news went out in six posts in three days): a story that
   went out is not sent again for 3 days, an alert is never on news a post had in the last 48 hours, and the
   morning message lists one story per news.

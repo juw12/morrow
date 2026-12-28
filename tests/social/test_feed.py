@@ -408,7 +408,7 @@ class PostTest(unittest.TestCase):
         self.assertEqual(len(post["cards"]), 6)
         self.assertEqual(len(post["alts"]), 6)
         self.assertEqual(len(post["x"]), 6)
-        self.assertTrue(post["x"][0].startswith("Morrow Brief"))
+        self.assertTrue(post["x"][0].startswith("Bits & Tickers"))
         self.assertIn(feed.CHANNEL_URL, post["x"][0])
         self.assertIn("Five of this morning's", post["x"][0])
         self.assertIn("1/5", post["x"][1])
@@ -528,7 +528,7 @@ class EditionMessageTest(unittest.TestCase):
             self.assertLessEqual(feed.visible_length(text), feed.EDITION_LIMIT)
             self.assertLess(feed.EDITION_LIMIT, feed.LIMITS["telegram_message"])
             self.assertFalse(feed.has_emoji(text))
-            self.assertTrue(text.startswith(f"<b>{feed.BRAND.upper()}</b> · "))
+            self.assertTrue(text.startswith("<b>BITS &amp; TICKERS</b> · "))
             self.assertIn(f"{len(edition['stories'])} stories · {feed.outlet_total(edition['stories'])} outlets", text)
             self.assertTrue(text.endswith(feed.link(feed.SITE_URL, feed.SITE_SHORT)))
 
@@ -626,12 +626,13 @@ class EditionMessageTest(unittest.TestCase):
         plain = feed.digest_post(stories, edition["markets"], edition["date"])
         full = feed.digest_post(stories, edition["markets"], edition["date"], edition)
         self.assertNotIn("telegram_edition", plain)
-        self.assertEqual(full["telegram_edition"], feed.edition_telegram(edition))
-        self.assertEqual({key: value for key, value in full.items() if key not in ("telegram_edition", "sent")},
+        self.assertEqual(full["telegram_edition"], feed.morning_message(stories, edition))
+        self.assertEqual({key: value for key, value in full.items() if key not in ("telegram_edition", "sent", "on_page")},
                          {key: value for key, value in plain.items() if key != "sent"})
-        # The plain digest remembers its five stories; the one-message edition every story it lists.
+        # Both remember their five stories as sent; the message also notes what else the page had by then.
         self.assertEqual([item["id"] for item in plain["sent"]], plain["story_ids"])
-        self.assertEqual({item["id"] for item in full["sent"]}, {item["id"] for item in edition["stories"]})
+        self.assertEqual(full["sent"], plain["sent"])
+        self.assertEqual({item["id"] for item in full["sent"] + full["on_page"]}, {item["id"] for item in edition["stories"]})
         self.assertEqual(feed.post_problems(plain), [])
         self.assertEqual(feed.post_problems(full), [])
         self.assertNotIn("telegram_edition", feed.story_post(edition["stories"][0], edition["date"]))

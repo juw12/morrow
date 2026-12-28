@@ -114,14 +114,14 @@ class CopyTest(unittest.TestCase):
     def test_the_welcome_fits_a_message_and_its_buttons_lead_somewhere(self):
         text, buttons = channel.welcome(ME["username"])
         self.assertLessEqual(feed.visible_length(text), feed.LIMITS["telegram_message"])
-        self.assertTrue(text.startswith(f"<b>{feed.BRAND}</b>\n"))
+        self.assertTrue(text.startswith("<b>Bits &amp; Tickers</b>\n"))
         self.assertFalse(feed.EMOJI_PATTERN.search(text))
         self.assertIn("Not financial advice", text)
         self.assertIn("08:00 Jakarta time", text)
         self.assertIn(f"{feed.ALERT_MIN_OUTLETS} or more outlets", text)
         self.assertNotIn("that matter", text)
         urls = [button["url"] for row in buttons["inline_keyboard"] for button in row]
-        self.assertEqual(urls, [feed.SITE_URL, "https://t.me/Morrow_brief_bot"])
+        self.assertEqual(urls, [feed.PODCAST_URL, feed.SITE_URL, "https://t.me/Morrow_brief_bot"])
 
     def test_the_title_is_the_brand(self):
         self.assertEqual(channel.TITLE, feed.BRAND)
@@ -200,7 +200,7 @@ class SetupTest(unittest.TestCase):
 
     def test_what_is_already_right_is_left_alone_and_the_welcome_is_not_posted_twice(self):
         pinned = {"message_id": 7, "text": feed.BRAND + "\nTech and markets, read across the outlets."}
-        chat = {**PUBLIC, "description": channel.description(ME["username"]), "pinned_message": pinned}
+        chat = {**PUBLIC, "title": feed.BRAND, "description": channel.description(ME["username"]), "pinned_message": pinned}
         http = Telegram(getChat=ok(chat), getChatMember=ok(FULL))
         log, failed = channel.setup(http, TOKEN, "@morrowbrief", JPEG)
         self.assertEqual(failed, 0, log)
@@ -208,6 +208,15 @@ class SetupTest(unittest.TestCase):
         self.assertNotIn("setChatDescription", http.methods())
         self.assertNotIn("sendMessage", http.methods())
         self.assertEqual(http.sent("editMessageText")[0]["message_id"], 7)
+
+    def test_the_old_name_is_changed_and_its_pinned_welcome_is_edited_in_place(self):
+        pinned = {"message_id": 7, "text": "Morrow Brief\nTech and markets, read across the outlets."}
+        http = Telegram(getChat=ok({**PUBLIC, "pinned_message": pinned}), getChatMember=ok(FULL))
+        log, failed = channel.setup(http, TOKEN, "@morrowbrief", JPEG)
+        self.assertEqual(failed, 0, log)
+        self.assertEqual(http.sent("setChatTitle")[0]["title"], "Bits & Tickers")
+        self.assertEqual(http.sent("editMessageText")[0]["message_id"], 7)
+        self.assertNotIn("sendMessage", http.methods())
 
     def test_a_missing_right_is_named_in_the_words_the_app_uses(self):
         no_rights = refused("Bad Request: not enough rights to change chat title")
@@ -591,7 +600,7 @@ class ListenCommandTest(unittest.TestCase):
         self.assertNotIn("5550001111", text)
         self.assertNotIn(TOKEN, text)
         self.assertNotIn(KEY, text)
-        self.assertEqual(http.sent("setChatTitle")[0], {"chat_id": str(MORROW["id"]), "title": "Morrow Brief"})
+        self.assertEqual(http.sent("setChatTitle")[0], {"chat_id": str(MORROW["id"]), "title": "Bits & Tickers"})
         self.assertIn("pin the welcome post: done", text)
         self.assertIn("checks passed", text)
         self.assertIn("the bot @Morrow_brief_bot is: administrator", text)

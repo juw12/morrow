@@ -314,7 +314,7 @@ def command_photo(_args) -> int:
     response = requests.post(
         f"{TELEGRAM_API}/bot{token}/setMyProfilePhoto",
         data={"photo": json.dumps({"type": "static", "photo": "attach://picture"})},
-        files={"picture": ("morrow-brief.jpg", picture.getvalue(), "image/jpeg")},
+        files={"picture": ("bits-and-tickers.jpg", picture.getvalue(), "image/jpeg")},
         timeout=60,
     )
     try:

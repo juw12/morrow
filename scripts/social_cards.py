@@ -443,11 +443,11 @@ def render_cover_card(stories: list[dict], markets: list[dict], date_iso: str, o
                           title_size=title_size, clipped=clipped, overlaps=overlaps)
 
 
-PHOTO_GRIDS = {6: (2, 3), 4: (2, 2)}  # tiles: (columns, rows)
+PHOTO_GRIDS = {6: (2, 3), 4: (2, 2), 3: (1, 3), 2: (1, 2)}  # tiles: (columns, rows)
 PHOTO_GRID_MARGIN = 56
 PHOTO_GRID_GAP = 20
-PHOTO_TITLE_SIZES = {6: (30, 28, 26, 24), 4: (38, 34, 30)}
-PHOTO_TITLE_LINES = {6: 3, 4: 4}
+PHOTO_TITLE_SIZES = {6: (30, 28, 26, 24), 4: (38, 34, 30), 3: (44, 40, 36), 2: (50, 46, 42)}
+PHOTO_TITLE_LINES = {6: 3, 4: 4, 3: 3, 2: 4}
 PHOTO_WHITE = (255, 255, 255)
 STORY_PHOTO_HEIGHT = 430
 STORY_PHOTO_SIZES = (74, 68, 62, 56, 52, 46, 42)
@@ -458,7 +458,7 @@ def render_photo_cover(tiles: list[dict], date_iso: str, story_count: int, outle
     """The digest's photo cover: the outlets' pictures in a grid, one tile per story.
 
     A tile is {"number", "title", "source", "picture"}: the story's number in the message, its headline,
-    the outlet the picture and headline belong to, and the picture as a PIL image. 6 or 4 tiles."""
+    the outlet the picture and headline belong to, and the picture as a PIL image. 6, 4, 3 or 2 tiles."""
     columns, rows = PHOTO_GRIDS[len(tiles)]
     canvas = Canvas()
     y = _masthead(canvas, date_iso) + 34
@@ -553,23 +553,24 @@ AVATAR_SAFE_RADIUS = 250  # Telegram shows the picture in a circle; everything d
 
 
 def render_avatar(path: Path | None = None) -> Image.Image:
-    """The profile picture: the wordmark's initial in paper on the accent colour, over a short rule.
+    """The profile picture: the Bits & Tickers mark, four bars on near-black with the last one in red.
 
-    Square, with the mark kept well inside the circle the apps crop to."""
-    image = Image.new("RGB", (AVATAR_SIZE, AVATAR_SIZE), rgb("accent"))
+    The same drawing as the podcast's icon, kept well inside the circle the apps crop to."""
+    scale = 4  # drawn large and reduced, so the round corners are smooth
+    size = AVATAR_SIZE * scale
+    image = Image.new("RGB", (size, size), (27, 26, 23))
     draw = ImageDraw.Draw(image)
-    centre = AVATAR_SIZE / 2
-    face = font("serif_bold", 380)
-    left, top, right, bottom = draw.textbbox((0, 0), "M", font=face)
-    rule_gap, rule_height = 30, 14
-    mark_height = (bottom - top) + rule_gap + rule_height
-    mark_top = centre - mark_height / 2
-    draw.text((centre - (right - left) / 2 - left, mark_top - top), "M", font=face, fill=rgb("paper"))
-    rule_top = mark_top + (bottom - top) + rule_gap
-    draw.rectangle(
-        [centre - (right - left) / 2, rule_top, centre + (right - left) / 2, rule_top + rule_height - 1],
-        fill=rgb("paper"),
-    )
+
+    def bar(left: float, top: float, right: float, bottom: float, radius: float, colour: tuple) -> None:
+        # Coordinates on the icon's own 256 grid, brought in towards the centre.
+        box = [(128 + (value - 128) * 0.70) * size / 256 for value in (left, top, right, bottom)]
+        draw.rounded_rectangle(box, radius=radius * 0.70 * size / 256, fill=colour)
+
+    for left, top in ((32, 152), (84, 116), (136, 140)):
+        bar(left, top, left + 38, 208, 9, (244, 241, 234))
+    bar(188, 48, 226, 208, 9, (226, 74, 45))
+    bar(32, 216, 226, 226, 5, (142, 140, 134))
+    image = image.resize((AVATAR_SIZE, AVATAR_SIZE), Image.LANCZOS)
     if path is not None:
         path.parent.mkdir(parents=True, exist_ok=True)
         image.save(path)

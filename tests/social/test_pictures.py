@@ -182,7 +182,7 @@ class PhotoCardTest(unittest.TestCase):
                 for index in range(count)]
 
     def test_cover_with_six_and_with_four_tiles_stays_on_the_card(self):
-        for count in (6, 4):
+        for count in (6, 4, 3, 2):
             with tempfile.TemporaryDirectory() as folder:
                 path = Path(folder) / "digest-photos.jpg"
                 metrics = cards.render_photo_cover(self.tiles(count), "2026-11-17", 33, 14, path)
@@ -240,40 +240,43 @@ class AttachPicturesTest(unittest.TestCase):
         answers.update(special)
         return PictureHttp(answers)
 
-    def test_six_pictures_make_a_photo_cover_numbered_as_the_message(self):
+    def test_the_five_stories_pictures_make_a_photo_cover_numbered_as_the_message(self):
         http = self.http(8)
         line = post_module.attach_pictures(self.digest, self.edition, self.out, http)
         self.assertEqual(self.digest["telegram_cover"], f"cards/{self.edition['date']}/digest-photos.jpg")
         self.assertTrue((self.out / self.digest["telegram_cover"]).exists())
-        self.assertIn("photo cover: 6 pictures", line)
-        self.assertEqual(len(http.asked), 6)  # it stops asking once the grid is full
+        self.assertIn("photo cover: 4 pictures (stories 2, 3, 4, 5)", line)
+        self.assertEqual(len(http.asked), 4)  # only the stories in the message are asked for
         self.assertTrue(all("MorrowBrief" in headers.get("User-Agent", "") for headers in http.headers))
         self.assertEqual(post_module.telegram_picture(self.digest), self.digest["telegram_cover"])
 
-    def test_four_or_five_pictures_make_a_cover_of_four(self):
-        line = post_module.attach_pictures(self.digest, self.edition, self.out, self.http(5))
-        self.assertIn("photo cover: 4 pictures", line)
+    def test_two_or_three_pictures_still_make_a_cover(self):
+        shown = [item["image"] for item in feed.pick_digest(self.edition["stories"]) if item["image"]]
+        for count in (3, 2):
+            self.digest.pop("telegram_cover", None)
+            out = self.out / str(count)
+            http = PictureHttp({url: PictureResponse(200, picture_bytes()) for url in shown[:count]})
+            line = post_module.attach_pictures(self.digest, self.edition, out, http)
+            self.assertIn(f"photo cover: {count} pictures", line)
 
     def test_too_few_pictures_keep_the_text_card(self):
-        line = post_module.attach_pictures(self.digest, self.edition, self.out, self.http(3))
+        line = post_module.attach_pictures(self.digest, self.edition, self.out, self.http(0))
         self.assertNotIn("telegram_cover", self.digest)
-        self.assertIn("not drawn, 3 of 8 pictures", line)
+        self.assertIn("not drawn, 0 of 4 pictures", line)
         self.assertEqual(post_module.telegram_picture(self.digest), self.digest["cards"][0])
 
     def test_bad_answers_are_left_out_one_by_one(self):
-        urls = list(self.pictures.values())
+        urls = [item["image"] for item in feed.pick_digest(self.edition["stories"]) if item["image"]]
         http = self.http(
             8,
             **{
                 urls[0]: PictureResponse(403),
                 urls[1]: PictureResponse(200, b"<html>not a picture</html>"),
-                urls[2]: PictureResponse(200, picture_bytes((120, 80))),
-                urls[3]: ConnectionError("no route"),
             },
         )
         line = post_module.attach_pictures(self.digest, self.edition, self.out, http)
-        self.assertIn("photo cover: 4 pictures", line)
-        self.assertEqual(len(http.asked), 8)
+        self.assertIn("photo cover: 2 pictures", line)
+        self.assertEqual(len(http.asked), 4)
 
     def test_a_picture_that_is_too_large_is_refused(self):
         huge = PictureResponse(200, b"\xff" * (post_module.PHOTO_MAX_BYTES + 10))
@@ -358,7 +361,7 @@ class AttachPicturesTest(unittest.TestCase):
         drawn = argparse.Namespace(page=str(page_path), out=str(sample), image_base=None, render_only=True, image_wait=0)
         pictures = self.http(8)
         self.assertEqual(post_module.command_sample(drawn, http=pictures, env=env, sleep=lambda seconds: None), 0)
-        self.assertEqual(len(pictures.asked), 6)
+        self.assertEqual(len([url for url in pictures.asked if url.startswith("https://img.")]), 4)
         http = helpers.FakeHttp()
         sent = argparse.Namespace(page=str(page_path), out=str(sample), image_base=["https://cards.example/"],
                                   render_only=False, image_wait=0)
