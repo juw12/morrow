@@ -193,6 +193,29 @@ def sent_before(state: dict, now: dt.datetime) -> list[dict]:
     return records
 
 
+def page_before(state: dict, now: dt.datetime) -> list[dict]:
+    """The stories that were on the page when a recent morning message left them out: never an alert, so the
+    alerts stay what they were with the full list, news that reached the page after 08:00."""
+    since = now - dt.timedelta(days=REPEAT_DAYS)
+    return [{**record, "at": post["created_at"]} for post in state["posts"].values()
+            if post.get("created_at") and dt.datetime.fromisoformat(post["created_at"]) >= since
+            for record in post.get("on_page", [])]
+
+
+def todays_episodes(http, date_iso: str) -> tuple[list[dict], str]:
+    """Today's podcast episodes and a line for the log. Never raises: without them the message goes out as it is."""
+    try:
+        response = http.get(feed.PODCAST_FEED, timeout=15)
+        if response.status_code != 200:
+            return [], f"podcast: the feed answered {response.status_code}, no episode in the message"
+        episodes = feed.parse_episodes(response.content, date_iso)
+    except Exception as error:  # noqa: BLE001 - the podcast is optional, whatever went wrong
+        return [], f"podcast: skipped ({type(error).__name__})"
+    if not episodes:
+        return [], "podcast: no episode published today yet"
+    return episodes, "podcast: " + ", ".join(episode["title"].partition(": ")[0] for episode in episodes)
+
+
 def message_edition(edition: dict, sent: list[dict]) -> tuple[dict, set[str], int]:
     """The page as the morning message tells it.
 
@@ -204,7 +227,7 @@ def message_edition(edition: dict, sent: list[dict]) -> tuple[dict, set[str], in
     return {**edition, "stories": fresh}, {story["id"] for story in folded}, len(edition["stories"]) - len(fresh)
 
 
-def plan(edition: dict, state: dict, now: dt.datetime) -> tuple[dict | None, str]:
+def plan(edition: dict, state: dict, now: dt.datetime, episodes: list[dict] = ()) -> tuple[dict | None, str]:
     """Return (the one post to freeze now, or None) and the reason, as plain words for the log.
 
     Nothing a post showed in the last REPEAT_DAYS days goes out again (see message_edition and
@@ -224,7 +247,7 @@ def plan(edition: dict, state: dict, now: dt.datetime) -> tuple[dict | None, str
         if len(stories) < MIN_DIGEST_STORIES:
             new = f" that did not go out in the last {REPEAT_DAYS} days" if repeats else ""
             return None, f"only {len(stories)} stories on the page{new}, a digest needs {MIN_DIGEST_STORIES}"
-        post = feed.digest_post(stories, edition["markets"], edition["date"], shown, unlisted)
+        post = feed.digest_post(stories, edition["markets"], edition["date"], shown, unlisted, episodes)
         notes = []
         if repeats:
             notes.append(f"{stories_word(repeats)} sent in the last {REPEAT_DAYS} days left out")
@@ -237,6 +260,7 @@ def plan(edition: dict, state: dict, now: dt.datetime) -> tuple[dict | None, str
         since = now - dt.datetime.fromisoformat(record["last_post_at"])
         if since < ALERT_GAP:
             return None, f"last post was {int(since.total_seconds() // 60)} min ago, alerts wait {ALERT_GAP.seconds // 60}"
+    sent = sent + page_before(state, now)
     recent = [item for item in sent if now - dt.datetime.fromisoformat(item["at"]) <= SAME_NEWS_WINDOW]
     candidates = feed.alert_candidates(edition["stories"], set(record["used"]), sent, recent)
     if not candidates:
@@ -728,7 +752,7 @@ def write_if_changed(path: Path, text: str) -> bool:
 
 
 def public_post(post: dict) -> dict:
-    return {key: value for key, value in post.items() if key not in ("targets", "sent")}
+    return {key: value for key, value in post.items() if key not in ("targets", "sent", "on_page")}
 
 
 def command_hold(args, sleep=time.sleep) -> int:
@@ -750,7 +774,10 @@ def command_build(args, http=requests) -> int:
     now = parse_now(args.now)
     edition = feed.parse_edition(Path(args.page).read_text(encoding="utf-8"))
     state = load_state(out_dir / "state.json")
-    post, reason = plan(edition, state, now)
+    episodes, podcast = [], ""
+    if edition["date"] and not (state["days"].get(edition["date"]) or {}).get("digest"):
+        episodes, podcast = todays_episodes(http, edition["date"])
+    post, reason = plan(edition, state, now, episodes)
     lines = [f"edition {edition['date'] or 'unknown'} updated {edition['updated'] or '?'}: "
              f"{len(edition['stories'])} stories from {feed.outlet_total(edition['stories'])} outlets"]
     problems = feed.post_problems(post) if post else []
@@ -764,8 +791,7 @@ def command_build(args, http=requests) -> int:
         pictures = attach_pictures(post, shown, out_dir, http)
         freeze(state, post, now)
         lines.append(f"frozen {post['id']}: {reason}")
-        if pictures:
-            lines.append(pictures)
+        lines += [line for line in (podcast, pictures) if line]
     else:
         lines.append(f"no new post: {reason}")
     prune(state, out_dir, now.astimezone(WIB).date())
@@ -826,7 +852,7 @@ def command_channels(_args) -> int:
 
 def sample_alert(edition: dict, digest: dict) -> tuple[dict | None, str]:
     used = set(digest["story_ids"])
-    shown = feed.post_stories(digest)
+    shown = feed.post_stories(digest) + digest.get("on_page", [])
     candidates = feed.alert_candidates(edition["stories"], used, shown, shown)
     if candidates:
         return feed.story_post(candidates[0], edition["date"]), "a real alert candidate on this page"
@@ -850,7 +876,9 @@ def command_preview(args, http=requests) -> int:
     if len(stories) < MIN_DIGEST_STORIES:
         print("not enough stories on the page for a digest")
         return 1
-    digest = feed.digest_post(stories, edition["markets"], edition["date"], shown, unlisted)
+    offline = getattr(args, "no_pictures", False)
+    episodes = [] if offline else todays_episodes(http, edition["date"])[0]
+    digest = feed.digest_post(stories, edition["markets"], edition["date"], shown, unlisted, episodes)
     posts = [(digest, "the day's digest")]
     alert, note = sample_alert(edition, digest)
     if alert:
@@ -915,7 +943,8 @@ def command_sample(args, http=requests, env: dict | None = None, sleep=time.slee
     if len(stories) < MIN_DIGEST_STORIES:
         report([f"sample not sent: only {len(stories)} stories on the page, a digest needs {MIN_DIGEST_STORIES}"])
         return 1
-    post = feed.digest_post(stories, edition["markets"], edition["date"], shown, unlisted)
+    episodes, podcast = todays_episodes(http, edition["date"])
+    post = feed.digest_post(stories, edition["markets"], edition["date"], shown, unlisted, episodes)
     problems = feed.post_problems(post)
     if problems:
         report([f"sample not sent, {post['id']} failed its checks: " + "; ".join(problems)])
@@ -941,8 +970,8 @@ def command_sample(args, http=requests, env: dict | None = None, sleep=time.slee
     report([f"edition {edition['date']} updated {edition['updated'] or '?'}",
             f"sample of {post['id']} posted to the Telegram channel without a notification ({reference})",
             f"one message, {feed.visible_length(post['telegram_edition'])} of {feed.LIMITS['telegram_message']} "
-            f"characters, {len(shown['stories'])} stories, {len(edition.get('stocks') or [])} stocks, {picture}",
-            pictures])
+            f"characters, {len(stories)} stories, {len(edition.get('stocks') or [])} stocks, {picture}",
+            podcast, pictures])
     return 0
 
 

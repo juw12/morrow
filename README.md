@@ -36,9 +36,11 @@ A planned add-on: last night's US move plus the rupiah, coal, oil and nickel, ma
 - `.github/workflows/waitlist.yml` thanks each sign-up and keeps a live tally issue up to date (`scripts/waitlist_tally.py`, tests in `tests/`).
 - Success line: 50 sign-ups between 2026-11-08 and 2026-11-22. 15-49 means rework the pitch; under 15 means stop.
 
-## Morrow Brief (social page)
+## Bits & Tickers (the morning message)
 
-The same edition as a page channel: one morning digest, plus a few alerts for stories that three or more outlets report. On Telegram the digest is one message: a cover with the day's pictures from the outlets, every story as a headline with its outlet as the link, the indexes and the price of every stock on the stock desk. Every post carries its outlet count, a link and a card. Telegram is posted to directly; Instagram, Threads and X go through Buffer. A Telegram bot answers section commands and `/find`.
+Called Morrow Brief until 28 December 2026. Morrow is the news page of [Bits & Tickers](https://juw12.github.io/bits-and-tickers/), a daily podcast; the message brings its top 5 stories, the day's episodes and the prices.
+
+The same edition as a page channel: one morning digest, plus a few alerts for stories that three or more outlets report. On Telegram the digest is one message: a cover with the day's pictures from the outlets, the top 5 stories with their outlets as the links, that morning's podcast episodes, the indexes and the price of every stock on the stock desk. Every post carries its outlet count, a link and a card. Telegram is posted to directly; Instagram, Threads and X go through Buffer. A Telegram bot answers section commands and `/find`.
 
 - `.github/workflows/social.yml` ("Morrow Brief") runs the tests on every pull request. On `main` it builds the posts from the published `index.html` and delivers them. When the PC that builds the page stops publishing, the same workflow builds the page itself.
 - `.github/workflows/social-bot.yml` ("Morrow Brief bot") manages the bot: run by hand it reports the bot's status, sets its name, descriptions, command menu and profile picture, and hands the bot to the Cloudflare Worker (`bot/worker.js`) that answers each message as it arrives. It can also poll every 5 minutes as a fallback.

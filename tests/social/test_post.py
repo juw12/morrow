@@ -54,7 +54,7 @@ def telegram_calls(http: FakeHttp) -> list[tuple[str, dict]]:
 
 
 def morning_stories() -> list[dict]:
-    """The page at 08:00: five digest stories and eight more, all of them in the morning message."""
+    """The page at 08:00: the five stories of the morning message and eight more."""
     stories = [story(1, "space", 6, kind="lead")]
     stories += [story(n, section, 5) for n, section in ((2, "ai"), (3, "ai"), (4, "big_tech"), (5, "big_tech"))]
     stories += [story(n, "robotics", 4) for n in (6, 7)]
@@ -238,39 +238,40 @@ class RepeatPlanTest(unittest.TestCase):
     def test_a_story_in_the_morning_message_never_comes_again_as_an_alert(self):
         morning = edition_from(morning_stories())
         digest, _ = self.freeze_at(morning, at(8))
-        listed = set(feed.edition_numbers(digest["telegram_edition"]))
+        kept_back = {item["id"] for item in digest["on_page"]}
         reported = {item["url"] for item in morning["stories"] if item["coverage"] >= feed.ALERT_MIN_OUTLETS}
-        # Stories 6 to 11 have three or more outlets and are not among the digest's five, but the message listed them.
+        # Stories 6 to 11 have three or more outlets and are not among the message's five. The page had them at
+        # 08:00, so they are no alert either: leaving them out must not turn them into a row of alerts.
+        self.assertEqual(len(digest["story_ids"]), 5)
         self.assertTrue(reported - {item["url"] for item in morning["stories"] if item["id"] in digest["story_ids"]})
-        self.assertLessEqual(reported, listed)
+        self.assertEqual(kept_back | set(digest["story_ids"]), {item["id"] for item in morning["stories"]})
         for hour in (10, 12, 14, 16, 18, 20):
             post, reason = self.freeze_at(morning, at(hour))
             self.assertIsNone(post, hour)
-            # Every story the message listed is used for the day, not only the digest's five.
-            self.assertIn("no unused story", reason)
-        self.assertEqual(set(self.state["days"]["2026-11-14"]["used"]), {item["id"] for item in morning["stories"]})
+            self.assertIn("went out already", reason)
+        self.assertEqual(set(self.state["days"]["2026-11-14"]["used"]), set(digest["story_ids"]))
 
     def test_the_next_morning_leaves_out_what_went_out_the_days_before(self):
         first_day = morning_stories()
         self.freeze_at(edition_from(first_day), at(8))
         alert, _ = self.freeze_at(edition_from(first_day + [story(20, "robotics", 4)]), at(12))
         self.assertEqual(alert["kind"], "alert")
-        # The next page still holds eight of the first day's stories and the alert's story, and three new ones.
+        # The next page still holds the first day's five, the alert's story, and three new ones.
         new = [story(30, "ai", 2), story(31, "space", 2), story(32, "markets_news", 2)]
-        next_day = edition_from(first_day[5:] + [story(20, "robotics", 4)] + new, date="November 15, 2026")
+        next_day = edition_from(first_day[:5] + [story(20, "robotics", 4)] + new, date="November 15, 2026")
         digest, reason = self.freeze_at(next_day, at(8, day=15))
         self.assertEqual(digest["kind"], "digest")
-        self.assertIn("9 stories sent in the last 3 days left out", reason)
+        self.assertIn("6 stories sent in the last 3 days left out", reason)
         self.assertEqual(sorted(feed.edition_numbers(digest["telegram_edition"])),
                          sorted(item["url"] for item in new))
-        self.assertIn("3 stories", digest["telegram_edition"])
+        self.assertIn("The top 3 of 3 stories", digest["telegram_edition"])
         # Three days on, the first day is forgotten: a story of it may come again.
         again, _ = self.freeze_at(edition_from(first_day, date="November 18, 2026"), at(8, day=18))
         self.assertEqual(again["kind"], "digest")
 
     def test_a_page_that_only_repeats_the_day_before_sends_no_message(self):
-        self.freeze_at(edition_from(morning_stories()), at(8))
-        post, reason = self.freeze_at(edition_from(morning_stories(), date="November 15, 2026"), at(8, day=15))
+        self.freeze_at(edition_from(morning_stories()[:5]), at(8))
+        post, reason = self.freeze_at(edition_from(morning_stories()[:5], date="November 15, 2026"), at(8, day=15))
         self.assertIsNone(post)
         self.assertIn("did not go out in the last 3 days, a digest needs 3", reason)
 
@@ -779,16 +780,17 @@ class CommandTest(unittest.TestCase):
         text = self.run_command("deliver", "--out", out, "--run", "102-1", "--now", "2026-11-14T08:30:00+07:00")
         self.assertEqual(text.count("unconfirmed, will not retry"), 4)
 
-    def test_build_the_next_day_on_the_same_stories_sends_nothing(self):
+    def test_build_the_next_day_on_the_same_page_sends_none_of_the_stories_again(self):
         out = str(self.folder / "data")
         self.run_command("build", "--page", self.page, "--out", out, "--now", "2026-11-14T08:00:00+07:00")
         next_day = self.folder / "next-day.html"
         next_day.write_text(Path(self.page).read_text(encoding="utf-8").replace("November 14, 2026", "November 15, 2026"),
                             encoding="utf-8")
         text = self.run_command("build", "--page", str(next_day), "--out", out, "--now", "2026-11-15T08:00:00+07:00")
-        self.assertIn("no new post: only 0 stories on the page that did not go out in the last 3 days", text)
+        self.assertIn("sent in the last 3 days left out", text)
         state = json.loads((self.folder / "data" / "state.json").read_text(encoding="utf-8"))
-        self.assertEqual(list(state["posts"]), ["digest-2026-11-14"])
+        first, second = (state["posts"][f"digest-2026-11-{day}"] for day in (14, 15))
+        self.assertFalse({item["id"] for item in first["sent"]} & {item["id"] for item in second["sent"]})
         public = json.loads((self.folder / "data" / "feed.json").read_text(encoding="utf-8"))
         self.assertEqual(public["stats"]["stories"], 31)
 
@@ -834,7 +836,7 @@ class CommandTest(unittest.TestCase):
         self.assertEqual(json.loads(fields["link_preview_options"])["url"],
                          feed.DATA_URL + "cards/2026-11-14/digest.png")
         self.assertIn("sample of digest-2026-11-14 posted", said)
-        self.assertIn("31 stories, 0 stocks, with the cover card as its preview", said)
+        self.assertIn("5 stories, 0 stocks, with the cover card as its preview", said)
         self.assertFalse((self.folder / "sample" / "state.json").exists())
         self.assertFalse((self.folder / "sample" / "feed.json").exists())
         for secret in (TOKEN, TOKEN.split(":")[1], "-1001234567890"):

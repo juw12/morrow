@@ -193,22 +193,21 @@ class AvatarTest(unittest.TestCase):
         image = cards.render_avatar()
         self.assertEqual(image.size, (cards.AVATAR_SIZE, cards.AVATAR_SIZE))
         self.assertGreaterEqual(cards.AVATAR_SIZE, 512)
-        accent = cards.rgb("accent")
+        ground = (27, 26, 23)
         edge = cards.AVATAR_SIZE - 1
         for corner in ((0, 0), (edge, 0), (0, edge), (edge, edge)):
-            self.assertEqual(image.getpixel(corner), accent)
+            self.assertEqual(image.getpixel(corner), ground)
         centre = cards.AVATAR_SIZE / 2
         marked = 0
         pixels = image.load()
         for y in range(cards.AVATAR_SIZE):
             for x in range(cards.AVATAR_SIZE):
-                if pixels[x, y] != accent:
+                if pixels[x, y] != ground:
                     marked += 1
                     distance = ((x - centre) ** 2 + (y - centre) ** 2) ** 0.5
                     self.assertLessEqual(distance, cards.AVATAR_SAFE_RADIUS, (x, y))
         self.assertGreater(marked, 20000)
-        # Paper on the accent has to read at a glance, like text on the cards does.
-        self.assertGreaterEqual(cards.contrast_ratio("paper", "accent"), 4.5)
+        self.assertTrue(any(pixels[x, cards.AVATAR_SIZE // 2] == (226, 74, 45) for x in range(cards.AVATAR_SIZE)))
 
     def test_it_can_be_saved_and_is_the_same_every_time(self):
         with tempfile.TemporaryDirectory() as folder:

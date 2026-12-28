@@ -1,4 +1,4 @@
-"""Morrow Brief: turn the published edition (index.html) into social posts.
+"""Bits & Tickers, the morning message (Morrow Brief until 28 Dec 2026): turn the published edition (index.html) into social posts.
 
 Pure functions only: parse the page, pick the stories, write the text for each platform and the
 Telegram bot's replies. No network, no files. `social_post.py` schedules and delivers the result.
@@ -11,15 +11,24 @@ import html as htmllib
 import re
 import unicodedata
 import urllib.parse
+import xml.etree.ElementTree as ElementTree
+from email.utils import parsedate_to_datetime
 
 from bs4 import BeautifulSoup
 
-BRAND = "Morrow Brief"
+# One name for the podcast and the morning message since 28 Dec 2026. It holds an "&": esc() it in Telegram HTML.
+BRAND = "Bits & Tickers"
+OLD_BRANDS = ("Morrow Brief",)  # what a pinned welcome post may still start with
 SITE_URL = "https://juw12.github.io/morrow/"
 SITE_SHORT = "juw12.github.io/morrow"
 REPO_URL = "https://github.com/juw12/morrow"
 CHANNEL_URL = "https://t.me/morrowbrief"
 CHANNEL_SHORT = "t.me/morrowbrief"
+PODCAST_URL = "https://juw12.github.io/bits-and-tickers/"
+PODCAST_SHORT = "juw12.github.io/bits-and-tickers"
+PODCAST_FEED = PODCAST_URL + "feed.xml"
+MAX_EPISODES = 2  # the news episode and, after a US trading day, The Setup
+EPISODE_TITLE = 140
 # Cards, state and the bot's feed live on their own branch, so the generator's pushes to main never collide.
 DATA_BRANCH = "social-data"
 DATA_URL = f"https://raw.githubusercontent.com/juw12/morrow/{DATA_BRANCH}/"
@@ -79,7 +88,7 @@ LIMITS = {
     "telegram_message": 4096,
     "instagram": 2200,
 }
-TAGLINE = "Tech and markets, read across the outlets. One brief a day, every story sourced."
+TAGLINE = "Tech and markets: one morning message and a daily podcast, every story sourced."
 DISCLOSURE = (
     "Automated selection from published reporting. Headlines belong to their outlets; "
     "every story names its source."
@@ -836,12 +845,86 @@ def story_post(story: dict, date_iso: str) -> dict:
 # --------------------------------------------------------------------------- digest post
 
 
+def parse_episodes(feed_xml: str | bytes, date_iso: str) -> list[dict]:
+    """The podcast episodes published on that day in Jakarta, oldest first, at most MAX_EPISODES."""
+    duration_tag = "{http://www.itunes.com/dtds/podcast-1.0.dtd}duration"
+    found = []
+    for item in ElementTree.fromstring(feed_xml).iter("item"):
+        title, url = clean(item.findtext("title")), (item.findtext("link") or "").strip()
+        try:
+            published = parsedate_to_datetime(item.findtext("pubDate") or "")
+        except (TypeError, ValueError):
+            continue
+        if not title or not url.startswith(PODCAST_URL) or published.tzinfo is None:
+            continue
+        if published.astimezone(WIB).date().isoformat() != date_iso:
+            continue
+        seconds = 0
+        try:
+            for part in (item.findtext(duration_tag) or "").strip().split(":"):
+                seconds = seconds * 60 + int(part)
+        except ValueError:
+            seconds = 0
+        found.append({"title": title, "url": url, "minutes": max(round(seconds / 60), 1) if seconds else 0,
+                      "published": published})
+    found.sort(key=lambda episode: episode["published"])
+    return [{key: value for key, value in episode.items() if key != "published"} for episode in found[:MAX_EPISODES]]
+
+
+def episode_lines(episodes: list[dict]) -> list[str]:
+    """One line per episode: the series as the link, its length, then what it is about."""
+    lines = []
+    for episode in episodes:
+        series, colon, about = episode["title"].partition(": ")
+        if not colon:
+            series, about = "Listen", episode["title"]
+        length = f" · {episode['minutes']} min" if episode["minutes"] else ""
+        lines.append(f"{link(episode['url'], series)}{length}\n{esc(truncate(about, EPISODE_TITLE))}")
+    return lines
+
+
+def morning_message(stories: list[dict], edition: dict, episodes: list[dict] = (), limit: int = EDITION_LIMIT) -> str:
+    """The one Telegram message of the morning: the top stories, today's episodes, the prices, the full list's link.
+
+    A headline is never dropped. What does not fit goes in this order: summaries, then the stock table (it is
+    on the page and in the bot's /tape)."""
+    advice = "Not financial advice."
+    stocks = edition.get("stocks") or []
+    total = len(edition["stories"])
+
+    def build(summary_limit: int, with_stocks: bool) -> str:
+        blocks = [f"<b>{esc(BRAND.upper())}</b> · {short_date(edition['date'])}\n"
+                  f"The top {len(stories)} of {total} stories from {outlet_total(edition['stories'])} outlets"]
+        for number, story in enumerate(stories, 1):
+            summary = ""
+            if summary_limit and story["dek"] and story["dek"] != story["title"]:
+                summary = fit_dek(story["dek"], summary_limit, cut=False)
+            blocks.append(_edition_story(number, story, EDITION_TITLE, summary))
+        if episodes:
+            blocks.append("\n\n".join(["<b><u>TODAY'S PODCAST</u></b>", *episode_lines(episodes)]))
+        show_stocks = bool(stocks) and with_stocks
+        if edition["markets"]:
+            blocks.append("\n".join(["<b><u>INDEXES</u></b> · last close", *tape_lines(edition["markets"]),
+                                     *([] if show_stocks else [advice])]))
+        if show_stocks:
+            blocks.append("\n".join(["<b><u>STOCKS</u></b> · last price, 1-day move", *stock_lines(stocks),
+                                     advice]))
+        blocks.append(f"All {total} stories, charts and the stock analysis: {link(SITE_URL, SITE_SHORT)}")
+        return "\n\n".join(blocks)
+
+    for summary_limit, with_stocks in ((EDITION_DEK, True), (120, True), (0, True), (0, False)):
+        text = build(summary_limit, with_stocks)
+        if visible_length(text) <= limit:
+            break
+    return text
+
+
 def digest_telegram(stories: list[dict], markets: list[dict], date_iso: str) -> str:
     """The caption under the cover card. The lead carries a link to every outlet the page names."""
     limit = LIMITS["telegram_caption"]
 
     def build(title_budget: int, lead_links: bool = False, lead_dek: str = "") -> str:
-        lines = [f"<b>{BRAND}</b> · {short_date(date_iso)}", ""]
+        lines = [f"<b>{esc(BRAND)}</b> · {short_date(date_iso)}", ""]
         for number, story in enumerate(stories, 1):
             lines.append(f"<b>{number}.</b> {link(story['url'], truncate(story['title'], title_budget))}")
             if number == 1 and lead_dek:
@@ -879,8 +962,8 @@ def digest_x_intro(count: int, date_iso: str) -> str:
     stories = f"{NUMBER_WORDS.get(count, count)} of this morning's tech and market stories"
     return (f"{BRAND} · {short_date(date_iso)}\n\n"
             f"{stories} are in the posts below, each with a link to its outlet.\n\n"
-            f"The whole edition, with index levels and stock prices, is one Telegram message every day at "
-            f"08:00 Jakarta time. Free: {CHANNEL_URL}")
+            f"The same five with prices and the day's podcast come as one Telegram message at 08:00 "
+            f"Jakarta time. Free: {CHANNEL_URL}")
 
 
 def digest_x(stories: list[dict], date_iso: str) -> list[str]:
@@ -1054,11 +1137,12 @@ def edition_message(edition: dict, limit: int = EDITION_LIMIT,
 
 
 def digest_post(stories: list[dict], markets: list[dict], date_iso: str, edition: dict | None = None,
-                unlisted: frozenset[str] | set[str] = frozenset()) -> dict:
-    """The day's digest. Given the edition, Telegram gets the whole edition as one message instead of the caption.
+                unlisted: frozenset[str] | set[str] = frozenset(), episodes: list[dict] = ()) -> dict:
+    """The day's digest. Given the edition, Telegram gets the morning message instead of the caption.
 
-    `sent` records every story the Telegram post shows, and the `unlisted` ones it stands for (same news), so
-    that none of them is sent again: not as an alert later that day, not in the next mornings' messages."""
+    `sent` records the stories the message shows, and the `unlisted` ones on the same news as one of them, so
+    that none is sent again: not as an alert, not in the next mornings' messages. `on_page` records the other
+    stories the page had by then: they may lead a later morning, but they are not news enough for an alert."""
     post = {
         "id": f"digest-{date_iso}",
         "kind": "digest",
@@ -1073,13 +1157,15 @@ def digest_post(stories: list[dict], markets: list[dict], date_iso: str, edition
         "instagram": digest_instagram(stories, markets, date_iso),
     }
     if edition:
-        post["telegram_edition"], shown = edition_message(edition, unlisted=unlisted)
-        shown += [story for story in edition["stories"] if story["id"] in unlisted]
+        post["telegram_edition"] = morning_message(stories, edition, episodes)
+        listed = {story["id"] for story in stories}
+        words = [headline_words(story["title"]) for story in stories]
+        same = {story["id"] for story in edition["stories"] if story["id"] in unlisted
+                and any(same_news(headline_words(story["title"]), other) for other in words)}
+        shown = [*stories, *(story for story in edition["stories"] if story["id"] in same - listed)]
+        post["on_page"] = [sent_record(story) for story in edition["stories"] if story["id"] not in same | listed]
     else:
-        shown = []
-    # The digest's own stories go out on X and the other pages, so they count as sent even if the
-    # Telegram message had no room to list one of them.
-    shown += [story for story in stories if story["id"] not in {item["id"] for item in shown}]
+        shown = stories
     post["sent"] = [sent_record(story) for story in shown]
     return post
 
@@ -1118,7 +1204,7 @@ def bot_replies(edition: dict) -> dict[str, str]:
     tape_label = "index and stock prices" if stocks else "index moves"
     # /start is the welcome: three things to try and what is in today's edition. /help is the full list.
     start_text = "\n".join([
-        f"<b>{BRAND}</b>",
+        f"<b>{esc(BRAND)}</b>",
         TAGLINE,
         "",
         "Start with one of these:",
@@ -1129,16 +1215,18 @@ def bot_replies(edition: dict) -> dict[str, str]:
         f"{len(stories)} stories from {len(names)} outlets in today's edition{esc(dated)}. "
         "Every headline links to the outlet that reported it.",
         "",
-        f"The brief every morning at 08:00 Jakarta time: {link(CHANNEL_URL, CHANNEL_SHORT)}",
+        f"The morning message at 08:00 Jakarta time: {link(CHANNEL_URL, CHANNEL_SHORT)}",
+        f"The podcast: {link(PODCAST_URL, PODCAST_SHORT)}",
         f"Full edition: {link(SITE_URL, SITE_SHORT)}",
     ])
     help_blocks = [
-        ["<b>The brief</b>", "/today the five most reported stories", "/full every story in one message"],
+        ["<b>Today</b>", "/today the five most reported stories", "/full every story in one message"],
         ["<b>Sections</b>", *section_lines] if section_lines else [],
         ["<b>Numbers and sources</b>", f"/tape {tape_label}", "/sources outlets in today's edition"],
         ["<b>Search</b>", "/find <i>word</i> search today's stories, for example /find nvidia"],
         ["<b>About</b>", "/about how stories are chosen", "/privacy what this bot stores"],
-        [f"Daily channel: {link(CHANNEL_URL, CHANNEL_SHORT)}", f"Full edition: {link(SITE_URL, SITE_SHORT)}"],
+        [f"Daily channel: {link(CHANNEL_URL, CHANNEL_SHORT)}", f"Podcast: {link(PODCAST_URL, PODCAST_SHORT)}",
+         f"Full edition: {link(SITE_URL, SITE_SHORT)}"],
     ]
     help_text = "\n\n".join(
         ["<b>" + esc(f"{BRAND} · commands") + "</b>"] + ["\n".join(block) for block in help_blocks if block]
@@ -1151,9 +1239,9 @@ def bot_replies(edition: dict) -> dict[str, str]:
             esc("Markets: " + markets_line(edition["markets"])) if edition["markets"] else "",
         ),
         "/about": "\n".join([
-            f"<b>How {BRAND} works</b>",
+            f"<b>How {esc(BRAND)} works</b>",
             "",
-            f"{BRAND} is built from Morrow, a daily paper that reads hundreds of headlines and merges "
+            f"The stories come from Morrow, the {esc(BRAND)} news page, which reads hundreds of headlines and merges "
             "coverage of the same story across outlets.",
             "",
             "• Selection is automated: the most widely reported stories come first.",
