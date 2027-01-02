@@ -1,0 +1,2481 @@
+{
+  "version": 1,
+  "days": {
+    "2026-12-26": {
+      "digest": "digest-2026-12-26",
+      "alerts": [],
+      "used": [
+        "c1091c5560",
+        "fe8c5547b8",
+        "dccd99b1d2",
+        "8de58f2cfe",
+        "a812088295",
+        "d5444169b6",
+        "68fc7f027f",
+        "f0b9365ea6",
+        "27a1ae9a42",
+        "e05dec10df",
+        "20aefc8f5a",
+        "c10c022357",
+        "975a45bdb2",
+        "e8e945db2e",
+        "57741d804c",
+        "5d36e79fae",
+        "b5613691af",
+        "eec545d8b8",
+        "bbb9c646ee",
+        "124fcf0a4e"
+      ],
+      "last_post_at": "2026-12-26T01:00:04+00:00"
+    },
+    "2026-12-27": {
+      "digest": "digest-2026-12-27",
+      "alerts": [],
+      "used": [
+        "6e43a88752",
+        "3f52678ee1",
+        "91ca60ab47",
+        "cca13ec831",
+        "0932c97655",
+        "2da6e31add",
+        "618dd4f1eb",
+        "1088c21ad7",
+        "a2c63a5590",
+        "8a48335e90",
+        "3e9bfd17e4",
+        "14f3709178",
+        "acfaf643d0",
+        "e848d0c4f6",
+        "d8c19c12ec",
+        "dd7a0d3371",
+        "66f30a4bb1",
+        "fc3cad5c26",
+        "d03fdc5c99",
+        "403a18c4a6",
+        "523e20d691"
+      ],
+      "last_post_at": "2026-12-27T01:00:03+00:00"
+    },
+    "2026-12-28": {
+      "digest": "digest-2026-12-28",
+      "alerts": [],
+      "used": [
+        "8e170930ce",
+        "63356a9aab",
+        "9bc174402b",
+        "10510f02a6",
+        "57947eb5a3",
+        "a099ac1c82",
+        "35981368a6",
+        "44647d7328",
+        "9c96e181c4",
+        "88ef60b6de",
+        "961650fe6a",
+        "0c080f6a06",
+        "cadc1ac0ae",
+        "673c8d5ec9",
+        "a7b8f479da",
+        "1bb9f4b841",
+        "8017b1d658",
+        "79e00b1f12",
+        "0b7e45c8de",
+        "cd576ba723",
+        "3f62b6fcaa",
+        "9306b47c4b"
+      ],
+      "last_post_at": "2026-12-28T01:00:03+00:00"
+    },
+    "2026-12-29": {
+      "digest": "digest-2026-12-29",
+      "alerts": [],
+      "used": [
+        "f3b43f834e",
+        "254497205c",
+        "bece170f3a",
+        "ffca1c17f5",
+        "73525c6a97"
+      ],
+      "last_post_at": "2026-12-29T01:00:04+00:00"
+    },
+    "2026-12-30": {
+      "digest": "digest-2026-12-30",
+      "alerts": [],
+      "used": [
+        "e39d2f6c83",
+        "40f93eed04",
+        "c0a1cad4a4",
+        "4eabcf33e1",
+        "b679574393"
+      ],
+      "last_post_at": "2026-12-30T01:00:04+00:00"
+    },
+    "2026-12-31": {
+      "digest": "digest-2026-12-31",
+      "alerts": [
+        "story-48f3c7af93"
+      ],
+      "used": [
+        "0b12f0f16b",
+        "31e5409405",
+        "ab8c53c2ac",
+        "35bd4104f8",
+        "cbb9f8e25f",
+        "48f3c7af93"
+      ],
+      "last_post_at": "2026-12-31T06:48:09+00:00"
+    },
+    "2027-01-01": {
+      "digest": "digest-2027-01-01",
+      "alerts": [],
+      "used": [
+        "ffc520e0f4",
+        "02f2f3cc44",
+        "8d75ae707c",
+        "73112bb83f",
+        "a48fd693b2"
+      ],
+      "last_post_at": "2027-01-01T07:13:54+00:00"
+    },
+    "2027-01-02": {
+      "digest": "digest-2027-01-02",
+      "alerts": [],
+      "used": [
+        "2a4c0f1be2",
+        "953292800c",
+        "51d23a277c",
+        "d77f120b9c",
+        "2400d4d93c"
+      ],
+      "last_post_at": "2027-01-02T06:45:08+00:00"
+    }
+  },
+  "posts": {
+    "digest-2026-12-26": {
+      "id": "digest-2026-12-26",
+      "kind": "digest",
+      "date": "2026-12-26",
+      "story_ids": [
+        "c1091c5560",
+        "fe8c5547b8",
+        "dccd99b1d2",
+        "8de58f2cfe",
+        "a812088295"
+      ],
+      "cards": [
+        "cards/2026-12-26/digest.png",
+        "cards/2026-12-26/c1091c5560.png",
+        "cards/2026-12-26/fe8c5547b8.png",
+        "cards/2026-12-26/dccd99b1d2.png",
+        "cards/2026-12-26/8de58f2cfe.png",
+        "cards/2026-12-26/a812088295.png"
+      ],
+      "alts": [
+        "Morrow Brief for Saturday 26 December 2026: Jensen Huang and the dark side of the founder myth; Video Friday: Happy Robot Holidays 2026!; Cerita Sedih Rupiah 2026: Ramai Orang RI Kini Nabung Dolar di Bank; Folding Phones Finally Broke Through in 2026; 2026 was the year AI pace-quitting became a thing",
+        "Morrow Brief card. Jensen Huang and the dark side of the founder myth. Reported by 2 outlets, first: The Verge.",
+        "Morrow Brief card. Video Friday: Happy Robot Holidays 2026!. Reported by IEEE Spectrum.",
+        "Morrow Brief card. Cerita Sedih Rupiah 2026: Ramai Orang RI Kini Nabung Dolar di Bank. Reported by CNBC Indonesia.",
+        "Morrow Brief card. Folding Phones Finally Broke Through in 2026. Reported by Wired.",
+        "Morrow Brief card. 2026 was the year AI pace-quitting became a thing. Reported by TechCrunch."
+      ],
+      "telegram": "<b>Morrow Brief</b> · Sat 26 Dec\n\n<b>1.</b> <a href=\"https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth\">Jensen Huang and the dark side of the founder myth</a>\nBig US Tech · 2 outlets, first: The Verge\n\n<b>2.</b> <a href=\"https://spectrum.ieee.org/video-friday-christmas-robot-2026\">Video Friday: Happy Robot Holidays 2026!</a>\nRobotics · via IEEE Spectrum\n\n<b>3.</b> <a href=\"https://www.cnbcindonesia.com/market/20261225225047-17-797260/cerita-sedih-rupiah-2026-ramai-orang-ri-kini-nabung-dolar-di-bank\">Cerita Sedih Rupiah 2026: Ramai Orang RI Kini Nabung Dolar di Bank</a>\nMarkets · via CNBC Indonesia\n\n<b>4.</b> <a href=\"https://www.wired.com/story/expired-tired-wired-foldable-phones/\">Folding Phones Finally Broke Through in 2026</a>\nBig US Tech · via Wired\n\n<b>5.</b> <a href=\"https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/\">2026 was the year AI pace-quitting became a thing</a>\nAI &amp; Chips · via TechCrunch\n\nMarkets: S&amp;P 500 ▲0.71% · Nasdaq ▲0.63% · Dow Jones ▲0.86% · IHSG (Jakarta) ▲0.05%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Morrow Brief · Sat 26 Dec\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe whole edition, with index levels and stock prices, is one Telegram message every day at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 Jensen Huang and the dark side of the founder myth\n\n2 outlets, first: The Verge\nhttps://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "2/5 Video Friday: Happy Robot Holidays 2026!\n\nVideo Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics.\n\nvia IEEE Spectrum\nhttps://spectrum.ieee.org/video-friday-christmas-robot-2026",
+        "3/5 Cerita Sedih Rupiah 2026: Ramai Orang RI Kini Nabung Dolar di Bank\n\nMata uang valuta asing (valas) menjadi primadona sepanjang 2026.\n\nvia CNBC Indonesia\nhttps://www.cnbcindonesia.com/market/20261225225047-17-797260/cerita-sedih-rupiah-2026-ramai-orang-ri-kini-nabung-dolar-di-bank",
+        "4/5 Folding Phones Finally Broke Through in 2026\n\nApple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.\n\nvia Wired\nhttps://www.wired.com/story/expired-tired-wired-foldable-phones/",
+        "5/5 2026 was the year AI pace-quitting became a thing\n\nvia TechCrunch\nhttps://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+      ],
+      "threads": "Morrow Brief · Sat 26 Dec\n\n1. Jensen Huang and the dark side of the founder myth (The Verge +1)\n2. Video Friday: Happy Robot Holidays 2026! (IEEE Spectrum)\n3. Cerita Sedih Rupiah 2026: Ramai Orang RI Kini Nabung Dolar di Bank (CNBC Indonesia)\n4. Folding Phones Finally Broke Through in 2026 (Wired)\n5. 2026 was the year AI pace-quitting became a thing (TechCrunch)\n\nFull edition, every story linked to its source: https://juw12.github.io/morrow/",
+      "instagram": "Morrow Brief · Saturday 26 December 2026\n\n1. Jensen Huang and the dark side of the founder myth\n   Reported by 2 outlets, first: The Verge\n\n2. Video Friday: Happy Robot Holidays 2026!\n   Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics.\n   Reported by IEEE Spectrum\n\n3. Cerita Sedih Rupiah 2026: Ramai Orang RI Kini Nabung Dolar di Bank\n   Mata uang valuta asing (valas) menjadi primadona sepanjang 2026.\n   Reported by CNBC Indonesia\n\n4. Folding Phones Finally Broke Through in 2026\n   Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.\n   Reported by Wired\n\n5. 2026 was the year AI pace-quitting became a thing\n   Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.\n   Reported by TechCrunch\n\nMarkets: S&P 500 ▲0.71% · Nasdaq ▲0.63% · Dow Jones ▲0.86% · IHSG (Jakarta) ▲0.05%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#BigTech #Nvidia #Robotics #Robot #Markets",
+      "telegram_edition": "<b>MORROW BRIEF</b> · Sat 26 Dec\n20 stories · 13 outlets\nTap the outlet's name to read a story.\n\n<b><u>ROBOTICS</u></b>\n\n<b>1</b>  Video Friday: Happy Robot Holidays 2026! · <a href=\"https://spectrum.ieee.org/video-friday-christmas-robot-2026\">IEEE Spectrum</a>\n<i>Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics.</i>\n\n<b><u>MARKETS</u></b>\n\n<b>2</b>  Cerita Sedih Rupiah 2026: Ramai Orang RI Kini Nabung Dolar di Bank · <a href=\"https://www.cnbcindonesia.com/market/20261225225047-17-797260/cerita-sedih-rupiah-2026-ramai-orang-ri-kini-nabung-dolar-di-bank\">CNBC Indonesia</a>\n<i>Mata uang valuta asing (valas) menjadi primadona sepanjang 2026.</i>\n\n<b>3</b>  AS Mendadak Dilanda Covid-19 dan RSV Selama Libur Nataru, Ada Apa? · <a href=\"https://www.cnbcindonesia.com/news/20261226061546-4-797271/as-mendadak-dilanda-covid-19-rsv-selama-libur-nataru-ada-apa\">CNBC Indonesia</a>\n\n<b>4</b>  ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? · <a href=\"https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b>5</b>  My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up? · <a href=\"https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b>6</b>  Bali airport serves 474,000 passengers in first week of holiday · <a href=\"https://en.antaranews.com/news/451484/bali-airport-serves-474000-passengers-in-first-week-of-holiday\">Antara News</a>\n\n<b>7</b>  Religious Ministry to disburse Rp34.8 billion for Quran teachers · <a href=\"https://en.antaranews.com/news/451481/religious-ministry-to-disburse-rp348-billion-for-quran-teachers\">Antara News</a>\n\n<b><u>BIG US TECH</u></b>\n\n<b>8</b>  Jensen Huang and the dark side of the founder myth · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth\">The Verge</a> +1\n\n<b>9</b>  Folding Phones Finally Broke Through in 2026 · <a href=\"https://www.wired.com/story/expired-tired-wired-foldable-phones/\">Wired</a>\n<i>Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.</i>\n\n<b>10</b>  AI is accelerating cyberattacks. The playbook looks familiar · <a href=\"https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html\">CNBC</a>\n<i>Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.</i>\n\n<b>11</b>  4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro · <a href=\"https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/\">Wired</a>\n<i>Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.</i>\n\n<b>12</b>  My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to · <a href=\"https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/\">Ars Technica</a>\n<i>This holiday season, give the gift of repairability.</i>\n\n<b><u>AI &amp; CHIPS</u></b>\n\n<b>13</b>  2026 was the year AI pace-quitting became a thing · <a href=\"https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/\">TechCrunch</a>\n<i>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</i>\n\n<b><u>SPACE &amp; AIRCRAFT</u></b>\n\n<b>14</b>  On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan · <a href=\"https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026\">Space.com</a>\n<i>On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan , Saturn's largest moon.</i>\n\n<b>15</b>  High-flying holiday portrait | Space photo of the day for Dec. 25, 2026 · <a href=\"https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026\">Space.com</a>\n<i>NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a Christmas portrait aboard the International Space Station.</i>\n\n<b>16</b>  NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration · <a href=\"https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/\">NASASpaceflight</a>\n\n<b>17</b>  APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel · <a href=\"https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/\">NASA</a>\n<i>APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!</i>\n\n<b><u>TECHNOLOGY</u></b>\n\n<b>18</b>  A look back at the European unicorns of 2026 · <a href=\"https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/\">TechCrunch</a>\n\n<b>19</b>  Your next set of power tools may include Bluetooth — here's why · <a href=\"https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/\">Engadget</a>\n\n<b>20</b>  5 ways Apple's accessibility features have updated with iOS 27 · <a href=\"https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/\">Engadget</a>\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,430.93 ▲0.71%\nNasdaq         25,187.15 ▲0.63%\nDow Jones      50,539.15 ▲0.86%\nIHSG (Jakarta)  5,189.20 ▲0.05%\nGold (XAU)      3,646.70 ▲0.78%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  345.67 ▲0.9%\nAMD   481.10 ▼1.3%\nAMZN  274.21 ▲0.4%\nBRK-B 587.84 ▲0.4%\nGOOGL 292.91 ▲1.2%\nIBM   284.53 ▲1.6%\nINTC   57.07 ▼1.6%\nKO     94.07 ▲0.5%\nMAR   403.45 ▲1.1%\nMETA  736.89 ▲0.9%\nMSFT  466.63 ▲1.4%\nMU    760.19 ▼1.4%\nNVDA  141.83 ▲0.7%\nSTX   601.03 ▼0.8%\nTSLA  393.52 ▼0.1%\nTSM   348.11 ▼0.5%\n\nIDR\nANTM 2,530 =0.0%\nBBCA 5,950 ▼0.4%\nBBRI 2,990 ▲0.7%\nBMRI 3,950 ▼0.3%\nPGEO   795 ▲1.3%\nTLKM 2,180 ▲0.9%</pre>\nNot financial advice.\n\nEvery summary, the charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "sent": [
+        {
+          "id": "fe8c5547b8",
+          "title": "Video Friday: Happy Robot Holidays 2026!",
+          "section": "Robotics",
+          "links": [
+            "spectrum.ieee.org/video-friday-christmas-robot-2026"
+          ]
+        },
+        {
+          "id": "dccd99b1d2",
+          "title": "Cerita Sedih Rupiah 2026: Ramai Orang RI Kini Nabung Dolar di Bank",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/market/20261225225047-17-797260/cerita-sedih-rupiah-2026-ramai-orang-ri-kini-nabung-dolar-di-bank"
+          ]
+        },
+        {
+          "id": "c1091c5560",
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "section": "Big US Tech",
+          "links": [
+            "theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+          ]
+        },
+        {
+          "id": "8de58f2cfe",
+          "title": "Folding Phones Finally Broke Through in 2026",
+          "section": "Big US Tech",
+          "links": [
+            "wired.com/story/expired-tired-wired-foldable-phones"
+          ]
+        },
+        {
+          "id": "d5444169b6",
+          "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+          "section": "Big US Tech",
+          "links": [
+            "cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+          ]
+        },
+        {
+          "id": "68fc7f027f",
+          "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+          "section": "Big US Tech",
+          "links": [
+            "wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro"
+          ]
+        },
+        {
+          "id": "f0b9365ea6",
+          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+          "section": "Big US Tech",
+          "links": [
+            "arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to"
+          ]
+        },
+        {
+          "id": "a812088295",
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
+          ]
+        },
+        {
+          "id": "27a1ae9a42",
+          "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
+          "section": "Space & Aircraft",
+          "links": [
+            "space.com/space-exploration/on-this-day-in-space-december-25-2026"
+          ]
+        },
+        {
+          "id": "e05dec10df",
+          "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
+          "section": "Space & Aircraft",
+          "links": [
+            "space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
+          ]
+        },
+        {
+          "id": "20aefc8f5a",
+          "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+          "section": "Space & Aircraft",
+          "links": [
+            "nasaspaceflight.com/2026/12/moon-base-update-1226"
+          ]
+        },
+        {
+          "id": "c10c022357",
+          "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+          "section": "Space & Aircraft",
+          "links": [
+            "science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel"
+          ]
+        },
+        {
+          "id": "975a45bdb2",
+          "title": "A look back at the European unicorns of 2026",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026"
+          ]
+        },
+        {
+          "id": "e8e945db2e",
+          "title": "Your next set of power tools may include Bluetooth — here's why",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2356418/why-set-power-tools-may-include-bluetooth"
+          ]
+        },
+        {
+          "id": "57741d804c",
+          "title": "5 ways Apple's accessibility features have updated with iOS 27",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2356414/apple-accessibility-features-updated-with-ios-27"
+          ]
+        },
+        {
+          "id": "5d36e79fae",
+          "title": "AS Mendadak Dilanda Covid-19 dan RSV Selama Libur Nataru, Ada Apa?",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/news/20261226061546-4-797271/as-mendadak-dilanda-covid-19-rsv-selama-libur-nataru-ada-apa"
+          ]
+        },
+        {
+          "id": "b5613691af",
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053"
+          ]
+        },
+        {
+          "id": "eec545d8b8",
+          "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a"
+          ]
+        },
+        {
+          "id": "bbb9c646ee",
+          "title": "Bali airport serves 474,000 passengers in first week of holiday",
+          "section": "Markets",
+          "links": [
+            "en.antaranews.com/news/451484/bali-airport-serves-474000-passengers-in-first-week-of-holiday"
+          ]
+        },
+        {
+          "id": "124fcf0a4e",
+          "title": "Religious Ministry to disburse Rp34.8 billion for Quran teachers",
+          "section": "Markets",
+          "links": [
+            "en.antaranews.com/news/451481/religious-ministry-to-disburse-rp348-billion-for-quran-teachers"
+          ]
+        }
+      ],
+      "telegram_cover": "cards/2026-12-26/digest-photos.jpg",
+      "created_at": "2026-12-26T01:00:04+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:98",
+          "at": "2026-12-26T01:00:12+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b2f11a13b7750b7eac6fccd",
+          "at": "2026-12-26T01:00:12+00:00"
+        }
+      }
+    },
+    "digest-2026-12-27": {
+      "id": "digest-2026-12-27",
+      "kind": "digest",
+      "date": "2026-12-27",
+      "story_ids": [
+        "6e43a88752",
+        "3f52678ee1",
+        "91ca60ab47",
+        "cca13ec831",
+        "0932c97655"
+      ],
+      "cards": [
+        "cards/2026-12-27/digest.png",
+        "cards/2026-12-27/6e43a88752.png",
+        "cards/2026-12-27/3f52678ee1.png",
+        "cards/2026-12-27/91ca60ab47.png",
+        "cards/2026-12-27/cca13ec831.png",
+        "cards/2026-12-27/0932c97655.png"
+      ],
+      "alts": [
+        "Morrow Brief for Sunday 27 December 2026: SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays; ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?; Horor! AI Google Eror, Gemini Bicara Bahasa Misterius, Suara Aneh; You’ll Need to Update Your Phone More Often Now; Do You Need the Apple…",
+        "Morrow Brief card. SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays. Reported by 2 outlets: Spaceflight Now, Engadget.",
+        "Morrow Brief card. ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?. Reported by 2 outlets, first: MarketWatch.",
+        "Morrow Brief card. Horor! AI Google Eror, Gemini Bicara Bahasa Misterius, Suara Aneh. Reported by CNBC Indonesia.",
+        "Morrow Brief card. You’ll Need to Update Your Phone More Often Now. Reported by Wired.",
+        "Morrow Brief card. Do You Need the Apple Pencil for Your iPhone Duo?. Reported by Wired."
+      ],
+      "telegram": "<b>Morrow Brief</b> · Sun 27 Dec\n\n<b>1.</b> <a href=\"https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/\">SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays</a>\nAfter an abort caused by an errant aircraft and a pause for the holidays, SpaceX launched a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation.\nSpace &amp; Aircraft · 2 outlets: <a href=\"https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/\">Spaceflight Now</a> · <a href=\"https://www.engadget.com/2352646/why-spacex-starship-no-landing-legs/\">Engadget</a>\n\n<b>2.</b> <a href=\"https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories\">‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?</a>\nMarkets · 2 outlets, first: MarketWatch\n\n<b>3.</b> <a href=\"https://www.cnbcindonesia.com/tech/20261226224606-37-797449/horor-ai-google-eror-gemini-bicara-bahasa-misterius-suara-aneh\">Horor! AI Google Eror, Gemini Bicara Bahasa Misterius, Suara Aneh</a>\nMarkets · via CNBC Indonesia\n\n<b>4.</b> <a href=\"https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/\">You’ll Need to Update Your Phone More Often Now</a>\nBig US Tech · via Wired\n\n<b>5.</b> <a href=\"https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/\">Do You Need the Apple Pencil for Your iPhone Duo?</a>\nBig US Tech · via Wired\n\nMarkets: S&amp;P 500 ▲0.71% · Nasdaq ▲0.63% · Dow Jones ▲0.86% · IHSG (Jakarta) ▲0.05%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Morrow Brief · Sun 27 Dec\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe whole edition, with index levels and stock prices, is one Telegram message every day at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays\n\n2 outlets: Spaceflight Now, Engadget\nhttps://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+        "2/5 ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?\n\n“She makes $40,000 a year, and I make close to $150,000.”\n\n2 outlets, first: MarketWatch\nhttps://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+        "3/5 Horor! AI Google Eror, Gemini Bicara Bahasa Misterius, Suara Aneh\n\nPengguna Gemini melaporkan gangguan suara aneh saat menggunakan layanan AI, termasuk Gemini Live dan Android Auto.\n\nvia CNBC Indonesia\nhttps://www.cnbcindonesia.com/tech/20261226224606-37-797449/horor-ai-google-eror-gemini-bicara-bahasa-misterius-suara-aneh",
+        "4/5 You’ll Need to Update Your Phone More Often Now\n\nvia Wired\nhttps://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+        "5/5 Do You Need the Apple Pencil for Your iPhone Duo?\n\nApple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.\n\nvia Wired\nhttps://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/"
+      ],
+      "threads": "Morrow Brief · Sun 27 Dec\n\n1. SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays (Spaceflight Now +1)\n2. ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right? (MarketWatch +1)\n3. Horor! AI Google Eror, Gemini Bicara Bahasa Misterius, Suara Aneh (CNBC Indonesia)\n\n+2 more from Wired. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Morrow Brief · Sunday 27 December 2026\n\n1. SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays\n   After an abort caused by an errant aircraft and a pause for the holidays, SpaceX launched a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation.\n   Reported by 2 outlets: Spaceflight Now, Engadget\n\n2. ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?\n   “She makes $40,000 a year, and I make close to $150,000.”\n   Reported by 2 outlets, first: MarketWatch\n\n3. Horor! AI Google Eror, Gemini Bicara Bahasa Misterius, Suara Aneh\n   Pengguna Gemini melaporkan gangguan suara aneh saat menggunakan layanan AI, termasuk Gemini Live dan Android Auto.\n   Reported by CNBC Indonesia\n\n4. You’ll Need to Update Your Phone More Often Now\n   Reported by Wired\n\n5. Do You Need the Apple Pencil for Your iPhone Duo?\n   Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.\n   Reported by Wired\n\nMarkets: S&P 500 ▲0.71% · Nasdaq ▲0.63% · Dow Jones ▲0.86% · IHSG (Jakarta) ▲0.05%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#Space #SpaceX #Markets #Google #BigTech",
+      "telegram_edition": "<b>MORROW BRIEF</b> · Sun 27 Dec\n21 stories · 11 outlets\nTap the outlet's name to read a story.\n\n<b><u>SPACE &amp; AIRCRAFT</u></b>\n\n<b>1</b>  SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays · <a href=\"https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/\">Spaceflight Now</a> +1\n<i>After an abort caused by an errant aircraft and a pause for the holidays, SpaceX launched a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation.</i>\n\n<b>2</b>  On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit · <a href=\"https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026\">Space.com</a>\n<i>On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth.</i>\n\n<b>3</b>  Tesla Tap to Go first look shows drivers picking a Supercharger stall · <a href=\"https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/\">Teslarati</a>\n\n<b>4</b>  January full moon 2027: When, where and how to see the Wolf Moon · <a href=\"https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon\">Space.com</a>\n\n<b>5</b>  APOD: 2026 December 26 – Starry Night by Jean-François Millet · <a href=\"https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/\">NASA</a>\n\n<b>6</b>  Tesla FSD turns Grok into a professional chauffeur and adds garage orientation · <a href=\"https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/\">Teslarati</a>\n\n<b><u>MARKETS</u></b>\n\n<b>7</b>  Horor! AI Google Eror, Gemini Bicara Bahasa Misterius, Suara Aneh · <a href=\"https://www.cnbcindonesia.com/tech/20261226224606-37-797449/horor-ai-google-eror-gemini-bicara-bahasa-misterius-suara-aneh\">CNBC Indonesia</a>\n<i>Pengguna Gemini melaporkan gangguan suara aneh saat menggunakan layanan AI, termasuk Gemini Live dan Android Auto.</i>\n\n<b>8</b>  ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right? · <a href=\"https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories\">MarketWatch</a> +1\n<i>“She makes $40,000 a year, and I make close to $150,000.”</i>\n\n<b>9</b>  Di Balik Seleksi CPNS 2026, Jutaan Orang Berebut Masa Depan · <a href=\"https://www.cnbcindonesia.com/news/20261226185442-4-797402/di-balik-seleksi-cpns-2026-jutaan-orang-berebut-masa-depan\">CNBC Indonesia</a>\n<i>Pendaftaran CPNS 2026 diperpanjang hingga 27 Desember dengan lebih dari 3,57 juta pelamar. Formasi terbatas, namun antusiasme tetap tinggi.</i>\n\n<b>10</b>  ‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement · <a href=\"https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b>11</b>  Nusantara prepares 15 smart city features for 2028 · <a href=\"https://en.antaranews.com/news/451553/nusantara-prepares-15-smart-city-features-for-2028\">Antara News</a>\n\n<b>12</b>  Indonesia and statehood questions: From Somaliland to Bougainville · <a href=\"https://en.antaranews.com/news/451550/indonesia-and-statehood-questions-from-somaliland-to-bougainville\">Antara News</a>\n\n<b><u>BIG US TECH</u></b>\n\n<b>13</b>  You’ll Need to Update Your Phone More Often Now · <a href=\"https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/\">Wired</a>\n\n<b>14</b>  Do You Need the Apple Pencil for Your iPhone Duo? · <a href=\"https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/\">Wired</a>\n<i>Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.</i>\n\n<b><u>AI &amp; CHIPS</u></b>\n\n<b>15</b>  Power-Hungry Data Centers Welcome Analog Chips in 2027 · <a href=\"https://spectrum.ieee.org/analog-ai-chips\">IEEE Spectrum</a>\n<i>In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models.</i>\n\n<b>16</b>  North Korean crypto hacks are reportedly powered by AI and social engineering · <a href=\"https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/\">TechCrunch</a>\n<i>vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.</i>\n\n<b>17</b>  Study finds AI chatbots abandon safe medical advice when users push back · <a href=\"https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/\">TechCrunch</a>\n<i>While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.</i>\n\n<b><u>TECHNOLOGY</u></b>\n\n<b>18</b>  Apple will let you customize its products — here's how to do it · <a href=\"https://www.engadget.com/2352898/apple-product-customization-guide/\">Engadget</a>\n\n<b>19</b>  It’s a tough time for influencers · <a href=\"https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/\">TechCrunch</a>\n\n<b>20</b>  The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield · <a href=\"https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/\">TechCrunch</a>\n\n<b>21</b>  These older iPad models are less likely to update in 2027 · <a href=\"https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/\">Engadget</a>\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,430.93 ▲0.71%\nNasdaq         25,187.15 ▲0.63%\nDow Jones      50,539.15 ▲0.86%\nIHSG (Jakarta)  5,189.20 ▲0.05%\nGold (XAU)      3,646.70 ▲0.78%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  345.67 ▲0.9%\nAMD   481.10 ▼1.3%\nAMZN  274.21 ▲0.4%\nBRK-B 587.84 ▲0.4%\nGOOGL 292.91 ▲1.2%\nIBM   284.53 ▲1.6%\nINTC   57.07 ▼1.6%\nKO     94.07 ▲0.5%\nMAR   403.45 ▲1.1%\nMETA  736.89 ▲0.9%\nMSFT  466.63 ▲1.4%\nMU    760.19 ▼1.4%\nNVDA  141.83 ▲0.7%\nSTX   601.03 ▼0.8%\nTSLA  393.52 ▼0.1%\nTSM   348.11 ▼0.5%\n\nIDR\nANTM 2,530 =0.0%\nBBCA 5,950 ▼0.4%\nBBRI 2,990 ▲0.7%\nBMRI 3,950 ▼0.3%\nPGEO   795 ▲1.3%\nTLKM 2,180 ▲0.9%</pre>\nNot financial advice.\n\nEvery summary, the charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "sent": [
+        {
+          "id": "6e43a88752",
+          "title": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
+          "section": "Space & Aircraft",
+          "links": [
+            "spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays"
+          ]
+        },
+        {
+          "id": "91ca60ab47",
+          "title": "Horor! AI Google Eror, Gemini Bicara Bahasa Misterius, Suara Aneh",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/tech/20261226224606-37-797449/horor-ai-google-eror-gemini-bicara-bahasa-misterius-suara-aneh"
+          ]
+        },
+        {
+          "id": "3f52678ee1",
+          "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6"
+          ]
+        },
+        {
+          "id": "2da6e31add",
+          "title": "Di Balik Seleksi CPNS 2026, Jutaan Orang Berebut Masa Depan",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/news/20261226185442-4-797402/di-balik-seleksi-cpns-2026-jutaan-orang-berebut-masa-depan"
+          ]
+        },
+        {
+          "id": "cca13ec831",
+          "title": "You’ll Need to Update Your Phone More Often Now",
+          "section": "Big US Tech",
+          "links": [
+            "wired.com/story/youll-need-to-update-your-phone-more-often-now"
+          ]
+        },
+        {
+          "id": "0932c97655",
+          "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+          "section": "Big US Tech",
+          "links": [
+            "wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo"
+          ]
+        },
+        {
+          "id": "618dd4f1eb",
+          "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+          "section": "AI & Chips",
+          "links": [
+            "spectrum.ieee.org/analog-ai-chips"
+          ]
+        },
+        {
+          "id": "1088c21ad7",
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+          ]
+        },
+        {
+          "id": "a2c63a5590",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back"
+          ]
+        },
+        {
+          "id": "8a48335e90",
+          "title": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
+          "section": "Space & Aircraft",
+          "links": [
+            "space.com/space-exploration/on-this-day-in-space-december-26-2026"
+          ]
+        },
+        {
+          "id": "3e9bfd17e4",
+          "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
+          "section": "Space & Aircraft",
+          "links": [
+            "teslarati.com/tesla-tap-to-go-supercharger-first-look"
+          ]
+        },
+        {
+          "id": "14f3709178",
+          "title": "January full moon 2027: When, where and how to see the Wolf Moon",
+          "section": "Space & Aircraft",
+          "links": [
+            "space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
+          ]
+        },
+        {
+          "id": "acfaf643d0",
+          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+          "section": "Space & Aircraft",
+          "links": [
+            "science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet"
+          ]
+        },
+        {
+          "id": "e848d0c4f6",
+          "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation",
+          "section": "Space & Aircraft",
+          "links": [
+            "teslarati.com/tesla-grok-professional-chauffeur-garage-orientation"
+          ]
+        },
+        {
+          "id": "d8c19c12ec",
+          "title": "Apple will let you customize its products — here's how to do it",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2352898/apple-product-customization-guide"
+          ]
+        },
+        {
+          "id": "dd7a0d3371",
+          "title": "It’s a tough time for influencers",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
+          ]
+        },
+        {
+          "id": "66f30a4bb1",
+          "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
+          ]
+        },
+        {
+          "id": "fc3cad5c26",
+          "title": "These older iPad models are less likely to update in 2027",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2352682/older-ipad-models-less-likely-update-2027"
+          ]
+        },
+        {
+          "id": "d03fdc5c99",
+          "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f"
+          ]
+        },
+        {
+          "id": "403a18c4a6",
+          "title": "Nusantara prepares 15 smart city features for 2028",
+          "section": "Markets",
+          "links": [
+            "en.antaranews.com/news/451553/nusantara-prepares-15-smart-city-features-for-2028"
+          ]
+        },
+        {
+          "id": "523e20d691",
+          "title": "Indonesia and statehood questions: From Somaliland to Bougainville",
+          "section": "Markets",
+          "links": [
+            "en.antaranews.com/news/451550/indonesia-and-statehood-questions-from-somaliland-to-bougainville"
+          ]
+        }
+      ],
+      "telegram_cover": "cards/2026-12-27/digest-photos.jpg",
+      "created_at": "2026-12-27T01:00:03+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:99",
+          "at": "2026-12-27T01:00:10+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b30632037f76de5f0b3f17e",
+          "at": "2026-12-27T01:00:10+00:00"
+        }
+      }
+    },
+    "digest-2026-12-28": {
+      "id": "digest-2026-12-28",
+      "kind": "digest",
+      "date": "2026-12-28",
+      "story_ids": [
+        "8e170930ce",
+        "63356a9aab",
+        "9bc174402b",
+        "10510f02a6",
+        "57947eb5a3"
+      ],
+      "cards": [
+        "cards/2026-12-28/digest.png",
+        "cards/2026-12-28/8e170930ce.png",
+        "cards/2026-12-28/63356a9aab.png",
+        "cards/2026-12-28/9bc174402b.png",
+        "cards/2026-12-28/10510f02a6.png",
+        "cards/2026-12-28/57947eb5a3.png"
+      ],
+      "alts": [
+        "Morrow Brief for Monday 28 December 2026: Google says it’s adding guardrails to prevent Gemini from weakening cryptography; Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair; This annoying MacBook Pro desktop feature has an easy fix; Trump says he will let export-control bill become law without his signature; As it happened: spacewalk frees stuck clamp that slowed…",
+        "Morrow Brief card. Google says it’s adding guardrails to prevent Gemini from weakening cryptography. Reported by 3 outlets: TechCrunch, CNBC Indonesia, Wired.",
+        "Morrow Brief card. Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair. Reported by 2 outlets, first: Spaceflight Now.",
+        "Morrow Brief card. This annoying MacBook Pro desktop feature has an easy fix. Reported by 2 outlets, first: Engadget.",
+        "Morrow Brief card. Trump says he will let export-control bill become law without his signature. Reported by CNBC.",
+        "Morrow Brief card. As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair. Reported by Spaceflight Now."
+      ],
+      "telegram": "<b>Morrow Brief</b> · Mon 28 Dec\n\n<b>1.</b> <a href=\"https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/\">Google says it’s adding guardrails to prevent Gemini from weakening cryptography</a>\nIt can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.\nAI &amp; Chips · 3 outlets: <a href=\"https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/\">TechCrunch</a> · <a href=\"https://www.cnbcindonesia.com/tech/20261226224606-37-797449/horor-ai-google-eror-gemini-bicara-bahasa-misterius-suara-aneh\">CNBC Indonesia</a> · <a href=\"https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/\">Wired</a>\n\n<b>2.</b> <a href=\"https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/\">Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair</a>\nSpace &amp; Aircraft · 2 outlets, first: Spaceflight Now\n\n<b>3.</b> <a href=\"https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop/\">This annoying MacBook Pro desktop feature has an easy fix</a>\nTechnology · 2 outlets, first: Engadget\n\n<b>4.</b> <a href=\"https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html\">Trump says he will let export-control bill become law without his signature</a>\nBig US Tech · via CNBC\n\n<b>5.</b> <a href=\"https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/\">As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair</a>\nSpace &amp; Aircraft · via Spaceflight Now\n\nMarkets: S&amp;P 500 ▲0.71% · Nasdaq ▲0.63% · Dow Jones ▲0.86% · IHSG (Jakarta) ▲0.05%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Morrow Brief · Mon 28 Dec\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe whole edition, with index levels and stock prices, is one Telegram message every day at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 Google says it’s adding guardrails to prevent Gemini from weakening cryptography\n\nIt can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.\n\n3 outlets: TechCrunch, CNBC Indonesia +1\nhttps://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "2/5 Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair\n\n2 outlets, first: Spaceflight Now\nhttps://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+        "3/5 This annoying MacBook Pro desktop feature has an easy fix\n\nBy default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.\n\n2 outlets, first: Engadget\nhttps://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop/",
+        "4/5 Trump says he will let export-control bill become law without his signature\n\nIf Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.\n\nvia CNBC\nhttps://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+        "5/5 As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair\n\nvia Spaceflight Now\nhttps://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/"
+      ],
+      "threads": "Morrow Brief · Mon 28 Dec\n\n1. Google says it’s adding guardrails to prevent Gemini from weakening cryptography (TechCrunch +2)\n2. Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair (Spaceflight Now +1)\n3. This annoying MacBook Pro desktop feature has an easy fix (Engadget +1)\n4. Trump says he will let export-control bill become law without his signature (CNBC)\n\n+1 more from Spaceflight Now. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Morrow Brief · Monday 28 December 2026\n\n1. Google says it’s adding guardrails to prevent Gemini from weakening cryptography\n   It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.\n   Reported by 3 outlets: TechCrunch, CNBC Indonesia, Wired\n\n2. Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair\n   Reported by 2 outlets, first: Spaceflight Now\n\n3. This annoying MacBook Pro desktop feature has an easy fix\n   By default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.\n   Reported by 2 outlets, first: Engadget\n\n4. Trump says he will let export-control bill become law without his signature\n   If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.\n   Reported by CNBC\n\n5. As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair\n   Reported by Spaceflight Now\n\nMarkets: S&P 500 ▲0.71% · Nasdaq ▲0.63% · Dow Jones ▲0.86% · IHSG (Jakarta) ▲0.05%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#AI #Chips #Google #Space #Tech",
+      "telegram_edition": "<b>MORROW BRIEF</b> · Mon 28 Dec\n22 stories · 11 outlets\nTap the outlet's name to read a story.\n\n<b><u>AI &amp; CHIPS</u></b>\n\n<b>1</b>  Google says it’s adding guardrails to prevent Gemini from weakening cryptography · <a href=\"https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/\">TechCrunch</a> +2\n<i>It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.</i>\n\n<b>2</b>  Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’ · <a href=\"https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/\">TechCrunch</a>\n<i>A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"</i>\n\n<b><u>SPACE &amp; AIRCRAFT</u></b>\n\n<b>3</b>  Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair · <a href=\"https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/\">Spaceflight Now</a> +1\n\n<b>4</b>  As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair · <a href=\"https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/\">Spaceflight Now</a>\n\n<b>5</b>  On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica · <a href=\"https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026\">Space.com</a>\n<i>On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. The meteorite, known as Allan Hills 84001 , was found in Allan Hills, which is a group of hills in Antarctica.</i>\n\n<b>6</b>  APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall · <a href=\"https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/\">NASA</a>\n<i>APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!</i>\n\n<b>7</b>  Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch · <a href=\"https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/\">Teslarati</a>\n\n<b>8</b>  Our 6 favorite astrophotos of 2026, captured by you · <a href=\"https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you\">Space.com</a>\n\n<b><u>BIG US TECH</u></b>\n\n<b>9</b>  Trump says he will let export-control bill become law without his signature · <a href=\"https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html\">CNBC</a>\n<i>If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.</i>\n\n<b>10</b>  It’s Official. I’m a Widget Guy Now · <a href=\"https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/\">Wired</a>\n\n<b>11</b>  Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio · <a href=\"https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html\">CNBC</a>\n<i>Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.</i>\n\n<b>12</b>  XGody Gimbal N8 Projector Review: Outclassed by the Competition · <a href=\"https://www.wired.com/review/xgody-gimbal-n8-projector/\">Wired</a>\n<i>This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.</i>\n\n<b><u>TECHNOLOGY</u></b>\n\n<b>13</b>  Your Apple AirPods can warn you when you leave them behind – here's how · <a href=\"https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/\">Engadget</a>\n\n<b>14</b>  Tired of doomscrolling? Try these apps instead · <a href=\"https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/\">TechCrunch</a>\n\n<b>15</b>  This annoying MacBook Pro desktop feature has an easy fix · <a href=\"https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop/\">Engadget</a> +1\n<i>By default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.</i>\n\n<b>16</b>  Elizabeth Holmes has a new legal team · <a href=\"https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/\">TechCrunch</a>\n\n<b><u>MARKETS</u></b>\n\n<b>17</b>  The stock market hasn’t bottomed yet. Here’s why I’m buying anyway. · <a href=\"https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b>18</b>  Kritik Keras Anggaran Pemerintah, Gubernur Bank Sentral Pilih Mundur · <a href=\"https://www.cnbcindonesia.com/news/20261228062609-4-797558/kritik-keras-anggaran-pemerintah-gubernur-bank-sentral-pilih-mundur\">CNBC Indonesia</a>\n\n<b>19</b>  Coretax Bebenah: dari Warisan Masalah hingga Ujian Musim Lapor SPT · <a href=\"https://www.cnbcindonesia.com/news/20261227185145-4-797516/coretax-bebenah-dari-warisan-masalah-hingga-ujian-musim-lapor-spt\">CNBC Indonesia</a>\n\n<b>20</b>  Ready to retire? Answer these 5 questions to make sure your life after work is a happy one. · <a href=\"https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories\">MarketWatch</a>\n\n<b>21</b>  East Kalimantan finalizes modern agriculture expansion for 2027 season · <a href=\"https://en.antaranews.com/news/451664/east-kalimantan-finalizes-modern-agriculture-expansion-for-2027-season\">Antara News</a>\n\n<b>22</b>  Principals can rate free meal kitchens from mid-January 2027: BGN · <a href=\"https://en.antaranews.com/news/451622/principals-can-rate-free-meal-kitchens-from-mid-january-2027-bgn\">Antara News</a>\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,430.93 ▲0.71%\nNasdaq         25,187.15 ▲0.63%\nDow Jones      50,539.15 ▲0.86%\nIHSG (Jakarta)  5,189.20 ▲0.05%\nGold (XAU)      3,639.80 ▼0.19%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  345.67 ▲0.9%\nAMD   481.10 ▼1.3%\nAMZN  274.21 ▲0.4%\nBRK-B 587.84 ▲0.4%\nGOOGL 292.91 ▲1.2%\nIBM   284.53 ▲1.6%\nINTC   57.07 ▼1.6%\nKO     94.07 ▲0.5%\nMAR   403.45 ▲1.1%\nMETA  736.89 ▲0.9%\nMSFT  466.63 ▲1.4%\nMU    760.19 ▼1.4%\nNVDA  141.83 ▲0.7%\nSTX   601.03 ▼0.8%\nTSLA  393.52 ▼0.1%\nTSM   348.11 ▼0.5%\n\nIDR\nANTM 2,530 =0.0%\nBBCA 5,950 ▼0.4%\nBBRI 2,990 ▲0.7%\nBMRI 3,950 ▼0.3%\nPGEO   795 ▲1.3%\nTLKM 2,180 ▲0.9%</pre>\nNot financial advice.\n\nEvery summary, the charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "sent": [
+        {
+          "id": "8e170930ce",
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
+          ]
+        },
+        {
+          "id": "63356a9aab",
+          "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+          "section": "Space & Aircraft",
+          "links": [
+            "spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair"
+          ]
+        },
+        {
+          "id": "10510f02a6",
+          "title": "Trump says he will let export-control bill become law without his signature",
+          "section": "Big US Tech",
+          "links": [
+            "cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+          ]
+        },
+        {
+          "id": "57947eb5a3",
+          "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+          "section": "Space & Aircraft",
+          "links": [
+            "spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair"
+          ]
+        },
+        {
+          "id": "a099ac1c82",
+          "title": "It’s Official. I’m a Widget Guy Now",
+          "section": "Big US Tech",
+          "links": [
+            "wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude"
+          ]
+        },
+        {
+          "id": "35981368a6",
+          "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+          "section": "Big US Tech",
+          "links": [
+            "cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
+          ]
+        },
+        {
+          "id": "44647d7328",
+          "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+          "section": "Big US Tech",
+          "links": [
+            "wired.com/review/xgody-gimbal-n8-projector"
+          ]
+        },
+        {
+          "id": "9c96e181c4",
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
+          ]
+        },
+        {
+          "id": "88ef60b6de",
+          "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+          "section": "Space & Aircraft",
+          "links": [
+            "space.com/space-exploration/on-this-day-in-space-december-27-2026"
+          ]
+        },
+        {
+          "id": "961650fe6a",
+          "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+          "section": "Space & Aircraft",
+          "links": [
+            "science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall"
+          ]
+        },
+        {
+          "id": "0c080f6a06",
+          "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
+          "section": "Space & Aircraft",
+          "links": [
+            "teslarati.com/tesla-cybercab-owner-drives-off-alone"
+          ]
+        },
+        {
+          "id": "cadc1ac0ae",
+          "title": "Our 6 favorite astrophotos of 2026, captured by you",
+          "section": "Space & Aircraft",
+          "links": [
+            "space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you"
+          ]
+        },
+        {
+          "id": "673c8d5ec9",
+          "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind"
+          ]
+        },
+        {
+          "id": "a7b8f479da",
+          "title": "Tired of doomscrolling? Try these apps instead",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling"
+          ]
+        },
+        {
+          "id": "9bc174402b",
+          "title": "This annoying MacBook Pro desktop feature has an easy fix",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop"
+          ]
+        },
+        {
+          "id": "1bb9f4b841",
+          "title": "Elizabeth Holmes has a new legal team",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team"
+          ]
+        },
+        {
+          "id": "8017b1d658",
+          "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39"
+          ]
+        },
+        {
+          "id": "79e00b1f12",
+          "title": "Kritik Keras Anggaran Pemerintah, Gubernur Bank Sentral Pilih Mundur",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/news/20261228062609-4-797558/kritik-keras-anggaran-pemerintah-gubernur-bank-sentral-pilih-mundur"
+          ]
+        },
+        {
+          "id": "0b7e45c8de",
+          "title": "Coretax Bebenah: dari Warisan Masalah hingga Ujian Musim Lapor SPT",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/news/20261227185145-4-797516/coretax-bebenah-dari-warisan-masalah-hingga-ujian-musim-lapor-spt"
+          ]
+        },
+        {
+          "id": "cd576ba723",
+          "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87"
+          ]
+        },
+        {
+          "id": "3f62b6fcaa",
+          "title": "East Kalimantan finalizes modern agriculture expansion for 2027 season",
+          "section": "Markets",
+          "links": [
+            "en.antaranews.com/news/451664/east-kalimantan-finalizes-modern-agriculture-expansion-for-2027-season"
+          ]
+        },
+        {
+          "id": "9306b47c4b",
+          "title": "Principals can rate free meal kitchens from mid-January 2027: BGN",
+          "section": "Markets",
+          "links": [
+            "en.antaranews.com/news/451622/principals-can-rate-free-meal-kitchens-from-mid-january-2027-bgn"
+          ]
+        }
+      ],
+      "telegram_cover": "cards/2026-12-28/digest-photos.jpg",
+      "created_at": "2026-12-28T01:00:03+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:100",
+          "at": "2026-12-28T01:00:08+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b31b4b57b4f623d92b16405",
+          "at": "2026-12-28T01:00:08+00:00"
+        }
+      }
+    },
+    "digest-2026-12-29": {
+      "id": "digest-2026-12-29",
+      "kind": "digest",
+      "date": "2026-12-29",
+      "story_ids": [
+        "f3b43f834e",
+        "254497205c",
+        "bece170f3a",
+        "ffca1c17f5",
+        "73525c6a97"
+      ],
+      "cards": [
+        "cards/2026-12-29/digest.png",
+        "cards/2026-12-29/f3b43f834e.png",
+        "cards/2026-12-29/254497205c.png",
+        "cards/2026-12-29/bece170f3a.png",
+        "cards/2026-12-29/ffca1c17f5.png",
+        "cards/2026-12-29/73525c6a97.png"
+      ],
+      "alts": [
+        "Bits & Tickers for Tuesday 29 December 2026: Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.; Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds; Webb Telescope Brings Hidden Stars to Light; The Apple Watch Series 12 is back to its best price ahead of the new year; SLS Short Stack primed for 39B testing…",
+        "Bits & Tickers card. Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.. Reported by 2 outlets: MarketWatch, CNBC.",
+        "Bits & Tickers card. Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds. Reported by 2 outlets, first: CNBC.",
+        "Bits & Tickers card. Webb Telescope Brings Hidden Stars to Light. Reported by 2 outlets, first: NASA.",
+        "Bits & Tickers card. The Apple Watch Series 12 is back to its best price ahead of the new year. Reported by 2 outlets, first: The Verge.",
+        "Bits & Tickers card. SLS Short Stack primed for 39B testing ahead of Artemis III. Reported by 2 outlets, first: NASASpaceflight."
+      ],
+      "telegram": "<b>Bits &amp; Tickers</b> · Tue 29 Dec\n\n<b>1.</b> <a href=\"https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories\">Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.</a>\nPresident Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.\nMarkets · 2 outlets: <a href=\"https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories\">MarketWatch</a> · <a href=\"https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html\">CNBC</a>\n\n<b>2.</b> <a href=\"https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html\">Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds</a>\nBig US Tech · 2 outlets, first: CNBC\n\n<b>3.</b> <a href=\"https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/\">Webb Telescope Brings Hidden Stars to Light</a>\nSpace &amp; Aircraft · 2 outlets, first: NASA\n\n<b>4.</b> <a href=\"https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale\">The Apple Watch Series 12 is back to its best price ahead of the new year</a>\nBig US Tech · 2 outlets, first: The Verge\n\n<b>5.</b> <a href=\"https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/\">SLS Short Stack primed for 39B testing ahead of Artemis III</a>\nSpace &amp; Aircraft · 2 outlets, first: NASASpaceflight\n\nMarkets: S&amp;P 500 ▼0.16% · Nasdaq ▼0.38% · Dow Jones ▼0.11% · IHSG (Jakarta) ▼0.30%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Bits & Tickers · Tue 29 Dec\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe same five with prices and the day's podcast come as one Telegram message at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.\n\nPresident Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening?\n\n2 outlets: MarketWatch, CNBC\nhttps://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+        "2/5 Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds\n\n2 outlets, first: CNBC\nhttps://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+        "3/5 Webb Telescope Brings Hidden Stars to Light\n\nNGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope.\n\n2 outlets, first: NASA\nhttps://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+        "4/5 The Apple Watch Series 12 is back to its best price ahead of the new year\n\n2 outlets, first: The Verge\nhttps://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+        "5/5 SLS Short Stack primed for 39B testing ahead of Artemis III\n\n2 outlets, first: NASASpaceflight\nhttps://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/"
+      ],
+      "threads": "Bits & Tickers · Tue 29 Dec\n\n1. Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes. (MarketWatch +1)\n2. Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds (CNBC +1)\n3. Webb Telescope Brings Hidden Stars to Light (NASA +1)\n4. The Apple Watch Series 12 is back to its best price ahead of the new year (The Verge +1)\n\n+1 more from NASASpaceflight. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Bits & Tickers · Tuesday 29 December 2026\n\n1. Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.\n   President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.\n   Reported by 2 outlets: MarketWatch, CNBC\n\n2. Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds\n   Reported by 2 outlets, first: CNBC\n\n3. Webb Telescope Brings Hidden Stars to Light\n   NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope.\n   Reported by 2 outlets, first: NASA\n\n4. The Apple Watch Series 12 is back to its best price ahead of the new year\n   Reported by 2 outlets, first: The Verge\n\n5. SLS Short Stack primed for 39B testing ahead of Artemis III\n   Reported by 2 outlets, first: NASASpaceflight\n\nMarkets: S&P 500 ▼0.16% · Nasdaq ▼0.38% · Dow Jones ▼0.11% · IHSG (Jakarta) ▼0.30%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#Markets #Fed #BigTech #Nvidia #Space",
+      "telegram_edition": "<b>BITS &amp; TICKERS</b> · Tue 29 Dec\nThe top 5 of 30 stories from 13 outlets\n\n<b>1</b>  Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes. · <a href=\"https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories\">MarketWatch</a> +1\n<i>President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.</i>\n\n<b>2</b>  Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds · <a href=\"https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html\">CNBC</a> +1\n\n<b>3</b>  Webb Telescope Brings Hidden Stars to Light · <a href=\"https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/\">NASA</a> +1\n<i>NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope.</i>\n\n<b>4</b>  The Apple Watch Series 12 is back to its best price ahead of the new year · <a href=\"https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale\">The Verge</a> +1\n\n<b>5</b>  SLS Short Stack primed for 39B testing ahead of Artemis III · <a href=\"https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/\">NASASpaceflight</a> +1\n\n<b><u>TODAY'S PODCAST</u></b>\n\n<a href=\"https://juw12.github.io/bits-and-tickers/episodes/2026-12-29-ep046.html\">First Tick</a> · 10 min\nSpringer Nature websites offline after cyberattack, plus Big scientific publisher down for five days due to cybersecurity incident\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,418.97 ▼0.16%\nNasdaq         25,090.63 ▼0.38%\nDow Jones      50,481.92 ▼0.11%\nIHSG (Jakarta)  5,173.86 ▼0.30%\nGold (XAU)      3,615.20 ▼0.86%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  343.76 ▼0.6%\nAMD   484.13 ▲0.6%\nAMZN  274.04 ▼0.1%\nBRK-B 589.19 ▲0.2%\nGOOGL 290.16 ▼0.9%\nIBM   281.79 ▼1.0%\nINTC   58.44 ▲2.4%\nKO     94.86 ▲0.8%\nMAR   406.12 ▲0.7%\nMETA  729.11 ▼1.1%\nMSFT  463.73 ▼0.6%\nMU    746.26 ▼1.8%\nNVDA  141.85 =0.0%\nSTX   606.51 ▲0.9%\nTSLA  385.83 ▼2.0%\nTSM   348.03 =0.0%\n\nIDR\nANTM 2,550 ▲0.8%\nBBCA 6,000 ▲0.8%\nBBRI 2,980 ▼0.3%\nBMRI 3,970 ▲0.5%\nPGEO   790 ▼0.6%\nTLKM 2,140 ▼1.8%</pre>\nNot financial advice.\n\nAll 30 stories, charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "on_page": [
+        {
+          "id": "ffe619cd4b",
+          "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+          "section": "Big US Tech",
+          "links": [
+            "cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html"
+          ]
+        },
+        {
+          "id": "b7a640fb26",
+          "title": "The Pixel Tag is almost the best Android tracker around",
+          "section": "Big US Tech",
+          "links": [
+            "theverge.com/tech/1059189/google-pixel-tag-review"
+          ]
+        },
+        {
+          "id": "c1e338e4e3",
+          "title": "Trump's attempts to prop up coal aren't working",
+          "section": "Big US Tech",
+          "links": [
+            "arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working"
+          ]
+        },
+        {
+          "id": "e8592df635",
+          "title": "Scientists turned fish cells into lasers",
+          "section": "Big US Tech",
+          "links": [
+            "arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers"
+          ]
+        },
+        {
+          "id": "e4f45ab82b",
+          "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+          "section": "AI & Chips",
+          "links": [
+            "spectrum.ieee.org/neuromorphic-gadgets"
+          ]
+        },
+        {
+          "id": "c7432ebaf2",
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027"
+          ]
+        },
+        {
+          "id": "89a3a6fec9",
+          "title": "Can a word-guessing game keep AI under control?",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+          ]
+        },
+        {
+          "id": "a996544897",
+          "title": "I’m ready to hand my inbox over to AI",
+          "section": "AI & Chips",
+          "links": [
+            "theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+          ]
+        },
+        {
+          "id": "c1091c5560",
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "section": "AI & Chips",
+          "links": [
+            "theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+          ]
+        },
+        {
+          "id": "cc057b0b83",
+          "title": "10 most popular robotics stories of 2026",
+          "section": "Robotics",
+          "links": [
+            "therobotreport.com/10-most-popular-robotics-stories-of-2026"
+          ]
+        },
+        {
+          "id": "621bb9afaf",
+          "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
+          "section": "Robotics",
+          "links": [
+            "therobotreport.com/robotics-summit-2027-opens-call-for-speakers"
+          ]
+        },
+        {
+          "id": "7a31939b71",
+          "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+          "section": "Space & Aircraft",
+          "links": [
+            "nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration"
+          ]
+        },
+        {
+          "id": "fef7f983a7",
+          "title": "Avio’s Vega C launches all-Italian radar constellation",
+          "section": "Space & Aircraft",
+          "links": [
+            "nasaspaceflight.com/2026/12/vega-c-iride"
+          ]
+        },
+        {
+          "id": "10cf783bb2",
+          "title": "AI agents helped researchers beat human competitors in top cosmology contest",
+          "section": "Space & Aircraft",
+          "links": [
+            "space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest"
+          ]
+        },
+        {
+          "id": "8c4636dc8c",
+          "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2354155/dont-throw-away-your-old-fitbit"
+          ]
+        },
+        {
+          "id": "a5afb46d36",
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch"
+          ]
+        },
+        {
+          "id": "0f71c03a31",
+          "title": "How Hinge is courting an AI-wary Gen Z",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z"
+          ]
+        },
+        {
+          "id": "4bb57a671a",
+          "title": "This car gadget might be illegal to use in your state",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state"
+          ]
+        },
+        {
+          "id": "012c823afd",
+          "title": "Carbon Removal’s New Hero? Big Oil",
+          "section": "Technology",
+          "links": [
+            "wired.com/story/expired-tired-wired-carbon-removal-big-oil"
+          ]
+        },
+        {
+          "id": "889b886f68",
+          "title": "The Most Dangerous People on the Internet in 2026",
+          "section": "Technology",
+          "links": [
+            "wired.com/story/the-most-dangerous-people-on-the-internet-in-2026"
+          ]
+        },
+        {
+          "id": "22fe071d15",
+          "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+          "section": "Markets",
+          "links": [
+            "cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
+          ]
+        },
+        {
+          "id": "6fe844fde0",
+          "title": "Google, Apple - Facebook Kehilangan Takhta, Ini Raja Baru Wall Street!",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/research/20261228143418-128-797758/google-apple--facebook-kehilangan-takhta-ini-raja-baru-wall-street"
+          ]
+        },
+        {
+          "id": "e236188493",
+          "title": "RI Akhirnya Bangun Pusat Keuangan Dunia, Siap Saingi Singapura",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/news/20261229061342-4-797912/ri-akhirnya-bangun-pusat-keuangan-dunia-siap-saingi-singapura"
+          ]
+        },
+        {
+          "id": "477a8ba0e3",
+          "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b"
+          ]
+        },
+        {
+          "id": "645c1c5053",
+          "title": "Japan’s megabanks are betting billions on India’s credit boom",
+          "section": "Markets",
+          "links": [
+            "cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
+          ]
+        }
+      ],
+      "sent": [
+        {
+          "id": "f3b43f834e",
+          "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598"
+          ]
+        },
+        {
+          "id": "254497205c",
+          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+          "section": "Big US Tech",
+          "links": [
+            "cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+          ]
+        },
+        {
+          "id": "bece170f3a",
+          "title": "Webb Telescope Brings Hidden Stars to Light",
+          "section": "Space & Aircraft",
+          "links": [
+            "nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light"
+          ]
+        },
+        {
+          "id": "ffca1c17f5",
+          "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+          "section": "Big US Tech",
+          "links": [
+            "theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
+          ]
+        },
+        {
+          "id": "73525c6a97",
+          "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+          "section": "Space & Aircraft",
+          "links": [
+            "nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii"
+          ]
+        }
+      ],
+      "telegram_cover": "cards/2026-12-29/digest-photos.jpg",
+      "created_at": "2026-12-29T01:00:04+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:103",
+          "at": "2026-12-29T01:00:08+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b33061db998d6803b10bcf8",
+          "at": "2026-12-29T01:00:08+00:00"
+        }
+      }
+    },
+    "digest-2026-12-30": {
+      "id": "digest-2026-12-30",
+      "kind": "digest",
+      "date": "2026-12-30",
+      "story_ids": [
+        "e39d2f6c83",
+        "40f93eed04",
+        "c0a1cad4a4",
+        "4eabcf33e1",
+        "b679574393"
+      ],
+      "cards": [
+        "cards/2026-12-30/digest.png",
+        "cards/2026-12-30/e39d2f6c83.png",
+        "cards/2026-12-30/40f93eed04.png",
+        "cards/2026-12-30/c0a1cad4a4.png",
+        "cards/2026-12-30/4eabcf33e1.png",
+        "cards/2026-12-30/b679574393.png"
+      ],
+      "alts": [
+        "Bits & Tickers for Wednesday 30 December 2026: Google says attacker stole code of Gemini AI models in cyber breach; Anthropic ends Claude data collection test from desktops after privacy backlash; Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force; The Top 5 AI Stories of 2026; What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
+        "Bits & Tickers card. Google says attacker stole code of Gemini AI models in cyber breach. Reported by 3 outlets: CNBC, Engadget, TechCrunch.",
+        "Bits & Tickers card. Anthropic ends Claude data collection test from desktops after privacy backlash. Reported by 3 outlets, first: CNBC.",
+        "Bits & Tickers card. Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force. Reported by 2 outlets, first: Spaceflight Now.",
+        "Bits & Tickers card. The Top 5 AI Stories of 2026. Reported by 2 outlets, first: IEEE Spectrum.",
+        "Bits & Tickers card. What has SpaceX become? How Elon Musk's company changed in a transformative 2026. Reported by 2 outlets, first: Space.com."
+      ],
+      "telegram": "<b>Bits &amp; Tickers</b> · Wed 30 Dec\n\n<b>1.</b> <a href=\"https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html\">Google says attacker stole code of Gemini AI models in cyber breach</a>\nGoogle said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.\nBig US Tech · 3 outlets: <a href=\"https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html\">CNBC</a> · <a href=\"https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/\">Engadget</a> · <a href=\"https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/\">TechCrunch</a>\n\n<b>2.</b> <a href=\"https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html\">Anthropic ends Claude data collection test from desktops after privacy backlash</a>\nBig US Tech · 3 outlets, first: CNBC\n\n<b>3.</b> <a href=\"https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/\">Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force</a>\nSpace &amp; Aircraft · 2 outlets, first: Spaceflight Now\n\n<b>4.</b> <a href=\"https://spectrum.ieee.org/top-ai-news-2026\">The Top 5 AI Stories of 2026</a>\nAI &amp; Chips · 2 outlets, first: IEEE Spectrum\n\n<b>5.</b> <a href=\"https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026\">What has SpaceX become? How Elon Musk's company changed in a transformative 2026</a>\nSpace &amp; Aircraft · 2 outlets, first: Space.com\n\nMarkets: S&amp;P 500 ▼0.34% · Nasdaq ▼0.61% · Dow Jones ▼0.05% · IHSG (Jakarta) ▼1.03%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Bits & Tickers · Wed 30 Dec\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe same five with prices and the day's podcast come as one Telegram message at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 Google says attacker stole code of Gemini AI models in cyber breach\n\n3 outlets: CNBC, Engadget +1\nhttps://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+        "2/5 Anthropic ends Claude data collection test from desktops after privacy backlash\n\nAnthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.\n\n3 outlets, first: CNBC\nhttps://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+        "3/5 Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force\n\nThe USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation.\n\n2 outlets, first: Spaceflight Now\nhttps://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+        "4/5 The Top 5 AI Stories of 2026\n\nThe year’s most popular AI stories in Spectrum centered around two themes: How AI is changing the work of technical professionals, and just how scared of AI we should be.\n\n2 outlets, first: IEEE Spectrum\nhttps://spectrum.ieee.org/top-ai-news-2026",
+        "5/5 What has SpaceX become? How Elon Musk's company changed in a transformative 2026\n\n2 outlets, first: Space.com\nhttps://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026"
+      ],
+      "threads": "Bits & Tickers · Wed 30 Dec\n\n1. Google says attacker stole code of Gemini AI models in cyber breach (CNBC +2)\n2. Anthropic ends Claude data collection test from desktops after privacy backlash (CNBC +2)\n3. Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force (Spaceflight Now +1)\n4. The Top 5 AI Stories of 2026 (IEEE Spectrum +1)\n\n+1 more from Space.com. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Bits & Tickers · Wednesday 30 December 2026\n\n1. Google says attacker stole code of Gemini AI models in cyber breach\n   Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.\n   Reported by 3 outlets: CNBC, Engadget, TechCrunch\n\n2. Anthropic ends Claude data collection test from desktops after privacy backlash\n   Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.\n   Reported by 3 outlets, first: CNBC\n\n3. Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force\n   The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation.\n   Reported by 2 outlets, first: Spaceflight Now\n\n4. The Top 5 AI Stories of 2026\n   The year’s most popular AI stories in Spectrum centered around two themes: How AI is changing the work of technical professionals, and just how scared of AI we should be.\n   Reported by 2 outlets, first: IEEE Spectrum\n\n5. What has SpaceX become? How Elon Musk's company changed in a transformative 2026\n   Reported by 2 outlets, first: Space.com\n\nMarkets: S&P 500 ▼0.34% · Nasdaq ▼0.61% · Dow Jones ▼0.05% · IHSG (Jakarta) ▼1.03%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#BigTech #Google #Anthropic #Space #SpaceX",
+      "telegram_edition": "<b>BITS &amp; TICKERS</b> · Wed 30 Dec\nThe top 5 of 32 stories from 15 outlets\n\n<b>1</b>  Google says attacker stole code of Gemini AI models in cyber breach · <a href=\"https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html\">CNBC</a> +2\n<i>Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.</i>\n\n<b>2</b>  Anthropic ends Claude data collection test from desktops after privacy backlash · <a href=\"https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html\">CNBC</a> +2\n<i>Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.</i>\n\n<b>3</b>  Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force · <a href=\"https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/\">Spaceflight Now</a> +1\n<i>The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation.</i>\n\n<b>4</b>  The Top 5 AI Stories of 2026 · <a href=\"https://spectrum.ieee.org/top-ai-news-2026\">IEEE Spectrum</a> +1\n<i>The year’s most popular AI stories in Spectrum centered around two themes: How AI is changing the work of technical professionals, and just how scared of AI we should be.</i>\n\n<b>5</b>  What has SpaceX become? How Elon Musk's company changed in a transformative 2026 · <a href=\"https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026\">Space.com</a> +1\n\n<b><u>TODAY'S PODCAST</u></b>\n\n<a href=\"https://juw12.github.io/bits-and-tickers/episodes/2026-12-30-ep048.html\">First Tick</a> · 12 min\nGoogle hit by breach over Gemini code, plus House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,393.40 ▼0.34%\nNasdaq         24,936.33 ▼0.61%\nDow Jones      50,455.94 ▼0.05%\nIHSG (Jakarta)  5,120.60 ▼1.03%\nGold (XAU)      3,554.20 ▼1.36%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  343.40 ▼0.1%\nAMD   476.95 ▼1.5%\nAMZN  273.99 =0.0%\nBRK-B 590.88 ▲0.3%\nGOOGL 285.55 ▼1.6%\nIBM   284.51 ▲1.0%\nINTC   57.50 ▼1.6%\nKO     94.70 ▼0.2%\nMAR   408.67 ▲0.6%\nMETA  722.07 ▼1.0%\nMSFT  461.84 ▼0.4%\nMU    712.35 ▼4.5%\nNVDA  140.11 ▼1.2%\nSTX   602.76 ▼0.6%\nTSLA  384.24 ▼0.4%\nTSM   342.59 ▼1.6%\n\nIDR\nANTM 2,470 ▼3.1%\nBBCA 5,975 ▼0.4%\nBBRI 3,040 ▲2.0%\nBMRI 4,000 ▲0.8%\nPGEO   790 =0.0%\nTLKM 2,180 ▲1.9%</pre>\nNot financial advice.\n\nAll 32 stories, charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "on_page": [
+        {
+          "id": "2b6b31a403",
+          "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+          "section": "Space & Aircraft",
+          "links": [
+            "nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space"
+          ]
+        },
+        {
+          "id": "f8c877cc7f",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "section": "Big US Tech",
+          "links": [
+            "theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+          ]
+        },
+        {
+          "id": "1fd12c35b2",
+          "title": "Politics overrules personal experience: partisanship and antidepressants",
+          "section": "Big US Tech",
+          "links": [
+            "arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants"
+          ]
+        },
+        {
+          "id": "23cc178214",
+          "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+          "section": "Big US Tech",
+          "links": [
+            "arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel"
+          ]
+        },
+        {
+          "id": "5138f338ef",
+          "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+          "section": "Big US Tech",
+          "links": [
+            "theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+          ]
+        },
+        {
+          "id": "9970e3dd84",
+          "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+          "section": "AI & Chips",
+          "links": [
+            "spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations"
+          ]
+        },
+        {
+          "id": "fe00794231",
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
+          ]
+        },
+        {
+          "id": "7bb4006753",
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments"
+          ]
+        },
+        {
+          "id": "91e4d69ff7",
+          "title": "PlayStation has been training AI on your personal data for months",
+          "section": "AI & Chips",
+          "links": [
+            "theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+          ]
+        },
+        {
+          "id": "a996544897",
+          "title": "I’m ready to hand my inbox over to AI",
+          "section": "AI & Chips",
+          "links": [
+            "theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+          ]
+        },
+        {
+          "id": "205d43b9d9",
+          "title": "10 robotics funding deals worth more than $1B in 2026",
+          "section": "Robotics",
+          "links": [
+            "therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026"
+          ]
+        },
+        {
+          "id": "621bb9afaf",
+          "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
+          "section": "Robotics",
+          "links": [
+            "therobotreport.com/robotics-summit-2027-opens-call-for-speakers"
+          ]
+        },
+        {
+          "id": "674c21a8ac",
+          "title": "As it happened: Third spacewalk to complete repairs to space station cooling system",
+          "section": "Space & Aircraft",
+          "links": [
+            "spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system"
+          ]
+        },
+        {
+          "id": "5565a5b135",
+          "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
+          "section": "Space & Aircraft",
+          "links": [
+            "space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026"
+          ]
+        },
+        {
+          "id": "aa3b9f51ab",
+          "title": "Tesla is already improving its Tap to Park feature among other complaints",
+          "section": "Space & Aircraft",
+          "links": [
+            "teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints"
+          ]
+        },
+        {
+          "id": "17b786ee18",
+          "title": "What Apple's iCloud link checks could mean for your security",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2352889/what-apple-icloud-link-checks-mean"
+          ]
+        },
+        {
+          "id": "9f757dfb8f",
+          "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more"
+          ]
+        },
+        {
+          "id": "7499833cc4",
+          "title": "Why nuclear startups are supersizing their small modular reactors",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors"
+          ]
+        },
+        {
+          "id": "f1bd4557e8",
+          "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2355966/how-long-should-samsung-galaxy-phone-last"
+          ]
+        },
+        {
+          "id": "012c823afd",
+          "title": "Carbon Removal’s New Hero? Big Oil",
+          "section": "Technology",
+          "links": [
+            "wired.com/story/expired-tired-wired-carbon-removal-big-oil"
+          ]
+        },
+        {
+          "id": "889b886f68",
+          "title": "The Most Dangerous People on the Internet in 2026",
+          "section": "Technology",
+          "links": [
+            "wired.com/story/the-most-dangerous-people-on-the-internet-in-2026"
+          ]
+        },
+        {
+          "id": "fcff086e92",
+          "title": "Tutup Tahun Makin Mencekam! IHSG dan Rupiah Bakal Cuan atau Jadi Korban?",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/research/20261230053147-128-798245/tutup-tahun-makin-mencekam-ihsg-rupiah-bakal-cuan-atau-jadi-korban"
+          ]
+        },
+        {
+          "id": "bf2cd7d082",
+          "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623"
+          ]
+        },
+        {
+          "id": "349674d785",
+          "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d"
+          ]
+        },
+        {
+          "id": "2d106459ea",
+          "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+          "section": "Markets",
+          "links": [
+            "cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html"
+          ]
+        },
+        {
+          "id": "bbef4fc569",
+          "title": "Berlian Buatan China Diskon Besar, Harga Batu Permata Jeblok",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/tech/20261230063435-37-798246/berlian-buatan-china-diskon-besar-harga-batu-permata-jeblok"
+          ]
+        },
+        {
+          "id": "735244fa5f",
+          "title": "Police uncover hundreds of illegal mining, fuel subsidy abuse cases",
+          "section": "Markets",
+          "links": [
+            "en.antaranews.com/news/451949/police-uncover-hundreds-of-illegal-mining-fuel-subsidy-abuse-cases"
+          ]
+        }
+      ],
+      "sent": [
+        {
+          "id": "e39d2f6c83",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "section": "Big US Tech",
+          "links": [
+            "cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+          ]
+        },
+        {
+          "id": "40f93eed04",
+          "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+          "section": "Big US Tech",
+          "links": [
+            "cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+          ]
+        },
+        {
+          "id": "c0a1cad4a4",
+          "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+          "section": "Space & Aircraft",
+          "links": [
+            "spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force"
+          ]
+        },
+        {
+          "id": "4eabcf33e1",
+          "title": "The Top 5 AI Stories of 2026",
+          "section": "AI & Chips",
+          "links": [
+            "spectrum.ieee.org/top-ai-news-2026"
+          ]
+        },
+        {
+          "id": "b679574393",
+          "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
+          "section": "Space & Aircraft",
+          "links": [
+            "space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026"
+          ]
+        }
+      ],
+      "telegram_cover": "cards/2026-12-30/digest-photos.jpg",
+      "created_at": "2026-12-30T01:00:04+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:104",
+          "at": "2026-12-30T01:00:08+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b3457a483506ddadd037e45",
+          "at": "2026-12-30T01:00:08+00:00"
+        }
+      }
+    },
+    "digest-2026-12-31": {
+      "id": "digest-2026-12-31",
+      "kind": "digest",
+      "date": "2026-12-31",
+      "story_ids": [
+        "0b12f0f16b",
+        "31e5409405",
+        "ab8c53c2ac",
+        "35bd4104f8",
+        "cbb9f8e25f"
+      ],
+      "cards": [
+        "cards/2026-12-31/digest.png",
+        "cards/2026-12-31/0b12f0f16b.png",
+        "cards/2026-12-31/31e5409405.png",
+        "cards/2026-12-31/ab8c53c2ac.png",
+        "cards/2026-12-31/35bd4104f8.png",
+        "cards/2026-12-31/cbb9f8e25f.png"
+      ],
+      "alts": [
+        "Bits & Tickers for Thursday 31 December 2026: Top Tech 2027; Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show; Snap agrees to pay up to $500 million in settlement with state AGs over child social media use; Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.; Google’s Gemini AI code breach is being investigated by the FBI",
+        "Bits & Tickers card. Top Tech 2027. Reported by 3 outlets, first: IEEE Spectrum.",
+        "Bits & Tickers card. Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show. Reported by 2 outlets, first: CNBC.",
+        "Bits & Tickers card. Snap agrees to pay up to $500 million in settlement with state AGs over child social media use. Reported by 2 outlets, first: CNBC.",
+        "Bits & Tickers card. Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.. Reported by 2 outlets, first: Ars Technica.",
+        "Bits & Tickers card. Google’s Gemini AI code breach is being investigated by the FBI. Reported by 2 outlets, first: The Verge."
+      ],
+      "telegram": "<b>Bits &amp; Tickers</b> · Thu 31 Dec\n\n<b>1.</b> <a href=\"https://spectrum.ieee.org/special-reports/top-tech-2027/\">Top Tech 2027</a>\n2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect.\nAI &amp; Chips · 3 outlets, first: IEEE Spectrum\n\n<b>2.</b> <a href=\"https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html\">Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show</a>\nMarkets · 2 outlets, first: CNBC\n\n<b>3.</b> <a href=\"https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html\">Snap agrees to pay up to $500 million in settlement with state AGs over child social media use</a>\nBig US Tech · 2 outlets, first: CNBC\n\n<b>4.</b> <a href=\"https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/\">Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.</a>\nBig US Tech · 2 outlets, first: Ars Technica\n\n<b>5.</b> <a href=\"https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi\">Google’s Gemini AI code breach is being investigated by the FBI</a>\nAI &amp; Chips · 2 outlets, first: The Verge\n\nMarkets: S&amp;P 500 ▼0.84% · Nasdaq ▼0.83% · Dow Jones ▼0.98% · IHSG (Jakarta) ▲0.60%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Bits & Tickers · Thu 31 Dec\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe same five with prices and the day's podcast come as one Telegram message at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 Top Tech 2027\n\n2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect.\n\n3 outlets, first: IEEE Spectrum\nhttps://spectrum.ieee.org/special-reports/top-tech-2027/",
+        "2/5 Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show\n\nThe Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.\n\n2 outlets, first: CNBC\nhttps://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+        "3/5 Snap agrees to pay up to $500 million in settlement with state AGs over child social media use\n\nFour months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.\n\n2 outlets, first: CNBC\nhttps://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+        "4/5 Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.\n\nOne court after another rejects claim that sports event contracts aren't gambling.\n\n2 outlets, first: Ars Technica\nhttps://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+        "5/5 Google’s Gemini AI code breach is being investigated by the FBI\n\nThe FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.\n\n2 outlets, first: The Verge\nhttps://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      ],
+      "threads": "Bits & Tickers · Thu 31 Dec\n\n1. Top Tech 2027 (IEEE Spectrum +2)\n2. Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show (CNBC +1)\n3. Snap agrees to pay up to $500 million in settlement with state AGs over child social media use (CNBC +1)\n4. Prediction markets in 2026: We don't offer gambling. Judges: Yes you do. (Ars Technica +1)\n\n+1 more from The Verge. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Bits & Tickers · Thursday 31 December 2026\n\n1. Top Tech 2027\n   2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect.\n   Reported by 3 outlets, first: IEEE Spectrum\n\n2. Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show\n   The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.\n   Reported by 2 outlets, first: CNBC\n\n3. Snap agrees to pay up to $500 million in settlement with state AGs over child social media use\n   Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.\n   Reported by 2 outlets, first: CNBC\n\n4. Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.\n   One court after another rejects claim that sports event contracts aren't gambling.\n   Reported by 2 outlets, first: Ars Technica\n\n5. Google’s Gemini AI code breach is being investigated by the FBI\n   The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.\n   Reported by 2 outlets, first: The Verge\n\nMarkets: S&P 500 ▼0.84% · Nasdaq ▼0.83% · Dow Jones ▼0.98% · IHSG (Jakarta) ▲0.60%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#AI #Chips #Markets #Fed #BigTech",
+      "telegram_edition": "<b>BITS &amp; TICKERS</b> · Thu 31 Dec\nThe top 5 of 30 stories from 14 outlets\n\n<b>1</b>  Top Tech 2027 · <a href=\"https://spectrum.ieee.org/special-reports/top-tech-2027/\">IEEE Spectrum</a> +2\n<i>2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect.</i>\n\n<b>2</b>  Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show · <a href=\"https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html\">CNBC</a> +1\n<i>The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.</i>\n\n<b>3</b>  Snap agrees to pay up to $500 million in settlement with state AGs over child social media use · <a href=\"https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html\">CNBC</a> +1\n<i>Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.</i>\n\n<b>4</b>  Prediction markets in 2026: We don't offer gambling. Judges: Yes you do. · <a href=\"https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/\">Ars Technica</a> +1\n<i>One court after another rejects claim that sports event contracts aren't gambling.</i>\n\n<b>5</b>  Google’s Gemini AI code breach is being investigated by the FBI · <a href=\"https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi\">The Verge</a> +1\n<i>The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.</i>\n\n<b><u>TODAY'S PODCAST</u></b>\n\n<a href=\"https://juw12.github.io/bits-and-tickers/episodes/2026-12-31-ep050.html\">First Tick</a> · 12 min\nOracle lines up billions for OpenAI chips, plus Snap's massive child safety settlement payout\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,331.44 ▼0.84%\nNasdaq         24,729.82 ▼0.83%\nDow Jones      49,962.51 ▼0.98%\nIHSG (Jakarta)  5,151.49 ▲0.60%\nGold (XAU)      3,534.50 =0.00%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  339.98 ▼1.0%\nAMD   473.05 ▼0.8%\nAMZN  271.84 ▼0.8%\nBRK-B 591.36 ▲0.1%\nGOOGL 282.05 ▼1.2%\nIBM   285.59 ▲0.4%\nINTC   56.57 ▼1.6%\nKO     94.11 ▼0.6%\nMAR   408.38 ▼0.1%\nMETA  705.19 ▼2.3%\nMSFT  462.17 ▲0.1%\nMU    698.22 ▼2.0%\nNVDA  136.67 ▼2.5%\nSTX   606.58 ▲0.6%\nTSLA  387.54 ▲0.9%\nTSM   341.38 ▼0.4%\n\nIDR\nANTM 2,500 ▲1.2%\nBBCA 6,050 ▲1.3%\nBBRI 3,060 ▲0.7%\nBMRI 4,040 ▲1.0%\nPGEO   790 =0.0%\nTLKM 2,170 ▼0.5%</pre>\nNot financial advice.\n\nAll 30 stories, charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "on_page": [
+        {
+          "id": "579d154e21",
+          "title": "Google says the Gemini hack was material. It hasn’t said why",
+          "section": "Big US Tech",
+          "links": [
+            "cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+          ]
+        },
+        {
+          "id": "94bb679db6",
+          "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+          "section": "Big US Tech",
+          "links": [
+            "arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse"
+          ]
+        },
+        {
+          "id": "96841d53f4",
+          "title": "The EPA won’t pull the plug on its online archive just yet",
+          "section": "Big US Tech",
+          "links": [
+            "theverge.com/policy/1063798/epa-web-archive-delay"
+          ]
+        },
+        {
+          "id": "483973538e",
+          "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+          "section": "Big US Tech",
+          "links": [
+            "wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use"
+          ]
+        },
+        {
+          "id": "d790ec403d",
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs"
+          ]
+        },
+        {
+          "id": "6577ca1e06",
+          "title": "Claude’s office suite is a logical step toward workplace slopification",
+          "section": "AI & Chips",
+          "links": [
+            "theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+          ]
+        },
+        {
+          "id": "fe00794231",
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
+          ]
+        },
+        {
+          "id": "9970e3dd84",
+          "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+          "section": "AI & Chips",
+          "links": [
+            "spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations"
+          ]
+        },
+        {
+          "id": "e015b7a4c7",
+          "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+          "section": "Robotics",
+          "links": [
+            "therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai"
+          ]
+        },
+        {
+          "id": "205d43b9d9",
+          "title": "10 robotics funding deals worth more than $1B in 2026",
+          "section": "Robotics",
+          "links": [
+            "therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026"
+          ]
+        },
+        {
+          "id": "d136d3510a",
+          "title": "2026 NASA Engineering & Safety Center Honor Awards",
+          "section": "Space & Aircraft",
+          "links": [
+            "nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards"
+          ]
+        },
+        {
+          "id": "2b6b31a403",
+          "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+          "section": "Space & Aircraft",
+          "links": [
+            "nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space"
+          ]
+        },
+        {
+          "id": "b67dd4417c",
+          "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
+          "section": "Space & Aircraft",
+          "links": [
+            "space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond"
+          ]
+        },
+        {
+          "id": "674c21a8ac",
+          "title": "As it happened: Third spacewalk to complete repairs to space station cooling system",
+          "section": "Space & Aircraft",
+          "links": [
+            "spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system"
+          ]
+        },
+        {
+          "id": "b5201e0bef",
+          "title": "The worst hacks, breaches, and cyberattacks of 2026",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026"
+          ]
+        },
+        {
+          "id": "bc499828f5",
+          "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok"
+          ]
+        },
+        {
+          "id": "e4d62fd226",
+          "title": "Is Kalshi stacked against the little guy?",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy"
+          ]
+        },
+        {
+          "id": "91a58e8945",
+          "title": "The TVs from CES 2027 that have been announced so far",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced"
+          ]
+        },
+        {
+          "id": "40943452b7",
+          "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+          "section": "Technology",
+          "links": [
+            "wired.com/story/expired-tired-wired-ai-agents-privacy"
+          ]
+        },
+        {
+          "id": "012c823afd",
+          "title": "Carbon Removal’s New Hero? Big Oil",
+          "section": "Technology",
+          "links": [
+            "wired.com/story/expired-tired-wired-carbon-removal-big-oil"
+          ]
+        },
+        {
+          "id": "ba768e69fb",
+          "title": "Prediction market traders are split on rate outlook for 2027",
+          "section": "Markets",
+          "links": [
+            "cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+          ]
+        },
+        {
+          "id": "4aec915a3e",
+          "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084"
+          ]
+        },
+        {
+          "id": "66c2f89b8b",
+          "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550"
+          ]
+        },
+        {
+          "id": "f6ba702427",
+          "title": "Jangan Kelewat! Batas Pelunasan Pokok Utang Pajak PSA Hari Ini",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/news/20261231050628-4-798590/jangan-kelewat-batas-pelunasan-pokok-utang-pajak-psa-hari-ini"
+          ]
+        },
+        {
+          "id": "1453c096f6",
+          "title": "Warga Singapura Kian Tercekik, Tagihan Listrik dan Gas Naik Gila-gilaan",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/news/20261231065044-4-798597/warga-singapura-kian-tercekik-tagihan-listrik-gas-naik-gila-gilaan"
+          ]
+        }
+      ],
+      "sent": [
+        {
+          "id": "0b12f0f16b",
+          "title": "Top Tech 2027",
+          "section": "AI & Chips",
+          "links": [
+            "spectrum.ieee.org/special-reports/top-tech-2027"
+          ]
+        },
+        {
+          "id": "31e5409405",
+          "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+          "section": "Markets",
+          "links": [
+            "cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+          ]
+        },
+        {
+          "id": "ab8c53c2ac",
+          "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+          "section": "Big US Tech",
+          "links": [
+            "cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+          ]
+        },
+        {
+          "id": "35bd4104f8",
+          "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+          "section": "Big US Tech",
+          "links": [
+            "arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do"
+          ]
+        },
+        {
+          "id": "cbb9f8e25f",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "section": "AI & Chips",
+          "links": [
+            "theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+          ]
+        }
+      ],
+      "telegram_cover": "cards/2026-12-31/digest-photos.jpg",
+      "created_at": "2026-12-31T01:00:04+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:105",
+          "at": "2026-12-31T01:00:09+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b35a920897ea29066ce2226",
+          "at": "2026-12-31T01:00:09+00:00"
+        }
+      }
+    },
+    "story-48f3c7af93": {
+      "id": "story-48f3c7af93",
+      "kind": "alert",
+      "date": "2026-12-31",
+      "story_ids": [
+        "48f3c7af93"
+      ],
+      "cards": [
+        "cards/2026-12-31/48f3c7af93.png"
+      ],
+      "alts": [
+        "Bits & Tickers card. Trump signs Death Bets Act banning prediction market wagers on wars and death. Reported by 3 outlets, first: Engadget."
+      ],
+      "telegram": "<b>Trump signs Death Bets Act banning prediction market wagers on wars and death</b>\n\nThe The Death Bets Act has been signed into law.\n\nReported by 3 outlets. First: <a href=\"https://www.engadget.com/2360764/trump-signs-death-bets-act/\">Engadget</a>",
+      "x": [
+        "Trump signs Death Bets Act banning prediction market wagers on wars and death\n\nThe The Death Bets Act has been signed into law.\n\n3 outlets, first: Engadget\nhttps://www.engadget.com/2360764/trump-signs-death-bets-act/"
+      ],
+      "threads": "Trump signs Death Bets Act banning prediction market wagers on wars and death\n\nThe The Death Bets Act has been signed into law.\n\n3 outlets, first: Engadget\nhttps://www.engadget.com/2360764/trump-signs-death-bets-act/",
+      "instagram": "Trump signs Death Bets Act banning prediction market wagers on wars and death\n\nThe The Death Bets Act has been signed into law.\n\nReported by 3 outlets, first: Engadget\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#Tech",
+      "sent": [
+        {
+          "id": "48f3c7af93",
+          "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2360764/trump-signs-death-bets-act"
+          ]
+        }
+      ],
+      "telegram_cover": "cards/2026-12-31/48f3c7af93-photo.jpg",
+      "created_at": "2026-12-31T06:48:09+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:106",
+          "at": "2026-12-31T06:48:11+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "X gets the daily digest thread only"
+        }
+      }
+    },
+    "digest-2027-01-01": {
+      "id": "digest-2027-01-01",
+      "kind": "digest",
+      "date": "2027-01-01",
+      "story_ids": [
+        "ffc520e0f4",
+        "02f2f3cc44",
+        "8d75ae707c",
+        "73112bb83f",
+        "a48fd693b2"
+      ],
+      "cards": [
+        "cards/2027-01-01/digest.png",
+        "cards/2027-01-01/ffc520e0f4.png",
+        "cards/2027-01-01/02f2f3cc44.png",
+        "cards/2027-01-01/8d75ae707c.png",
+        "cards/2027-01-01/73112bb83f.png",
+        "cards/2027-01-01/a48fd693b2.png"
+      ],
+      "alts": [
+        "Bits & Tickers for Friday 1 January 2027: Video: Jurus Investasi Saat Tantangan Berat Bayangi IHSG-Rupiah 2027; Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.; Travel through cosmic time with the best astronomy images of 2026; The strongest El Niño in decades is set to push up shipping and food prices in 2027; Experiments, Dragon relocation…",
+        "Bits & Tickers card. Video: Jurus Investasi Saat Tantangan Berat Bayangi IHSG-Rupiah 2027. Reported by CNBC Indonesia.",
+        "Bits & Tickers card. Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.. Reported by 2 outlets, first: MarketWatch.",
+        "Bits & Tickers card. Travel through cosmic time with the best astronomy images of 2026. Reported by 2 outlets, first: Space.com.",
+        "Bits & Tickers card. The strongest El Niño in decades is set to push up shipping and food prices in 2027. Reported by CNBC.",
+        "Bits & Tickers card. Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December. Reported by NASASpaceflight."
+      ],
+      "telegram": "<b>Bits &amp; Tickers</b> · Fri 1 Jan\n\n<b>1.</b> <a href=\"https://www.cnbcindonesia.com/market/20261231163528-19-798901/video-jurus-investasi-saat-tantangan-berat-bayangi-ihsg-rupiah-2027\">Video: Jurus Investasi Saat Tantangan Berat Bayangi IHSG-Rupiah 2027</a>\nTantangan Berat Membayangi IHSG, Rupiah dan APBN di 2027, Apa Strategi Investasi Terbaik?\nMarkets · via CNBC Indonesia\n\n<b>2.</b> <a href=\"https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories\">Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.</a>\nMarkets · 2 outlets, first: MarketWatch\n\n<b>3.</b> <a href=\"https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026\">Travel through cosmic time with the best astronomy images of 2026</a>\nSpace &amp; Aircraft · 2 outlets, first: Space.com\n\n<b>4.</b> <a href=\"https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html\">The strongest El Niño in decades is set to push up shipping and food prices in 2027</a>\nBig US Tech · via CNBC\n\n<b>5.</b> <a href=\"https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/\">Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December</a>\nSpace &amp; Aircraft · via NASASpaceflight\n\nMarkets: S&amp;P 500 ▼0.90% · Nasdaq ▼0.96% · Dow Jones ▼0.88% · IHSG (Jakarta) ▲0.60%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Bits & Tickers · Fri 1 Jan\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe same five with prices and the day's podcast come as one Telegram message at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 Video: Jurus Investasi Saat Tantangan Berat Bayangi IHSG-Rupiah 2027\n\nTantangan Berat Membayangi IHSG, Rupiah dan APBN di 2027, Apa Strategi Investasi Terbaik?\n\nvia CNBC Indonesia\nhttps://www.cnbcindonesia.com/market/20261231163528-19-798901/video-jurus-investasi-saat-tantangan-berat-bayangi-ihsg-rupiah-2027",
+        "2/5 Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.\n\n2 outlets, first: MarketWatch\nhttps://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+        "3/5 Travel through cosmic time with the best astronomy images of 2026\n\n2026 has been a banner year for astronomy.\n\n2 outlets, first: Space.com\nhttps://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
+        "4/5 The strongest El Niño in decades is set to push up shipping and food prices in 2027\n\nvia CNBC\nhttps://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+        "5/5 Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December\n\nvia NASASpaceflight\nhttps://www.nasaspaceflight.com/2026/12/iss-roundup-123126/"
+      ],
+      "threads": "Bits & Tickers · Fri 1 Jan\n\n1. Video: Jurus Investasi Saat Tantangan Berat Bayangi IHSG-Rupiah 2027 (CNBC Indonesia)\n2. Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback. (MarketWatch +1)\n3. Travel through cosmic time with the best astronomy images of 2026 (Space.com +1)\n\n+2 more from CNBC, NASASpaceflight. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Bits & Tickers · Friday 1 January 2027\n\n1. Video: Jurus Investasi Saat Tantangan Berat Bayangi IHSG-Rupiah 2027\n   Tantangan Berat Membayangi IHSG, Rupiah dan APBN di 2027, Apa Strategi Investasi Terbaik?\n   Reported by CNBC Indonesia\n\n2. Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.\n   Reported by 2 outlets, first: MarketWatch\n\n3. Travel through cosmic time with the best astronomy images of 2026\n   2026 has been a banner year for astronomy.\n   Reported by 2 outlets, first: Space.com\n\n4. The strongest El Niño in decades is set to push up shipping and food prices in 2027\n   Reported by CNBC\n\n5. Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December\n   Reported by NASASpaceflight\n\nMarkets: S&P 500 ▼0.90% · Nasdaq ▼0.96% · Dow Jones ▼0.88% · IHSG (Jakarta) ▲0.60%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#Markets #IHSG #Nvidia #Space #Launch",
+      "telegram_edition": "<b>BITS &amp; TICKERS</b> · Fri 1 Jan\nThe top 5 of 29 stories from 14 outlets\n\n<b>1</b>  Video: Jurus Investasi Saat Tantangan Berat Bayangi IHSG-Rupiah 2027 · <a href=\"https://www.cnbcindonesia.com/market/20261231163528-19-798901/video-jurus-investasi-saat-tantangan-berat-bayangi-ihsg-rupiah-2027\">CNBC Indonesia</a>\n<i>Tantangan Berat Membayangi IHSG, Rupiah dan APBN di 2027, Apa Strategi Investasi Terbaik?</i>\n\n<b>2</b>  Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback. · <a href=\"https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories\">MarketWatch</a> +1\n\n<b>3</b>  Travel through cosmic time with the best astronomy images of 2026 · <a href=\"https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026\">Space.com</a> +1\n<i>2026 has been a banner year for astronomy.</i>\n\n<b>4</b>  The strongest El Niño in decades is set to push up shipping and food prices in 2027 · <a href=\"https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html\">CNBC</a>\n\n<b>5</b>  Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December · <a href=\"https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/\">NASASpaceflight</a>\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,265.61 ▼0.90%\nNasdaq         24,493.17 ▼0.96%\nDow Jones      49,520.78 ▼0.88%\nIHSG (Jakarta)  5,151.49 ▲0.60%\nGold (XAU)      3,588.90 =0.00%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  337.33 ▼0.8%\nAMD   466.37 ▼1.4%\nAMZN  270.02 ▼0.7%\nBRK-B 587.01 ▼0.7%\nGOOGL 281.25 ▼0.3%\nIBM   279.22 ▼2.2%\nINTC   55.52 ▼1.9%\nKO     93.24 ▼0.9%\nMAR   399.81 ▼2.1%\nMETA  703.13 ▼0.3%\nMSFT  457.31 ▼1.1%\nMU    680.03 ▼2.6%\nNVDA  134.85 ▼1.3%\nSTX   599.93 ▼1.1%\nTSLA  389.99 ▲0.6%\nTSM   339.09 ▼0.7%\n\nIDR\nANTM 2,500 ▲1.2%\nBBCA 6,050 ▲1.3%\nBBRI 3,060 ▲0.7%\nBMRI 4,040 ▲1.0%\nPGEO   790 =0.0%\nTLKM 2,170 ▼0.5%</pre>\nNot financial advice.\n\nAll 29 stories, charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "on_page": [
+        {
+          "id": "5104bc0794",
+          "title": "Google Workspace Promo Codes: 14% Off for January 2027",
+          "section": "Big US Tech",
+          "links": [
+            "wired.com/story/google-workspace-promo-code"
+          ]
+        },
+        {
+          "id": "718fce58b7",
+          "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+          "section": "Big US Tech",
+          "links": [
+            "cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html"
+          ]
+        },
+        {
+          "id": "32b8cd412e",
+          "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+          "section": "Big US Tech",
+          "links": [
+            "arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread"
+          ]
+        },
+        {
+          "id": "d015212c45",
+          "title": "30% Off Canon Promo Codes | January 2026",
+          "section": "Big US Tech",
+          "links": [
+            "wired.com/story/canon-promo-code"
+          ]
+        },
+        {
+          "id": "0cb1bc3a7b",
+          "title": "What made California storms bad enough to postpone the Rose Parade",
+          "section": "Big US Tech",
+          "links": [
+            "theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
+          ]
+        },
+        {
+          "id": "dbfc016a9c",
+          "title": "Here’s to a Year of Innovating Interestingly",
+          "section": "AI & Chips",
+          "links": [
+            "spectrum.ieee.org/weird-times-in-tech"
+          ]
+        },
+        {
+          "id": "787488f77b",
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it"
+          ]
+        },
+        {
+          "id": "c6effd7a31",
+          "title": "2026’s biggest power play",
+          "section": "AI & Chips",
+          "links": [
+            "theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+          ]
+        },
+        {
+          "id": "a1e8725328",
+          "title": "AI is coming up with math that even experts find strange",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange"
+          ]
+        },
+        {
+          "id": "61e0f278d6",
+          "title": "Is your organization ready for robots?",
+          "section": "Robotics",
+          "links": [
+            "therobotreport.com/is-your-organization-ready-for-robots"
+          ]
+        },
+        {
+          "id": "e015b7a4c7",
+          "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+          "section": "Robotics",
+          "links": [
+            "therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai"
+          ]
+        },
+        {
+          "id": "278b26138c",
+          "title": "Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026",
+          "section": "Space & Aircraft",
+          "links": [
+            "space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026"
+          ]
+        },
+        {
+          "id": "29cf253558",
+          "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+          "section": "Space & Aircraft",
+          "links": [
+            "teslarati.com/tesla-optimus-gen-3-autonomous"
+          ]
+        },
+        {
+          "id": "9a4ea8540d",
+          "title": "Tesla Tap to Go solved my biggest Full Self-Driving complaint",
+          "section": "Space & Aircraft",
+          "links": [
+            "teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video"
+          ]
+        },
+        {
+          "id": "2b6b31a403",
+          "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+          "section": "Space & Aircraft",
+          "links": [
+            "nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space"
+          ]
+        },
+        {
+          "id": "56752307a5",
+          "title": "B&H Photo Promo Codes and Deals This January 2027",
+          "section": "Technology",
+          "links": [
+            "wired.com/story/bh-photo-coupon"
+          ]
+        },
+        {
+          "id": "358a26fe11",
+          "title": "Dell Coupon Codes: 20% Off for January 2027",
+          "section": "Technology",
+          "links": [
+            "wired.com/story/dell-coupon-code"
+          ]
+        },
+        {
+          "id": "212a22a694",
+          "title": "The government squeezes in one more startup stake before 2027",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027"
+          ]
+        },
+        {
+          "id": "a35dca1e6b",
+          "title": "FCC grants second approval for an orbital AI data center",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
+          ]
+        },
+        {
+          "id": "5f9823284a",
+          "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction"
+          ]
+        },
+        {
+          "id": "b3c52a785f",
+          "title": "Pertamina EP Cepu Awali Pengeboran Sumur Eksplorasi BGE-001",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/news/20270101140339-4-799082/pertamina-ep-cepu-awali-pengeboran-sumur-eksplorasi-bge-001"
+          ]
+        },
+        {
+          "id": "25b09a2bd3",
+          "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd"
+          ]
+        },
+        {
+          "id": "354b1fed14",
+          "title": "Soekarno-Hatta serves 2.27 million passengers over yaer-end period",
+          "section": "Markets",
+          "links": [
+            "en.antaranews.com/news/452307/soekarno-hatta-serves-227-million-passengers-over-yaer-end-period"
+          ]
+        },
+        {
+          "id": "dca9375c24",
+          "title": "National police chief urges public to strengthen unity in 2027",
+          "section": "Markets",
+          "links": [
+            "en.antaranews.com/news/452303/national-police-chief-urges-public-to-strengthen-unity-in-2027"
+          ]
+        }
+      ],
+      "sent": [
+        {
+          "id": "ffc520e0f4",
+          "title": "Video: Jurus Investasi Saat Tantangan Berat Bayangi IHSG-Rupiah 2027",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/market/20261231163528-19-798901/video-jurus-investasi-saat-tantangan-berat-bayangi-ihsg-rupiah-2027"
+          ]
+        },
+        {
+          "id": "02f2f3cc44",
+          "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28"
+          ]
+        },
+        {
+          "id": "8d75ae707c",
+          "title": "Travel through cosmic time with the best astronomy images of 2026",
+          "section": "Space & Aircraft",
+          "links": [
+            "space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026"
+          ]
+        },
+        {
+          "id": "73112bb83f",
+          "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+          "section": "Big US Tech",
+          "links": [
+            "cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+          ]
+        },
+        {
+          "id": "a48fd693b2",
+          "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+          "section": "Space & Aircraft",
+          "links": [
+            "nasaspaceflight.com/2026/12/iss-roundup-123126"
+          ]
+        }
+      ],
+      "telegram_cover": "cards/2027-01-01/digest-photos.jpg",
+      "created_at": "2027-01-01T07:13:54+00:00",
+      "targets": {
+        "telegram": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:107",
+          "at": "2027-01-01T07:13:59+00:00"
+        },
+        "instagram": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for instagram"
+        },
+        "threads": {
+          "status": "skipped",
+          "attempts": 0,
+          "detail": "no allowed, connected Buffer channel for threads"
+        },
+        "x": {
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b37523a5871fb99d548836f",
+          "at": "2027-01-01T07:13:59+00:00"
+        }
+      }
+    },
+    "digest-2027-01-02": {
+      "id": "digest-2027-01-02",
+      "kind": "digest",
+      "date": "2027-01-02",
+      "story_ids": [
+        "2a4c0f1be2",
+        "953292800c",
+        "51d23a277c",
+        "d77f120b9c",
+        "2400d4d93c"
+      ],
+      "cards": [
+        "cards/2027-01-02/digest.png",
+        "cards/2027-01-02/2a4c0f1be2.png",
+        "cards/2027-01-02/953292800c.png",
+        "cards/2027-01-02/51d23a277c.png",
+        "cards/2027-01-02/d77f120b9c.png",
+        "cards/2027-01-02/2400d4d93c.png"
+      ],
+      "alts": [
+        "Bits & Tickers for Saturday 2 January 2027: OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1; Anthropic says it ‘unintentionally’ sent chat and location data to a third party; Plaud says a hacker may have accessed your private recordings and conversations; Venus, Mars and Jupiter put on a show this January — here's…",
+        "Bits & Tickers card. OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1. Reported by CNBC.",
+        "Bits & Tickers card. Anthropic says it ‘unintentionally’ sent chat and location data to a third party. Reported by 2 outlets, first: The Verge.",
+        "Bits & Tickers card. Plaud says a hacker may have accessed your private recordings and conversations. Reported by 2 outlets, first: The Verge.",
+        "Bits & Tickers card. Venus, Mars and Jupiter put on a show this January — here's when to see them. Reported by 2 outlets, first: Space.com.",
+        "Bits & Tickers card. 2027 and Still Counting. Reported by 2 outlets, first: NASA."
+      ],
+      "telegram": "<b>Bits &amp; Tickers</b> · Sat 2 Jan\n\n<b>1.</b> <a href=\"https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html\">OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1</a>\nThe RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.\nBig US Tech · via CNBC\n\n<b>2.</b> <a href=\"https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift\">Anthropic says it ‘unintentionally’ sent chat and location data to a third party</a>\nAI &amp; Chips · 2 outlets, first: The Verge\n\n<b>3.</b> <a href=\"https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder\">Plaud says a hacker may have accessed your private recordings and conversations</a>\nAI &amp; Chips · 2 outlets, first: The Verge\n\n<b>4.</b> <a href=\"https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them\">Venus, Mars and Jupiter put on a show this January — here's when to see them</a>\nSpace &amp; Aircraft · 2 outlets, first: Space.com\n\n<b>5.</b> <a href=\"https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/\">2027 and Still Counting</a>\nSpace &amp; Aircraft · 2 outlets, first: NASA\n\nMarkets: S&amp;P 500 ▼0.90% · Nasdaq ▼0.96% · Dow Jones ▼0.88% · IHSG (Jakarta) ▲0.60%\n\n<a href=\"https://juw12.github.io/morrow/\">Read the full edition</a>",
+      "x": [
+        "Bits & Tickers · Sat 2 Jan\n\nFive of this morning's tech and market stories are in the posts below, each with a link to its outlet.\n\nThe same five with prices and the day's podcast come as one Telegram message at 08:00 Jakarta time. Free: https://t.me/morrowbrief",
+        "1/5 OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1\n\nThe RAISE Act, an AI safety law passed in 2025, went into effect on Friday.\n\nvia CNBC\nhttps://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "2/5 Anthropic says it ‘unintentionally’ sent chat and location data to a third party\n\n2 outlets, first: The Verge\nhttps://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "3/5 Plaud says a hacker may have accessed your private recordings and conversations\n\nHas someone ever recorded you with a Plaud AI voice recorder?\n\n2 outlets, first: The Verge\nhttps://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "4/5 Venus, Mars and Jupiter put on a show this January — here's when to see them\n\nIf you're a planet enthusiast, you won't be disappointed if you pull an all-nighter to observe the winter sky this month.\n\n2 outlets, first: Space.com\nhttps://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
+        "5/5 2027 and Still Counting\n\nCyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.\n\n2 outlets, first: NASA\nhttps://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
+      ],
+      "threads": "Bits & Tickers · Sat 2 Jan\n\n1. OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 (CNBC)\n2. Anthropic says it ‘unintentionally’ sent chat and location data to a third party (The Verge +1)\n3. Plaud says a hacker may have accessed your private recordings and conversations (The Verge +1)\n\n+2 more from Space.com, NASA. Full edition, every story sourced: https://juw12.github.io/morrow/",
+      "instagram": "Bits & Tickers · Saturday 2 January 2027\n\n1. OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1\n   The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.\n   Reported by CNBC\n\n2. Anthropic says it ‘unintentionally’ sent chat and location data to a third party\n   Reported by 2 outlets, first: The Verge\n\n3. Plaud says a hacker may have accessed your private recordings and conversations\n   Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.\n   Reported by 2 outlets, first: The Verge\n\n4. Venus, Mars and Jupiter put on a show this January — here's when to see them\n   If you're a planet enthusiast, you won't be disappointed if you pull an all-nighter to observe the winter sky this month.\n   Reported by 2 outlets, first: Space.com\n\n5. 2027 and Still Counting\n   Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.\n   Reported by 2 outlets, first: NASA\n\nMarkets: S&P 500 ▼0.90% · Nasdaq ▼0.96% · Dow Jones ▼0.88% · IHSG (Jakarta) ▲0.60%\n\nEvery story links to its source: juw12.github.io/morrow (link in bio).\nAutomated selection from published reporting. Headlines belong to their outlets; every story names its source.\n\n#BigTech #OpenAI #AI #Chips #Anthropic",
+      "telegram_edition": "<b>BITS &amp; TICKERS</b> · Sat 2 Jan\nThe top 5 of 31 stories from 14 outlets\n\n<b>1</b>  OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 · <a href=\"https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html\">CNBC</a>\n<i>The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.</i>\n\n<b>2</b>  Anthropic says it ‘unintentionally’ sent chat and location data to a third party · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift\">The Verge</a> +1\n\n<b>3</b>  Plaud says a hacker may have accessed your private recordings and conversations · <a href=\"https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder\">The Verge</a> +1\n<i>Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.</i>\n\n<b>4</b>  Venus, Mars and Jupiter put on a show this January — here's when to see them · <a href=\"https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them\">Space.com</a> +1\n<i>If you're a planet enthusiast, you won't be disappointed if you pull an all-nighter to observe the winter sky this month.</i>\n\n<b>5</b>  2027 and Still Counting · <a href=\"https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/\">NASA</a> +1\n<i>Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.</i>\n\n<b><u>INDEXES</u></b> · last close\n<pre>S&amp;P 500         7,265.61 ▼0.90%\nNasdaq         24,493.17 ▼0.96%\nDow Jones      49,520.78 ▼0.88%\nIHSG (Jakarta)  5,151.49 ▲0.60%\nGold (XAU)      3,588.90 =0.00%</pre>\n\n<b><u>STOCKS</u></b> · last price, 1-day move\n<pre>USD\nAAPL  337.33 ▼0.8%\nAMD   466.37 ▼1.4%\nAMZN  270.02 ▼0.7%\nBRK-B 587.01 ▼0.7%\nGOOGL 281.25 ▼0.3%\nIBM   279.22 ▼2.2%\nINTC   55.52 ▼1.9%\nKO     93.24 ▼0.9%\nMAR   399.81 ▼2.1%\nMETA  703.13 ▼0.3%\nMSFT  457.31 ▼1.1%\nMU    680.03 ▼2.6%\nNVDA  134.85 ▼1.3%\nSTX   599.93 ▼1.1%\nTSLA  389.99 ▲0.6%\nTSM   339.09 ▼0.7%\n\nIDR\nANTM 2,500 ▲1.2%\nBBCA 6,050 ▲1.3%\nBBRI 3,060 ▲0.7%\nBMRI 4,040 ▲1.0%\nPGEO   790 =0.0%\nTLKM 2,170 ▼0.5%</pre>\nNot financial advice.\n\nAll 31 stories, charts and the stock analysis: <a href=\"https://juw12.github.io/morrow/\">juw12.github.io/morrow</a>",
+      "on_page": [
+        {
+          "id": "f2a2d7621d",
+          "title": "APOD: 2027 January 2 – Galaxies in Space",
+          "section": "Space & Aircraft",
+          "links": [
+            "science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space"
+          ]
+        },
+        {
+          "id": "42a68cfb7b",
+          "title": "Singapura Jadi Pusat Penyelundupan, Ini Biang Keroknya",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/tech/20270102102627-37-799164/singapura-jadi-pusat-penyelundupan-ini-biang-keroknya"
+          ]
+        },
+        {
+          "id": "2e216d134c",
+          "title": "Domain experts: How industry experience can help you land your dream AI job",
+          "section": "Big US Tech",
+          "links": [
+            "cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html"
+          ]
+        },
+        {
+          "id": "616b85d7ef",
+          "title": "Nomad Goods Promo Codes: Get 25% Off in January 2027",
+          "section": "Big US Tech",
+          "links": [
+            "wired.com/story/nomad-discount-code"
+          ]
+        },
+        {
+          "id": "c5bd906bf1",
+          "title": "Hoka Coupon Codes: 30% Off in January 2027",
+          "section": "Big US Tech",
+          "links": [
+            "wired.com/story/hoka-coupon-code"
+          ]
+        },
+        {
+          "id": "4db02d5414",
+          "title": "Google raises Pixel 11 prices by up to $350",
+          "section": "Big US Tech",
+          "links": [
+            "theverge.com/tech/1063999/google-pixel-11-price-hike"
+          ]
+        },
+        {
+          "id": "fad64511b3",
+          "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+          "section": "Big US Tech",
+          "links": [
+            "arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles"
+          ]
+        },
+        {
+          "id": "141e9de572",
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms"
+          ]
+        },
+        {
+          "id": "787488f77b",
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "section": "AI & Chips",
+          "links": [
+            "techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it"
+          ]
+        },
+        {
+          "id": "dbfc016a9c",
+          "title": "Here’s to a Year of Innovating Interestingly",
+          "section": "AI & Chips",
+          "links": [
+            "spectrum.ieee.org/weird-times-in-tech"
+          ]
+        },
+        {
+          "id": "61e0f278d6",
+          "title": "Is your organization ready for robots?",
+          "section": "Robotics",
+          "links": [
+            "therobotreport.com/is-your-organization-ready-for-robots"
+          ]
+        },
+        {
+          "id": "e015b7a4c7",
+          "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+          "section": "Robotics",
+          "links": [
+            "therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai"
+          ]
+        },
+        {
+          "id": "69a3bfd892",
+          "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+          "section": "Space & Aircraft",
+          "links": [
+            "space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027"
+          ]
+        },
+        {
+          "id": "beae6a2215",
+          "title": "Tesla seat patent reveals a quieter way to build cars faster",
+          "section": "Space & Aircraft",
+          "links": [
+            "teslarati.com/tesla-seat-patent-wiring-assembly"
+          ]
+        },
+        {
+          "id": "29cf253558",
+          "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+          "section": "Space & Aircraft",
+          "links": [
+            "teslarati.com/tesla-optimus-gen-3-autonomous"
+          ]
+        },
+        {
+          "id": "7f25f8e754",
+          "title": "Lenovo Coupon Codes: 15% Off in January 2027",
+          "section": "Technology",
+          "links": [
+            "wired.com/story/lenovo-coupon-code"
+          ]
+        },
+        {
+          "id": "ba04824536",
+          "title": "HP Coupon Codes and Deals January 2027",
+          "section": "Technology",
+          "links": [
+            "wired.com/story/hp-coupon-code"
+          ]
+        },
+        {
+          "id": "5090f6b18d",
+          "title": "SPACs are back, and robot makers are lining up to use them",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them"
+          ]
+        },
+        {
+          "id": "93929e21d5",
+          "title": "Snap's $350 million settlement includes increased protections from online predators",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators"
+          ]
+        },
+        {
+          "id": "212a22a694",
+          "title": "The government squeezes in one more startup stake before 2027",
+          "section": "Technology",
+          "links": [
+            "techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027"
+          ]
+        },
+        {
+          "id": "a35dca1e6b",
+          "title": "FCC grants second approval for an orbital AI data center",
+          "section": "Technology",
+          "links": [
+            "engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
+          ]
+        },
+        {
+          "id": "6896de3635",
+          "title": "Ekonom Sebut Rupiah Jadi Penyerap Guncangan Ekonomi Nasional",
+          "section": "Markets",
+          "links": [
+            "cnbcindonesia.com/market/20270102102618-17-799165/ekonom-sebut-rupiah-jadi-penyerap-guncangan-ekonomi-nasional"
+          ]
+        },
+        {
+          "id": "5178acfc95",
+          "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67"
+          ]
+        },
+        {
+          "id": "17add20cc5",
+          "title": "Cathay United Bank Ho Chi Minh City Branch Launches Year-End Campaign to Promote Digital Financial Services",
+          "section": "Markets",
+          "links": [
+            "en.antaranews.com/news/452431/cathay-united-bank-ho-chi-minh-city-branch-launches-year-end-campaign-to-promote-digital-financial-services"
+          ]
+        },
+        {
+          "id": "264bc0887f",
+          "title": "Indonesia secures 862,538 hectares of forest in 2026",
+          "section": "Markets",
+          "links": [
+            "en.antaranews.com/news/452427/indonesia-secures-862538-hectares-of-forest-in-2026"
+          ]
+        },
+        {
+          "id": "2b7d78c409",
+          "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+          "section": "Markets",
+          "links": [
+            "marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd"
+          ]
+        }
+      ],
+      "sent": [
+        {
+          "id": "2a4c0f1be2",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "section": "Big US Tech",
+          "links": [
+            "cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+          ]
+        },
+        {
+          "id": "953292800c",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "section": "AI & Chips",
+          "links": [
+            "theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+          ]
+        },
+        {
+          "id": "51d23a277c",
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "section": "AI & Chips",
+          "links": [
+            "theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+          ]
+        },
+        {
+          "id": "d77f120b9c",
+          "title": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
+          "section": "Space & Aircraft",
+          "links": [
+            "space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them"
+          ]
+        },
+        {
+          "id": "2400d4d93c",
+          "title": "2027 and Still Counting",
+          "section": "Space & Aircraft",
+          "links": [
+            "science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
+          ]
+        }
+      ],
+      "telegram_cover": "cards/2027-01-02/digest-photos.jpg",
+      "created_at": "2027-01-02T06:45:08+00:00",
+      "targets": {
+        "telegram": {
+          "status": "sending",
+          "attempts": 0,
+          "claim": "53261760238-1"
+        },
+        "instagram": {
+          "status": "sending",
+          "attempts": 0,
+          "claim": "53261760238-1"
+        },
+        "threads": {
+          "status": "sending",
+          "attempts": 0,
+          "claim": "53261760238-1"
+        },
+        "x": {
+          "status": "sending",
+          "attempts": 0,
+          "claim": "53261760238-1"
+        }
+      }
+    }
+  }
+}
