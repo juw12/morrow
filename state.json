@@ -2456,24 +2456,26 @@
       "created_at": "2027-01-02T06:45:08+00:00",
       "targets": {
         "telegram": {
-          "status": "sending",
-          "attempts": 0,
-          "claim": "53261760238-1"
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "telegram:108",
+          "at": "2027-01-02T06:45:11+00:00"
         },
         "instagram": {
-          "status": "sending",
+          "status": "skipped",
           "attempts": 0,
-          "claim": "53261760238-1"
+          "detail": "no allowed, connected Buffer channel for instagram"
         },
         "threads": {
-          "status": "sending",
+          "status": "skipped",
           "attempts": 0,
-          "claim": "53261760238-1"
+          "detail": "no allowed, connected Buffer channel for threads"
         },
         "x": {
-          "status": "sending",
-          "attempts": 0,
-          "claim": "53261760238-1"
+          "status": "delivered",
+          "attempts": 1,
+          "ref": "buffer:6b389cf94ded4d9c915e9a45",
+          "at": "2027-01-02T06:45:11+00:00"
         }
       }
     }
